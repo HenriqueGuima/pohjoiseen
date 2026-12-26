@@ -1,0 +1,9 @@
+# secrets: never commit
+signing/
+config.php
+.env
+
+app/build/
+audio-cache/
+samples/
+__pycache__/

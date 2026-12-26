@@ -1,0 +1,57 @@
+# Actions tab -> build-apk -> Run workflow, with a version like 0.2.0 (or push a tag v0.2.0).
+# Result: a signed APK on the GitHub release, and phones that are signed in are offered the update.
+name: build-apk
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Version, e.g. 0.2.0'
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      TAG: ${{ inputs.version || github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Version
+        run: |
+          V="${TAG#v}"; [[ "$V" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "::error::Version must look like 0.2.0"; exit 1; }
+          echo "VERSION=$V" >> "$GITHUB_ENV"
+          # The first APK had code 1, so releases start above 100.
+          echo "VERSION_CODE=$((GITHUB_RUN_NUMBER + 100))" >> "$GITHUB_ENV"
+          jq -e --arg v "$V" 'any(.[]; .version == $v)' changelog.json >/dev/null || echo "::warning::No entry for $V in changelog.json"
+      - run: sudo apt-get update -q && sudo apt-get install -y -q aapt apksigner zipalign dalvik-exchange android-sdk-platform-23
+      - name: Signing key
+        env:
+          KEYSTORE_B64: ${{ secrets.KEYSTORE_B64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+        run: |
+          test -n "$KEYSTORE_B64" -a -n "$KEYSTORE_PASSWORD" || { echo "::error::KEYSTORE_B64 / KEYSTORE_PASSWORD secrets missing"; exit 1; }
+          umask 077; mkdir -p signing; base64 -d <<<"$KEYSTORE_B64" > signing/key.p12; printf %s "$KEYSTORE_PASSWORD" > signing/password.txt
+      - run: sh app/build.sh && cp app/build/pohjoiseen.apk "pohjoiseen-v$VERSION.apk"
+      - name: GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "v$VERSION" "pohjoiseen-v$VERSION.apk" --title "v$VERSION" --target "$GITHUB_SHA" --generate-notes
+      - name: Offer the update in the app
+        env:
+          FTP_HOST: ${{ secrets.FTP_HOST }}
+          FTP_USER: ${{ secrets.FTP_USER }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          test -n "$FTP_HOST" || { echo "::warning::FTP secrets missing: update not offered in the app"; exit 0; }
+          umask 077; printf 'machine %s login %s password %s\n' "$FTP_HOST" "$FTP_USER" "$FTP_PASSWORD" > ~/.netrc
+          F="pohjoiseen-v$VERSION.apk"
+          up() { curl -sS --fail --ssl-reqd --disable-epsv --ftp-create-dirs --netrc-file ~/.netrc --connect-timeout 30 --max-time 600 \
+            --retry 6 --retry-delay 20 --retry-all-errors -T "$1" "ftp://$FTP_HOST/pohjoiseen-data/app/$2"; }
+          up "$F" upload.apk
+          jq -c --arg v "$VERSION" --arg sha "$(sha256sum "$F" | cut -c1-64)" '{version: $v, sha256: $sha, notes: ([.[] | select(.version == $v) | .notes[]] // [])}' changelog.json > pending.json
+          up pending.json pending.json # after the APK: the API publishes it on its next request

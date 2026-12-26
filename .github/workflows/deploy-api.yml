@@ -1,0 +1,44 @@
+# Uploads the PHP API to cPanel over FTPS (the host has no shell access). The API applies new migrations itself on its
+# next request. Never touches ~/pohjoiseen-private/config.php (the DB password lives only there).
+name: deploy-api
+on:
+  push:
+    branches: [main]
+    paths: ['api/**', '.github/workflows/deploy-api.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: deploy-api
+
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Upload over FTPS
+        env:
+          FTP_HOST: ${{ secrets.FTP_HOST }}
+          FTP_USER: ${{ secrets.FTP_USER }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          test -n "$FTP_HOST" -a -n "$FTP_USER" -a -n "$FTP_PASSWORD" || { echo "::error::FTP_HOST / FTP_USER / FTP_PASSWORD secrets missing"; exit 1; }
+          umask 077; printf 'machine %s login %s password %s\n' "$FTP_HOST" "$FTP_USER" "$FTP_PASSWORD" > ~/.netrc
+          up() { echo "-> $2"; curl -sS --fail --ssl-reqd --disable-epsv --ftp-create-dirs --netrc-file ~/.netrc \
+            --connect-timeout 20 --max-time 60 --retry 3 --retry-all-errors -T "$1" "ftp://$FTP_HOST/$2" < /dev/null; }
+          cd api
+          for f in private/*.php; do up "$f" "pohjoiseen-private/${f#private/}"; done
+          for f in migrations/*.sql; do up "$f" "pohjoiseen-private/$f"; done
+          up public/.htaccess public_html/pohjoiseen-api/.htaccess
+          up public/index.php public_html/pohjoiseen-api/index.php
+          # Last: tells the API which migrations are fully uploaded.
+          ls migrations/*.sql | sort | tail -1 | xargs basename -s .sql > /tmp/deployed
+          up /tmp/deployed pohjoiseen-private/migrations/.deployed
+      - name: Health check
+        run: |
+          out=$(curl -sS https://henriqueguimaraes.eu/pohjoiseen-api/health || true); echo "$out" | head -c 300
+          if jq -e '.ok == true' <<<"$out" >/dev/null 2>&1; then exit 0; fi
+          if jq -e . <<<"$out" >/dev/null 2>&1; then echo "::error::The API can't reach its database: check config.php"; exit 1; fi
+          echo "::warning::No JSON (the host's bot protection?). Open the health page in a browser to check."

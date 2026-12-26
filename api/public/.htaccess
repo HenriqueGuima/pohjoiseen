@@ -1,0 +1,13 @@
+Options -Indexes
+RewriteEngine On
+
+# HTTPS only
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+# Pass the Authorization header through to PHP (stripped by default on FastCGI/CGI setups)
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+# Everything goes through index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.php [QSA,L]

@@ -1,0 +1,4865 @@
+{
+"s": [
+{
+"lv": 1,
+"ctx": "You're asked something you can't answer.",
+"sp": "Mä en tiiä.",
+"wr": "En tiedä.",
+"en": "I don't know.",
+"gl": [
+"I",
+"don't (I)",
+"know"
+],
+"tp": "f",
+"pt": "A negação é um verbo: en, et, ei. O verbo principal perde a terminação.",
+"n": 3,
+"score": 4.5,
+"id": "1-idontknow",
+"po": "Não sei."
+},
+{
+"lv": 1,
+"ctx": "Greet someone you know and ask how they are.",
+"sp": "Mitä kuuluu?",
+"wr": "Mitä kuuluu?",
+"en": "How are you?",
+"gl": [
+"what",
+"is heard: a fixed greeting"
+],
+"tp": "f",
+"pt": "Literalmente \"o que se ouve?\". Responde-se com \"ihan hyvää\" ou \"hyvää\".",
+"n": 2,
+"score": 5.4,
+"id": "1-howareyou",
+"po": "Como estás?"
+},
+{
+"lv": 1,
+"ctx": "",
+"sp": "Mä oon valmis.",
+"wr": "Olen valmis.",
+"en": "I'm ready.",
+"gl": [
+"I",
+"am",
+"ready"
+],
+"tp": "w",
+"pt": "Valmis = pronto, acabado.",
+"n": 3,
+"score": 5.4,
+"id": "1-t797122",
+"po": "Estou pronto.",
+"src": 797122
+},
+{
+"lv": 1,
+"ctx": "",
+"sp": "Mennään!",
+"wr": "Mennään!",
+"en": "Let's go!",
+"gl": [
+"let's go"
+],
+"tp": "f",
+"pt": "A forma passiva serve de convite: \"vamos\".",
+"n": 1,
+"score": 5.6,
+"id": "1-t3365272",
+"po": "Vamos!",
+"src": 3365272
+},
+{
+"lv": 1,
+"ctx": "",
+"sp": "Mä meen.",
+"wr": "Minä menen.",
+"en": "I'm going.",
+"gl": [
+"I",
+"go"
+],
+"tp": "s",
+"pt": "Mennä: minä menen, na fala mä meen.",
+"n": 2,
+"score": 5.7,
+"id": "1-t3365268",
+"po": "Vou andando.",
+"src": 3365268
+},
+{
+"lv": 1,
+"ctx": "",
+"sp": "Tää ei oo hyvä.",
+"wr": "Tämä ei ole hyvä.",
+"en": "This isn't good.",
+"gl": [
+"this",
+"not",
+"am",
+"good"
+],
+"tp": "w",
+"pt": "Ei ole encurta para ei oo na fala.",
+"n": 4,
+"score": 6.0,
+"id": "1-t8132468",
+"po": "Isto não está bom.",
+"src": 8132468
+},
+{
+"lv": 1,
+"ctx": "",
+"sp": "Mulla on nälkä!",
+"wr": "Minulla on nälkä!",
+"en": "I'm hungry!",
+"gl": [
+"at me, I have",
+"is",
+"hunger"
+],
+"tp": "f",
+"pt": "Mulla on + nome, tal como \"tenho fome\".",
+"n": 3,
+"score": 6.2,
+"id": "1-t3374803",
+"po": "Tenho fome!",
+"src": 3374803
+},
+{
+"lv": 1,
+"ctx": "",
+"sp": "Mitä sä tarkotat?",
+"wr": "Mitä sinä tarkoitat?",
+"en": "What do you mean?",
+"gl": [
+"what",
+"you",
+"mean"
+],
+"tp": "f",
+"pt": "Na fala, o i de tarkoittaa costuma cair.",
+"n": 3,
+"score": 6.2,
+"id": "1-t3408347",
+"po": "O que queres dizer?",
+"src": 3408347
+},
+{
+"lv": 1,
+"ctx": "",
+"sp": "Mä asun täällä.",
+"wr": "Asun täällä.",
+"en": "I live here.",
+"gl": [
+"I",
+"live",
+"here"
+],
+"tp": "h",
+"pt": "Täällä = aqui (onde estou). Tänne = para aqui.",
+"n": 3,
+"score": 6.7,
+"id": "1-t1609431",
+"po": "Moro aqui.",
+"src": 1609431
+},
+{
+"lv": 1,
+"ctx": "",
+"sp": "Missä mun huone on?",
+"wr": "Missä huoneeni on?",
+"en": "Where's my room?",
+"gl": [
+"where, in what (-ssä = in)",
+"my",
+"room",
+"is"
+],
+"tp": "h",
+"pt": "Mun huone na fala, huoneeni na escrita.",
+"n": 4,
+"score": 6.8,
+"id": "1-t9859951",
+"po": "Onde é o meu quarto?",
+"src": 9859951
+},
+{
+"lv": 1,
+"ctx": "",
+"sp": "Missä on lentokenttä?",
+"wr": "Missä on lentokenttä?",
+"en": "Where is the airport?",
+"gl": [
+"where, in what (-ssä = in)",
+"is",
+"airport"
+],
+"tp": "s",
+"pt": "Lento (voo) + kenttä (campo).",
+"n": 3,
+"score": 6.9,
+"id": "1-t1345952",
+"po": "Onde fica o aeroporto?",
+"src": 1345952
+},
+{
+"lv": 1,
+"ctx": "You're leaving and will be back the next day.",
+"sp": "Nähdään huomenna!",
+"wr": "Nähdään huomenna!",
+"en": "See you tomorrow!",
+"gl": [
+"let's see each other",
+"tomorrow"
+],
+"tp": "w",
+"pt": "Forma passiva usada como \"nós\": \"vemo-nos\". Muito comum em despedidas.",
+"n": 2,
+"score": 7.0,
+"id": "1-seeyoutomorrow",
+"po": "Até amanhã!"
+},
+{
+"lv": 1,
+"ctx": "The clerk asks for identification.",
+"sp": "Tässä on mun passi.",
+"wr": "Tässä on passini.",
+"en": "Here's my passport.",
+"gl": [
+"here, in this",
+"is",
+"my",
+"passport"
+],
+"tp": "h",
+"pt": "Na fala usa-se \"mun passi\". Na escrita, o \"meu\" é o sufixo -ni: passini.",
+"n": 4,
+"score": 7.1,
+"id": "1-heresmypassport",
+"po": "Aqui está o meu passaporte."
+},
+{
+"lv": 1,
+"ctx": "",
+"sp": "Tänään on tiistai.",
+"wr": "Tänään on tiistai.",
+"en": "Today is Tuesday.",
+"gl": [
+"today",
+"is",
+"Tuesday"
+],
+"tp": "w",
+"pt": "Os dias da semana escrevem-se com minúscula.",
+"n": 3,
+"score": 7.1,
+"id": "1-t4460959",
+"po": "Hoje é terça-feira.",
+"src": 4460959
+},
+{
+"lv": 1,
+"ctx": "",
+"sp": "Mua väsyttää!",
+"wr": "Minua väsyttää!",
+"en": "I'm tired.",
+"gl": [
+"me (partitive)",
+"makes tired"
+],
+"tp": "f",
+"pt": "Sensações: a pessoa vai no partitivo (mua) e o verbo na 3.ª pessoa.",
+"n": 2,
+"score": 7.2,
+"id": "1-t3374608",
+"po": "Estou com sono.",
+"src": 3374608
+},
+{
+"lv": 1,
+"ctx": "",
+"sp": "Hyvää matkaa!",
+"wr": "Hyvää matkaa!",
+"en": "Have a good trip!",
+"gl": [
+"good",
+"trip (partitive)"
+],
+"tp": "f",
+"pt": "Os votos vão no partitivo: hyvää matkaa, hyvää yötä.",
+"n": 2,
+"score": 7.3,
+"id": "1-t1160191",
+"po": "Boa viagem!",
+"src": 1160191
+},
+{
+"lv": 1,
+"ctx": "",
+"sp": "Milloin sun synttärit on?",
+"wr": "Milloin syntymäpäiväsi on?",
+"en": "When is your birthday?",
+"gl": [
+"when",
+"your",
+"birthday",
+"is"
+],
+"tp": "f",
+"pt": "Synttärit é a forma informal, sempre no plural.",
+"n": 4,
+"score": 7.4,
+"id": "1-t3214467",
+"po": "Quando fazes anos?",
+"src": 3214467
+},
+{
+"lv": 1,
+"ctx": "",
+"sp": "Tää on sun avain.",
+"wr": "Tämä on sinun avaimesi.",
+"en": "This is your key.",
+"gl": [
+"this",
+"is",
+"your",
+"key"
+],
+"tp": "h",
+"pt": "Sun = teu. Na escrita junta-se o sufixo -si.",
+"n": 4,
+"score": 7.5,
+"id": "1-t6602616",
+"po": "Esta é a tua chave.",
+"src": 6602616
+},
+{
+"lv": 1,
+"ctx": "Someone asks where you're from.",
+"sp": "Mä oon Portugalista.",
+"wr": "Minä olen Portugalista.",
+"en": "I'm from Portugal.",
+"gl": [
+"I",
+"am",
+"from Portugal (-sta = from)"
+],
+"tp": "f",
+"pt": "-sta indica origem, \"de dentro de\": Portugalista = de Portugal.",
+"n": 3,
+"score": 7.6,
+"id": "1-imfromportugal",
+"po": "Sou de Portugal."
+},
+{
+"lv": 1,
+"ctx": "You reach the front desk at an office.",
+"sp": "Mulla on varattu aika.",
+"wr": "Minulla on varattu aika.",
+"en": "I have an appointment.",
+"gl": [
+"at me, I have",
+"is",
+"booked",
+"time"
+],
+"tp": "h",
+"pt": "Não existe verbo \"ter\": diz-se \"em mim está\". Mulla on = tenho.",
+"n": 4,
+"score": 7.7,
+"id": "1-ihaveanappointment",
+"alt": [
+"Do you have an appointment?",
+"I don't have an appointment.",
+"I have some time."
+],
+"po": "Tenho uma marcação."
+},
+{
+"lv": 1,
+"ctx": "",
+"sp": "Mun moka!",
+"wr": "Minun mokani!",
+"en": "My mistake!",
+"gl": [
+"my",
+"slip-up"
+],
+"tp": "w",
+"pt": "Moka é calão leve para \"asneira, deslize\".",
+"n": 2,
+"score": 7.7,
+"id": "1-t7775948",
+"po": "Erro meu!",
+"src": 7775948
+},
+{
+"lv": 1,
+"ctx": "",
+"sp": "Mua janottaa.",
+"wr": "Minua janottaa.",
+"en": "I'm thirsty.",
+"gl": [
+"me (partitive)",
+"makes thirsty"
+],
+"tp": "f",
+"pt": "Igual a mua väsyttää: \"algo me dá sede\".",
+"n": 2,
+"score": 7.8,
+"id": "1-t3762666",
+"po": "Tenho sede.",
+"src": 3762666
+},
+{
+"lv": 1,
+"ctx": "Someone says \"Have a nice day\".",
+"sp": "Kiitos, samoin.",
+"wr": "Kiitos, samoin.",
+"en": "Thanks, you too.",
+"gl": [
+"thanks",
+"likewise"
+],
+"tp": "f",
+"pt": "\"Samoin\" devolve o desejo: \"igualmente\". Serve para quase tudo.",
+"n": 2,
+"score": 7.9,
+"id": "1-thanksyoutoo",
+"po": "Obrigado, igualmente."
+},
+{
+"lv": 1,
+"ctx": "Somebody spoke too fast.",
+"sp": "Anteeks, mä en ymmärrä.",
+"wr": "Anteeksi, en ymmärrä.",
+"en": "Sorry, I don't understand.",
+"gl": [
+"sorry",
+"I",
+"don't (I)",
+"understand"
+],
+"tp": "s",
+"pt": "\"Mä en ymmärrä\": o en já diz \"eu não\", por isso o mä é opcional.",
+"n": 4,
+"score": 7.9,
+"id": "1-sorryidontundersta",
+"alt": [
+"Sorry, I don't know.",
+"Sorry, do you understand?",
+"Thanks, I understand."
+],
+"po": "Desculpe, não percebo."
+},
+{
+"lv": 1,
+"ctx": "",
+"sp": "Mun kissa on onnellinen.",
+"wr": "Kissani on onnellinen.",
+"en": "My cat is happy.",
+"gl": [
+"my",
+"cat",
+"is",
+"happy"
+],
+"tp": "f",
+"pt": "Onnellinen = feliz. Os adjetivos em -nen são muito comuns.",
+"n": 4,
+"score": 7.9,
+"id": "1-t6139388",
+"po": "O meu gato está feliz.",
+"src": 6139388
+},
+{
+"lv": 1,
+"ctx": "Someone asks how you are.",
+"sp": "Ihan hyvää, kiitos.",
+"wr": "Ihan hyvää, kiitos.",
+"en": "I'm fine, thanks.",
+"gl": [
+"quite",
+"good",
+"thanks"
+],
+"tp": "f",
+"pt": "\"Hyvää\" está no partitivo, porque responde a \"mitä?\".",
+"n": 3,
+"score": 8.4,
+"id": "1-imfinethanks",
+"po": "Estou bem, obrigado."
+},
+{
+"lv": 1,
+"ctx": "",
+"sp": "Mun vanhemmat on käymässä.",
+"wr": "Vanhempani ovat käymässä.",
+"en": "My parents are visiting.",
+"gl": [
+"my",
+"parents",
+"is",
+"visiting"
+],
+"tp": "h",
+"pt": "Olla + -massa/-mässä = estar a fazer algo.",
+"n": 4,
+"score": 8.9,
+"id": "1-t4186350",
+"po": "Os meus pais estão cá de visita.",
+"src": 4186350
+},
+{
+"lv": 1,
+"ctx": "",
+"sp": "Lasku, kiitos.",
+"wr": "Lasku, kiitos.",
+"en": "The bill, please.",
+"gl": [
+"bill",
+"thanks"
+],
+"tp": "s",
+"pt": "Basta o nome + kiitos para pedir algo.",
+"n": 2,
+"score": 9.0,
+"id": "1-t2550951",
+"po": "A conta, por favor.",
+"src": 2550951
+},
+{
+"lv": 1,
+"ctx": "Someone starts speaking Finnish to you.",
+"sp": "Mä puhun vähän suomee.",
+"wr": "Minä puhun vähän suomea.",
+"en": "I speak a little Finnish.",
+"gl": [
+"I",
+"speak",
+"a little",
+"Finnish (partitive)"
+],
+"tp": "f",
+"pt": "As línguas que se falam vão no partitivo: suomi → suomea, na fala suomee.",
+"n": 4,
+"score": 9.4,
+"id": "1-ispeakalittlefinni",
+"alt": [
+"I don't speak Finnish.",
+"You speak a little Finnish.",
+"I understand a little Finnish."
+],
+"po": "Falo um pouco de finlandês."
+},
+{
+"lv": 1,
+"ctx": "Order at a café counter.",
+"sp": "Yks kahvi, kiitos.",
+"wr": "Yksi kahvi, kiitos.",
+"en": "One coffee, please.",
+"gl": [
+"one",
+"coffee",
+"please, thanks"
+],
+"tp": "s",
+"pt": "Em finlandês não há \"por favor\". \"Kiitos\" no fim faz esse papel.",
+"n": 3,
+"score": 9.4,
+"id": "1-onecoffeeplease",
+"po": "Um café, por favor."
+},
+{
+"lv": 1,
+"ctx": "You've just walked into a new workplace or class.",
+"sp": "Moi, mä oon uus täällä.",
+"wr": "Hei, minä olen uusi täällä.",
+"en": "Hi, I'm new here.",
+"gl": [
+"hi",
+"I",
+"am",
+"new",
+"here"
+],
+"tp": "w",
+"pt": "\"Mä oon\" é a forma falada de \"minä olen\" (eu sou/estou).",
+"n": 5,
+"score": 9.6,
+"id": "1-hiimnewhere",
+"alt": [
+"Hi, are you new here?",
+"Hi, I'm not new here.",
+"Hi, this is new."
+],
+"po": "Olá, sou novo aqui."
+},
+{
+"lv": 1,
+"ctx": "",
+"sp": "Yks kokis, kiitos.",
+"wr": "Yksi kokis, kiitos.",
+"en": "One Coke, please.",
+"gl": [
+"one",
+"Coke",
+"thanks"
+],
+"tp": "s",
+"pt": "Yksi → yks, tal como kaksi → kaks.",
+"n": 3,
+"score": 10.0,
+"id": "1-t3412700",
+"po": "Uma Coca-Cola, por favor.",
+"src": 3412700
+},
+{
+"lv": 2,
+"ctx": "",
+"sp": "Mitä sä haluut tehdä?",
+"wr": "Mitä haluat tehdä?",
+"en": "What do you want to do?",
+"gl": [
+"what",
+"you",
+"want",
+"do"
+],
+"tp": "f",
+"pt": "Haluat → haluut. As vogais juntam-se na fala.",
+"n": 4,
+"score": 6.3,
+"id": "2-t3584464",
+"po": "O que queres fazer?",
+"src": 3584464
+},
+{
+"lv": 2,
+"ctx": "Ask a new friend where they live.",
+"sp": "Missä sä asut?",
+"wr": "Missä sinä asut?",
+"en": "Where do you live?",
+"gl": [
+"where, in what (-ssä = in)",
+"you",
+"live"
+],
+"tp": "f",
+"pt": "-ssa/-ssä = dentro de, em. Missä = em quê, onde.",
+"n": 3,
+"score": 7.4,
+"id": "2-wheredoyoulive",
+"po": "Onde moras?"
+},
+{
+"lv": 2,
+"ctx": "",
+"sp": "Tää on tosi noloo.",
+"wr": "Tämä on todella noloa.",
+"en": "This is really embarrassing.",
+"gl": [
+"this",
+"is",
+"really",
+"embarrassing"
+],
+"tp": "w",
+"pt": "Para situações, o adjetivo vai muitas vezes no partitivo.",
+"n": 4,
+"score": 7.5,
+"id": "2-t6378071",
+"po": "Isto é mesmo embaraçoso.",
+"src": 6378071
+},
+{
+"lv": 2,
+"ctx": "There's no price tag on it.",
+"sp": "Paljon tää maksaa?",
+"wr": "Paljonko tämä maksaa?",
+"en": "How much does this cost?",
+"gl": [
+"how much",
+"this",
+"costs"
+],
+"tp": "s",
+"pt": "Na fala, \"paljonko\" perde o -ko: \"paljon tää maksaa?\".",
+"n": 3,
+"score": 7.6,
+"id": "2-howmuchdoesthiscos",
+"po": "Quanto custa isto?"
+},
+{
+"lv": 2,
+"ctx": "",
+"sp": "Mä ootan ulkona.",
+"wr": "Odotan ulkona.",
+"en": "I'll wait outside.",
+"gl": [
+"I",
+"wait",
+"outside"
+],
+"tp": "f",
+"pt": "O d desaparece muitas vezes na fala: odotan → ootan.",
+"n": 3,
+"score": 7.8,
+"id": "2-t5001458",
+"po": "Espero lá fora.",
+"src": 5001458
+},
+{
+"lv": 2,
+"ctx": "Friday small talk with a colleague.",
+"sp": "Mitä sä teet viikonloppuna?",
+"wr": "Mitä sinä teet viikonloppuna?",
+"en": "What are you doing at the weekend?",
+"gl": [
+"what",
+"you",
+"do",
+"at the weekend (-na = on, at)"
+],
+"tp": "w",
+"pt": "-na/-nä marca o momento: viikonloppuna = no fim de semana.",
+"n": 4,
+"score": 7.9,
+"id": "2-whatareyoudoingatt",
+"po": "O que vais fazer no fim de semana?"
+},
+{
+"lv": 2,
+"ctx": "Someone asks if you have pets.",
+"sp": "Mulla on kolme kissaa.",
+"wr": "Minulla on kolme kissaa.",
+"en": "I have three cats.",
+"gl": [
+"at me, I have",
+"is",
+"three",
+"cats (partitive after a number)"
+],
+"tp": "f",
+"pt": "Depois de um número (exceto um), o nome fica no partitivo singular: kolme kissaa.",
+"n": 4,
+"score": 8.0,
+"id": "2-ihavethreecats",
+"po": "Tenho três gatos."
+},
+{
+"lv": 2,
+"ctx": "",
+"sp": "Mennään uimaan.",
+"wr": "Mennään uimaan.",
+"en": "Let's go swimming.",
+"gl": [
+"let's go",
+"to swim"
+],
+"tp": "f",
+"pt": "Ir fazer algo: verbo + -maan/-mään.",
+"n": 2,
+"score": 8.0,
+"id": "2-t3748020",
+"po": "Vamos nadar.",
+"src": 3748020
+},
+{
+"lv": 2,
+"ctx": "",
+"sp": "Mä tarviin työpaikan.",
+"wr": "Tarvitsen työpaikan.",
+"en": "I need a job.",
+"gl": [
+"I",
+"need",
+"job (whole object)"
+],
+"tp": "w",
+"pt": "Tarvitsen → tarviin na fala.",
+"n": 3,
+"score": 8.1,
+"id": "2-t6093699",
+"po": "Preciso de um emprego.",
+"src": 6093699
+},
+{
+"lv": 2,
+"ctx": "",
+"sp": "Mun vesipullo on tyhjä.",
+"wr": "Vesipulloni on tyhjä.",
+"en": "My water bottle is empty.",
+"gl": [
+"my",
+"water bottle",
+"is",
+"empty"
+],
+"tp": "s",
+"pt": "Vesi (água) + pullo (garrafa).",
+"n": 4,
+"score": 8.3,
+"id": "2-t10351131",
+"po": "A minha garrafa de água está vazia.",
+"src": 10351131
+},
+{
+"lv": 2,
+"ctx": "You're somewhere you enjoy.",
+"sp": "Mä tykkään tästä paikasta.",
+"wr": "Minä pidän tästä paikasta.",
+"en": "I like this place.",
+"gl": [
+"I",
+"like (needs -sta)",
+"this",
+"place"
+],
+"tp": "f",
+"pt": "\"Tykätä\" pede sempre -sta: gosta-se \"de\" algo, como em português.",
+"n": 4,
+"score": 8.5,
+"id": "2-ilikethisplace",
+"po": "Gosto deste sítio."
+},
+{
+"lv": 2,
+"ctx": "",
+"sp": "Miten sun reissu meni?",
+"wr": "Miten matkasi meni?",
+"en": "How was your trip?",
+"gl": [
+"how",
+"your",
+"trip",
+"went"
+],
+"tp": "f",
+"pt": "Meni é o passado de mennä: \"como foi?\".",
+"n": 4,
+"score": 8.5,
+"id": "2-t4416864",
+"po": "Como correu a tua viagem?",
+"src": 4416864
+},
+{
+"lv": 2,
+"ctx": "",
+"sp": "Sun kakku on tosi hyvää.",
+"wr": "Kakkusi on todella hyvää.",
+"en": "Your cake is really good.",
+"gl": [
+"your",
+"cake",
+"is",
+"really",
+"good"
+],
+"tp": "f",
+"pt": "Comida avaliada pelo sabor: hyvää, no partitivo.",
+"n": 5,
+"score": 8.5,
+"id": "2-t6667941",
+"po": "O teu bolo está ótimo.",
+"src": 6667941
+},
+{
+"lv": 2,
+"ctx": "",
+"sp": "Tää sänky ei oo mukava.",
+"wr": "Tämä sänky ei ole mukava.",
+"en": "This bed isn't comfortable.",
+"gl": [
+"this",
+"bed",
+"not",
+"am",
+"comfortable"
+],
+"tp": "h",
+"pt": "Mukava = confortável, mas também \"simpático\".",
+"n": 5,
+"score": 8.6,
+"id": "2-t5603638",
+"po": "Esta cama não é confortável.",
+"src": 5603638
+},
+{
+"lv": 2,
+"ctx": "",
+"sp": "Saisinks mä lisää kahvii?",
+"wr": "Saisinko lisää kahvia?",
+"en": "Could I have some more coffee?",
+"gl": [
+"could I have",
+"I",
+"more",
+"coffee (partitive)"
+],
+"tp": "s",
+"pt": "Saisinko...? é a forma educada de pedir.",
+"n": 4,
+"score": 8.7,
+"id": "2-t1224164",
+"po": "Podia trazer-me mais café?",
+"src": 1224164
+},
+{
+"lv": 2,
+"ctx": "You're looking for oat milk in a café.",
+"sp": "Onks teillä kauramaitoo?",
+"wr": "Onko teillä kauramaitoa?",
+"en": "Do you have oat milk?",
+"gl": [
+"is there (question)",
+"at you, you have",
+"oat milk (partitive)"
+],
+"tp": "s",
+"pt": "-ko/-kö faz a pergunta. Na fala vira -ks: onko → onks.",
+"n": 3,
+"score": 8.8,
+"id": "2-doyouhaveoatmilk",
+"po": "Têm leite de aveia?"
+},
+{
+"lv": 2,
+"ctx": "",
+"sp": "Mä tykkään tanssia.",
+"wr": "Pidän tanssimisesta.",
+"en": "I like to dance.",
+"gl": [
+"I",
+"like (needs -sta)",
+"dance"
+],
+"tp": "f",
+"pt": "Tykätä aceita o infinitivo. Pitää pede nome + -sta.",
+"n": 3,
+"score": 8.8,
+"id": "2-t6629243",
+"po": "Gosto de dançar.",
+"src": 6629243
+},
+{
+"lv": 2,
+"ctx": "Ask someone to slow down.",
+"sp": "Voitsä puhua hitaammin?",
+"wr": "Voitko puhua hitaammin?",
+"en": "Can you speak more slowly?",
+"gl": [
+"can you",
+"speak",
+"more slowly"
+],
+"tp": "f",
+"pt": "Voitko sä → voitsä. O pronome cola-se ao verbo na fala.",
+"n": 3,
+"score": 8.9,
+"id": "2-canyouspeakmoreslo",
+"po": "Podes falar mais devagar?"
+},
+{
+"lv": 2,
+"ctx": "",
+"sp": "Onks toi sun kämppis?",
+"wr": "Onko tuo sinun kämppäkaverisi?",
+"en": "Is that your roommate?",
+"gl": [
+"is there (question)",
+"that",
+"your",
+"roommate"
+],
+"tp": "h",
+"pt": "Tuo → toi. Kämppis vem de kämppäkaveri.",
+"n": 4,
+"score": 8.9,
+"id": "2-t9989773",
+"po": "Aquele é o teu colega de casa?",
+"src": 9989773
+},
+{
+"lv": 2,
+"ctx": "",
+"sp": "Mä sain eilen sun viestin.",
+"wr": "Sain eilen viestisi.",
+"en": "I got your message yesterday.",
+"gl": [
+"I",
+"got",
+"yesterday",
+"your",
+"message (whole object)"
+],
+"tp": "w",
+"pt": "Saada → sain: recebi. Objeto completo: viestin.",
+"n": 5,
+"score": 8.9,
+"id": "2-t10466294",
+"po": "Recebi ontem a tua mensagem.",
+"src": 10466294
+},
+{
+"lv": 2,
+"ctx": "You're phoning about a flat you saw online.",
+"sp": "Onks asunto vielä vapaa?",
+"wr": "Onko asunto vielä vapaa?",
+"en": "Is the flat still available?",
+"gl": [
+"is (question)",
+"flat",
+"still",
+"free"
+],
+"tp": "h",
+"pt": "\"Vielä\" = ainda. \"Vapaa\" quer dizer livre, disponível.",
+"n": 4,
+"score": 9.0,
+"id": "2-istheflatstillavai",
+"alt": [
+"The flat is still available.",
+"Is the flat already taken?",
+"Is there another flat available?"
+],
+"po": "O apartamento ainda está disponível?"
+},
+{
+"lv": 2,
+"ctx": "Say which city you live in.",
+"sp": "Mä asun Helsingissä.",
+"wr": "Minä asun Helsingissä.",
+"en": "I live in Helsinki.",
+"gl": [
+"I",
+"live",
+"in Helsinki (-ssä = in)"
+],
+"tp": "h",
+"pt": "Helsinki → Helsingissä: o nk muda para ng quando se junta a terminação.",
+"n": 3,
+"score": 9.2,
+"id": "2-iliveinhelsinki",
+"alt": [
+"I'm from Helsinki.",
+"Do you live in Helsinki?",
+"I'm going to Helsinki."
+],
+"po": "Moro em Helsínquia."
+},
+{
+"lv": 2,
+"ctx": "Say how you get to work.",
+"sp": "Mä meen töihin bussilla.",
+"wr": "Minä menen töihin bussilla.",
+"en": "I go to work by bus.",
+"gl": [
+"I",
+"go",
+"to work",
+"by bus (-lla = by, on)"
+],
+"tp": "w",
+"pt": "-lla marca o meio de transporte: bussilla, junalla, metrolla.",
+"n": 4,
+"score": 9.2,
+"id": "2-igotoworkbybus",
+"alt": [
+"I come home from work by bus.",
+"I go to work by train.",
+"Do you go to work by bus?"
+],
+"po": "Vou para o trabalho de autocarro."
+},
+{
+"lv": 2,
+"ctx": "",
+"sp": "Saanks mä käyttää sun puhelinta?",
+"wr": "Saanko käyttää puhelintasi?",
+"en": "May I use your phone?",
+"gl": [
+"may I",
+"I",
+"use",
+"your",
+"phone (partitive)"
+],
+"tp": "s",
+"pt": "Saada + infinitivo = ter autorização. Käyttää pede partitivo.",
+"n": 5,
+"score": 9.3,
+"id": "2-t2318746",
+"po": "Posso usar o teu telemóvel?",
+"src": 2318746
+},
+{
+"lv": 2,
+"ctx": "",
+"sp": "Mä meen töihin kello seittemän.",
+"wr": "Menen töihin kello seitsemän.",
+"en": "I go to work at seven.",
+"gl": [
+"I",
+"go",
+"to work",
+"o'clock",
+"seven"
+],
+"tp": "w",
+"pt": "Horas: kello + número. Seitsemän → seittemän.",
+"n": 5,
+"score": 9.5,
+"id": "2-t2675533",
+"po": "Vou para o trabalho às sete.",
+"src": 2675533
+},
+{
+"lv": 2,
+"ctx": "",
+"sp": "Mä etsin mun avainta.",
+"wr": "Etsin avaintani.",
+"en": "I'm looking for my key.",
+"gl": [
+"I",
+"look for",
+"my",
+"key (partitive)"
+],
+"tp": "h",
+"pt": "Etsiä pede partitivo: ainda não encontraste a chave.",
+"n": 4,
+"score": 9.6,
+"id": "2-t6736722",
+"po": "Estou à procura da minha chave.",
+"src": 6736722
+},
+{
+"lv": 2,
+"ctx": "You've filled in a paper application.",
+"sp": "Mihin mä voin jättää hakemuksen?",
+"wr": "Mihin voin jättää hakemuksen?",
+"en": "Where can I hand in the application?",
+"gl": [
+"where to",
+"I",
+"can",
+"leave",
+"application (whole object)"
+],
+"tp": "h",
+"pt": "\"Mihin\" = para onde. O finlandês deixa coisas \"para\" um sítio, não \"em\".",
+"n": 5,
+"score": 9.8,
+"id": "2-wherecanihandinthe",
+"po": "Onde posso entregar o requerimento?"
+},
+{
+"lv": 2,
+"ctx": "",
+"sp": "Tykkäätsä matkustaa?",
+"wr": "Pidätkö matkustamisesta?",
+"en": "Do you like to travel?",
+"gl": [
+"do you like",
+"travel"
+],
+"tp": "f",
+"pt": "Tykkäätkö sä → tykkäätsä.",
+"n": 2,
+"score": 9.8,
+"id": "2-t5559939",
+"po": "Gostas de viajar?",
+"src": 5559939
+},
+{
+"lv": 2,
+"ctx": "",
+"sp": "Mun tietokone kaatui taas.",
+"wr": "Tietokoneeni kaatui taas.",
+"en": "My computer crashed again.",
+"gl": [
+"my",
+"computer",
+"crashed, fell",
+"again"
+],
+"tp": "w",
+"pt": "Kaatua = cair, tal como \"ir abaixo\".",
+"n": 4,
+"score": 9.8,
+"id": "2-t11860980",
+"po": "O meu computador foi abaixo outra vez.",
+"src": 11860980
+},
+{
+"lv": 2,
+"ctx": "",
+"sp": "Onks tässä lähellä pankkiautomaattii?",
+"wr": "Onko tässä lähistöllä pankkiautomaattia?",
+"en": "Is there a cash machine near here?",
+"gl": [
+"is there (question)",
+"here, in this",
+"near",
+"cash machine (partitive)"
+],
+"tp": "s",
+"pt": "\"Há algum...?\" pede partitivo.",
+"n": 4,
+"score": 9.8,
+"id": "2-t9837583",
+"po": "Há algum multibanco aqui perto?",
+"src": 9837583
+},
+{
+"lv": 2,
+"ctx": "",
+"sp": "Mä opiskelen yliopistossa.",
+"wr": "Opiskelen yliopistossa.",
+"en": "I study at university.",
+"gl": [
+"I",
+"study",
+"at university"
+],
+"tp": "f",
+"pt": "Yliopisto + -ssa = na universidade.",
+"n": 3,
+"score": 9.8,
+"id": "2-t6981958",
+"po": "Estudo na universidade.",
+"src": 6981958
+},
+{
+"lv": 2,
+"ctx": "You need to know the shop's closing time.",
+"sp": "Mihin aikaan kauppa menee kiinni?",
+"wr": "Mihin aikaan kauppa menee kiinni?",
+"en": "What time does the shop close?",
+"gl": [
+"to which",
+"time",
+"shop",
+"goes",
+"closed"
+],
+"tp": "s",
+"pt": "\"Mennä kiinni\" = fechar. O verbo e o kiinni andam juntos.",
+"n": 5,
+"score": 10.3,
+"id": "2-whattimedoesthesho",
+"alt": [
+"What time does the shop open?",
+"Is the shop closed now?",
+"Where is the shop that's open?"
+],
+"po": "A que horas fecha a loja?"
+},
+{
+"lv": 2,
+"ctx": "",
+"sp": "Mä nousin väärään bussiin.",
+"wr": "Nousin väärään bussiin.",
+"en": "I got on the wrong bus.",
+"gl": [
+"I",
+"got on",
+"into the wrong",
+"into the bus"
+],
+"tp": "s",
+"pt": "Entra-se \"para dentro\": bussi → bussiin.",
+"n": 4,
+"score": 10.7,
+"id": "2-t2949351",
+"po": "Apanhei o autocarro errado.",
+"src": 2949351
+},
+{
+"lv": 3,
+"ctx": "You need a hand.",
+"sp": "Voisitsä auttaa mua?",
+"wr": "Voisitko auttaa minua?",
+"en": "Could you help me?",
+"gl": [
+"could you",
+"help",
+"me (partitive)"
+],
+"tp": "s",
+"pt": "Voisitko sä → voisitsä. \"Auttaa\" pede partitivo: mua / minua.",
+"n": 3,
+"score": 7.4,
+"id": "3-couldyouhelpme",
+"po": "Podias ajudar-me?"
+},
+{
+"lv": 3,
+"ctx": "Ask what a friend got up to yesterday.",
+"sp": "Mitä sä teit eilen?",
+"wr": "Mitä sinä teit eilen?",
+"en": "What did you do yesterday?",
+"gl": [
+"what",
+"you",
+"did",
+"yesterday"
+],
+"tp": "f",
+"pt": "O passado forma-se muitas vezes com -i-: teet → teit.",
+"n": 4,
+"score": 7.7,
+"id": "3-whatdidyoudoyester",
+"po": "O que fizeste ontem?"
+},
+{
+"lv": 3,
+"ctx": "",
+"sp": "Mitä sä haluut tehdä huomenna?",
+"wr": "Mitä haluat tehdä huomenna?",
+"en": "What do you want to do tomorrow?",
+"gl": [
+"what",
+"you",
+"want",
+"do",
+"tomorrow"
+],
+"tp": "f",
+"pt": "Haluta + infinitivo, como \"querer fazer\".",
+"n": 5,
+"score": 7.7,
+"id": "3-t5149014",
+"po": "O que queres fazer amanhã?",
+"src": 5149014
+},
+{
+"lv": 3,
+"ctx": "",
+"sp": "Laskussa on virhe.",
+"wr": "Laskussa on virhe.",
+"en": "There's a mistake in the bill.",
+"gl": [
+"in the bill",
+"is",
+"mistake"
+],
+"tp": "s",
+"pt": "\"Há\" = lugar + on + coisa.",
+"n": 3,
+"score": 8.2,
+"id": "3-t3747795",
+"po": "Há um erro na conta.",
+"src": 3747795
+},
+{
+"lv": 3,
+"ctx": "",
+"sp": "Voi ei! Mä unohdin mun lompakon!",
+"wr": "Voi ei! Unohdin lompakkoni!",
+"en": "Oh no! I forgot my wallet!",
+"gl": [
+"oh",
+"not",
+"I",
+"forgot",
+"my",
+"wallet (whole object)"
+],
+"tp": "s",
+"pt": "Lompakko → lompakon: kk passa a k.",
+"n": 6,
+"score": 8.4,
+"id": "3-t6567933",
+"po": "Oh não! Esqueci-me da carteira!",
+"src": 6567933
+},
+{
+"lv": 3,
+"ctx": "Winter small talk.",
+"sp": "Täällä on tosi kylmä tänään.",
+"wr": "Täällä on todella kylmä tänään.",
+"en": "It's really cold here today.",
+"gl": [
+"here",
+"is",
+"really",
+"cold",
+"today"
+],
+"tp": "f",
+"pt": "O tempo não precisa de sujeito: \"aqui está frio\". Tosi = muito, na fala.",
+"n": 5,
+"score": 8.6,
+"id": "3-itsreallycoldheret",
+"po": "Hoje está mesmo frio aqui."
+},
+{
+"lv": 3,
+"ctx": "",
+"sp": "Mä tarviin sen mahdollisimman pian.",
+"wr": "Tarvitsen sen mahdollisimman pian.",
+"en": "I need it as soon as possible.",
+"gl": [
+"I",
+"need",
+"it (object)",
+"as ... as possible",
+"soon"
+],
+"tp": "w",
+"pt": "Mahdollisimman + advérbio = o mais... possível.",
+"n": 5,
+"score": 8.6,
+"id": "3-t6564472",
+"po": "Preciso disso o mais depressa possível.",
+"src": 6564472
+},
+{
+"lv": 3,
+"ctx": "Explain why you're leaving now.",
+"sp": "Mun pitää käydä kaupassa.",
+"wr": "Minun pitää käydä kaupassa.",
+"en": "I have to go to the shop.",
+"gl": [
+"my: needs genitive",
+"must",
+"visit, pop in",
+"at the shop"
+],
+"tp": "s",
+"pt": "Obrigação: genitivo + pitää. Mun pitää = eu tenho de. O verbo não muda.",
+"n": 4,
+"score": 8.8,
+"id": "3-ihavetogototheshop",
+"po": "Tenho de ir às compras."
+},
+{
+"lv": 3,
+"ctx": "",
+"sp": "Mä en oo koskaan käyny Pariisissa.",
+"wr": "En ole koskaan käynyt Pariisissa.",
+"en": "I've never been to Paris.",
+"gl": [
+"I",
+"don't (I)",
+"am",
+"ever, never",
+"visited",
+"in Paris"
+],
+"tp": "f",
+"pt": "Käydä + -ssa = ter estado, ter ido a.",
+"n": 6,
+"score": 9.1,
+"id": "3-t6595129",
+"po": "Nunca fui a Paris.",
+"src": 6595129
+},
+{
+"lv": 3,
+"ctx": "",
+"sp": "Mä nään sut ens viikolla.",
+"wr": "Näen sinut ensi viikolla.",
+"en": "I'll see you next week.",
+"gl": [
+"I",
+"see",
+"you (object)",
+"next",
+"in the week"
+],
+"tp": "f",
+"pt": "Sinut → sut. Ensi viikolla = na próxima semana.",
+"n": 5,
+"score": 9.1,
+"id": "3-t3748083",
+"po": "Vemo-nos na próxima semana.",
+"src": 3748083
+},
+{
+"lv": 3,
+"ctx": "You're locked out.",
+"sp": "Mä unohdin mun avaimet kotiin.",
+"wr": "Unohdin avaimeni kotiin.",
+"en": "I forgot my keys at home.",
+"gl": [
+"I",
+"forgot",
+"my",
+"keys",
+"to home: Finnish forgets things into a place"
+],
+"tp": "h",
+"pt": "Esquecer uma coisa \"para\" um sítio: kotiin, não kotona.",
+"n": 5,
+"score": 9.2,
+"id": "3-iforgotmykeysathom",
+"alt": [
+"I found my keys at home.",
+"I forgot my keys at work.",
+"Did you forget your keys at home?"
+],
+"po": "Esqueci-me das chaves em casa."
+},
+{
+"lv": 3,
+"ctx": "You've chosen something at the counter.",
+"sp": "Mä ottaisin tän, kiitos.",
+"wr": "Ottaisin tämän, kiitos.",
+"en": "I'd take this one, please.",
+"gl": [
+"I",
+"would take",
+"this (object)",
+"please, thanks"
+],
+"tp": "s",
+"pt": "-isi- é o condicional: otan → ottaisin. Soa mais educado, como \"queria\".",
+"n": 4,
+"score": 9.3,
+"id": "3-idtakethisonepleas",
+"po": "Queria este, por favor."
+},
+{
+"lv": 3,
+"ctx": "",
+"sp": "Mun pitää siivota mun huone.",
+"wr": "Minun pitää siivota huoneeni.",
+"en": "I have to clean my room.",
+"gl": [
+"my",
+"must",
+"clean",
+"my",
+"room"
+],
+"tp": "h",
+"pt": "Depois de mun pitää, o objeto fica na forma base: huone.",
+"n": 5,
+"score": 9.4,
+"id": "3-t6638339",
+"po": "Tenho de arrumar o meu quarto.",
+"src": 6638339
+},
+{
+"lv": 3,
+"ctx": "",
+"sp": "Minne mä laitoin mun takin?",
+"wr": "Minne laitoin takkini?",
+"en": "Where did I put my coat?",
+"gl": [
+"where to",
+"I",
+"put",
+"my",
+"coat (whole object)"
+],
+"tp": "s",
+"pt": "Pôr é movimento, por isso minne (para onde).",
+"n": 5,
+"score": 9.5,
+"id": "3-t4145298",
+"po": "Onde é que pus o meu casaco?",
+"src": 4145298
+},
+{
+"lv": 3,
+"ctx": "",
+"sp": "Kauppa on auki koko päivän.",
+"wr": "Kauppa on auki koko päivän.",
+"en": "The shop is open all day.",
+"gl": [
+"shop",
+"is",
+"open",
+"whole",
+"day"
+],
+"tp": "s",
+"pt": "Duração: koko päivän, com -n.",
+"n": 5,
+"score": 9.5,
+"id": "3-t1845381",
+"po": "A loja está aberta todo o dia.",
+"src": 1845381
+},
+{
+"lv": 3,
+"ctx": "You're hungry at the office. Explain why.",
+"sp": "Mä en ehtiny syödä aamupalaa.",
+"wr": "En ehtinyt syödä aamupalaa.",
+"en": "I didn't have time to eat breakfast.",
+"gl": [
+"I",
+"didn't (I)",
+"have time",
+"eat",
+"breakfast (partitive)"
+],
+"tp": "w",
+"pt": "Negativa no passado: en + particípio. Na fala o -nyt encurta: ehtinyt → ehtiny.",
+"n": 5,
+"score": 9.6,
+"id": "3-ididnthavetimetoea",
+"alt": [
+"I don't have time to eat breakfast.",
+"I had time to eat breakfast.",
+"I didn't want to eat breakfast."
+],
+"po": "Não tive tempo de tomar o pequeno-almoço."
+},
+{
+"lv": 3,
+"ctx": "",
+"sp": "Mun täytyy jutella sun kanssa hetki.",
+"wr": "Minun täytyy jutella kanssasi hetki.",
+"en": "I need to talk to you for a moment.",
+"gl": [
+"my",
+"must",
+"chat",
+"your",
+"with",
+"a moment"
+],
+"tp": "w",
+"pt": "Kanssa = com, e vem depois da pessoa: sun kanssa.",
+"n": 6,
+"score": 9.6,
+"id": "3-t4409336",
+"po": "Preciso de falar contigo um momento.",
+"src": 4409336
+},
+{
+"lv": 3,
+"ctx": "The clerk asks how you made your appointment.",
+"sp": "Mä varasin ajan netissä.",
+"wr": "Varasin ajan netissä.",
+"en": "I booked the appointment online.",
+"gl": [
+"I",
+"booked",
+"time (whole object)",
+"online"
+],
+"tp": "h",
+"pt": "Aika → ajan: objeto completo no genitivo. O k cai e aparece um j.",
+"n": 4,
+"score": 9.7,
+"id": "3-ibookedtheappointm",
+"po": "Fiz a marcação pela internet."
+},
+{
+"lv": 3,
+"ctx": "Say when you moved.",
+"sp": "Me muutettiin tänne viime kuussa.",
+"wr": "Muutimme tänne viime kuussa.",
+"en": "We moved here last month.",
+"gl": [
+"we",
+"moved",
+"to here",
+"last",
+"in the month"
+],
+"tp": "h",
+"pt": "\"Viime kuussa\" = no mês passado. Tänne indica movimento para cá.",
+"n": 5,
+"score": 9.8,
+"id": "3-wemovedherelastmon",
+"po": "Mudámo-nos para cá no mês passado."
+},
+{
+"lv": 3,
+"ctx": "",
+"sp": "Haluisitsä mennä kävelylle mun kanssa?",
+"wr": "Haluaisitko mennä kävelylle kanssani?",
+"en": "Would you like to go for a walk with me?",
+"gl": [
+"would you like",
+"go",
+"for a walk",
+"my",
+"with"
+],
+"tp": "f",
+"pt": "Haluaisitko é mais suave do que haluatko.",
+"n": 5,
+"score": 9.8,
+"id": "3-t5167866",
+"po": "Queres ir dar um passeio comigo?",
+"src": 5167866
+},
+{
+"lv": 3,
+"ctx": "",
+"sp": "Mä tykkään tästä työstä tosi paljon.",
+"wr": "Pidän tästä työstä todella paljon.",
+"en": "I like this job a lot.",
+"gl": [
+"I",
+"like (needs -sta)",
+"this",
+"work (-stä)",
+"really",
+"how much"
+],
+"tp": "w",
+"pt": "Tämä työ → tästä työstä: os dois levam -sta/-stä.",
+"n": 6,
+"score": 9.9,
+"id": "3-t6569645",
+"po": "Gosto muito deste trabalho.",
+"src": 6569645
+},
+{
+"lv": 3,
+"ctx": "",
+"sp": "Voitsä korjata mun tietokoneen?",
+"wr": "Voitko korjata tietokoneeni?",
+"en": "Can you fix my computer?",
+"gl": [
+"can you",
+"fix",
+"my",
+"computer (whole object)"
+],
+"tp": "w",
+"pt": "Objeto completo no genitivo: tietokoneen.",
+"n": 4,
+"score": 9.9,
+"id": "3-t6094600",
+"po": "Consegues arranjar o meu computador?",
+"src": 6094600
+},
+{
+"lv": 3,
+"ctx": "",
+"sp": "Tykkäätsä sun uudesta työstä?",
+"wr": "Pidätkö uudesta työstäsi?",
+"en": "Do you like your new job?",
+"gl": [
+"do you like",
+"your",
+"new (-sta)",
+"work (-stä)"
+],
+"tp": "w",
+"pt": "Uusi → uudesta: s passa a d.",
+"n": 4,
+"score": 10.0,
+"id": "3-t6640259",
+"po": "Gostas do teu novo emprego?",
+"src": 6640259
+},
+{
+"lv": 3,
+"ctx": "Ask for a flat viewing.",
+"sp": "Voisinks mä tulla katsomaan asuntoo?",
+"wr": "Voisinko tulla katsomaan asuntoa?",
+"en": "Could I come and see the flat?",
+"gl": [
+"could I (question)",
+"I",
+"come",
+"to look at",
+"flat (partitive)"
+],
+"tp": "h",
+"pt": "Tulla + -maan/-mään: vir para fazer algo. Tulla katsomaan = vir ver.",
+"n": 5,
+"score": 10.1,
+"id": "3-couldicomeandseeth",
+"alt": [
+"Could you come and see the flat?",
+"I came to see the flat.",
+"Could I rent the flat?"
+],
+"po": "Podia ir ver o apartamento?"
+},
+{
+"lv": 3,
+"ctx": "",
+"sp": "Mun pitää ostaa uus reppu.",
+"wr": "Minun pitää ostaa uusi reppu.",
+"en": "I need to buy a new backpack.",
+"gl": [
+"my",
+"must",
+"buy",
+"new",
+"backpack"
+],
+"tp": "s",
+"pt": "Outra vez pitää com objeto na forma base.",
+"n": 5,
+"score": 10.1,
+"id": "3-t9061269",
+"po": "Tenho de comprar uma mochila nova.",
+"src": 9061269
+},
+{
+"lv": 3,
+"ctx": "",
+"sp": "Mä ostin tän tulostimen eilen.",
+"wr": "Ostin tämän tulostimen eilen.",
+"en": "I bought this printer yesterday.",
+"gl": [
+"I",
+"bought",
+"this (object)",
+"printer (whole object)",
+"yesterday"
+],
+"tp": "w",
+"pt": "Tämän → tän na fala.",
+"n": 5,
+"score": 10.2,
+"id": "3-t6631284",
+"po": "Comprei esta impressora ontem.",
+"src": 6631284
+},
+{
+"lv": 3,
+"ctx": "",
+"sp": "Mä en haluu asuu isossa kaupungissa.",
+"wr": "En halua asua isossa kaupungissa.",
+"en": "I don't want to live in a big city.",
+"gl": [
+"I",
+"don't (I)",
+"want",
+"live",
+"in a big",
+"in a city"
+],
+"tp": "h",
+"pt": "O adjetivo leva a mesma terminação: isossa kaupungissa.",
+"n": 6,
+"score": 10.3,
+"id": "3-t3999082",
+"po": "Não quero viver numa cidade grande.",
+"src": 3999082
+},
+{
+"lv": 3,
+"ctx": "",
+"sp": "Voitsä kertoo mulle, mitä tapahtu?",
+"wr": "Voitko kertoa minulle, mitä tapahtui?",
+"en": "Can you tell me what happened?",
+"gl": [
+"can you",
+"tell",
+"to me",
+"what",
+"happened"
+],
+"tp": "f",
+"pt": "Kertoa jollekin: contar \"a\" alguém leva -lle.",
+"n": 5,
+"score": 10.5,
+"id": "3-t7264666",
+"po": "Podes contar-me o que aconteceu?",
+"src": 7264666
+},
+{
+"lv": 3,
+"ctx": "Say what the two of you did last night.",
+"sp": "Me käytiin saunassa eilen illalla.",
+"wr": "Kävimme saunassa eilen illalla.",
+"en": "We went to the sauna last night.",
+"gl": [
+"we",
+"visited, went",
+"in the sauna",
+"yesterday",
+"in the evening"
+],
+"tp": "f",
+"pt": "Na fala, \"nós\" usa a forma passiva: me käytiin, em vez de kävimme.",
+"n": 5,
+"score": 10.8,
+"id": "3-wewenttothesaunala",
+"po": "Fomos à sauna ontem à noite."
+},
+{
+"lv": 3,
+"ctx": "Invite a colleague for coffee.",
+"sp": "Mennäänks kahville töiden jälkeen?",
+"wr": "Menemmekö kahville töiden jälkeen?",
+"en": "Shall we go for coffee after work?",
+"gl": [
+"shall we go",
+"for coffee",
+"work (genitive)",
+"after"
+],
+"tp": "w",
+"pt": "\"Mennäänks?\" é um convite: \"vamos?\". Töiden jälkeen = depois do trabalho.",
+"n": 4,
+"score": 10.9,
+"id": "3-shallwegoforcoffee",
+"alt": [
+"Shall we go for coffee before work?",
+"We went for coffee after work.",
+"Shall we go for lunch after work?"
+],
+"po": "Vamos tomar um café depois do trabalho?"
+},
+{
+"lv": 3,
+"ctx": "",
+"sp": "Mä haluisin varata pöydän kahdelle.",
+"wr": "Haluaisin varata pöydän kahdelle.",
+"en": "I'd like to book a table for two.",
+"gl": [
+"I",
+"would like",
+"book",
+"table (whole object)",
+"for two"
+],
+"tp": "s",
+"pt": "Pöytä → pöydän. Kahdelle = para dois.",
+"n": 5,
+"score": 10.9,
+"id": "3-t3747825",
+"po": "Queria reservar uma mesa para dois.",
+"src": 3747825
+},
+{
+"lv": 3,
+"ctx": "",
+"sp": "Mä jätin mun hanskat kirjastoon.",
+"wr": "Jätin hanskani kirjastoon.",
+"en": "I left my gloves in the library.",
+"gl": [
+"I",
+"left",
+"my",
+"gloves",
+"in (to) the library"
+],
+"tp": "f",
+"pt": "Deixar algo \"para\" um sítio: kirjastoon.",
+"n": 5,
+"score": 11.0,
+"id": "3-t6604410",
+"po": "Deixei as luvas na biblioteca.",
+"src": 6604410
+},
+{
+"lv": 3,
+"ctx": "",
+"sp": "Mä söin aamiaisen mun parvekkeella.",
+"wr": "Söin aamiaisen parvekkeellani.",
+"en": "I ate breakfast on my balcony.",
+"gl": [
+"I",
+"ate",
+"breakfast (whole object)",
+"my",
+"on the balcony"
+],
+"tp": "h",
+"pt": "Syödä → söin. Aamiainen → aamiaisen.",
+"n": 5,
+"score": 11.2,
+"id": "3-t7082890",
+"po": "Tomei o pequeno-almoço na minha varanda.",
+"src": 7082890
+},
+{
+"lv": 4,
+"ctx": "",
+"sp": "Kaikki tulee menemään hyvin.",
+"wr": "Kaikki tulee menemään hyvin.",
+"en": "Everything will be fine.",
+"gl": [
+"everything",
+"comes, will",
+"to go",
+"well"
+],
+"tp": "w",
+"pt": "Tulla + -maan/-mään pode exprimir o futuro.",
+"n": 4,
+"score": 8.3,
+"id": "4-t3748504",
+"po": "Vai correr tudo bem.",
+"src": 3748504
+},
+{
+"lv": 4,
+"ctx": "Ask the landlord about the deposit.",
+"sp": "Kuinka iso vuokravakuus on?",
+"wr": "Kuinka iso vuokravakuus on?",
+"en": "How big is the rental deposit?",
+"gl": [
+"how",
+"big",
+"rental deposit",
+"is"
+],
+"tp": "h",
+"pt": "Kuinka + adjetivo = quão. Vuokra (renda) + vakuus (caução).",
+"n": 4,
+"score": 8.7,
+"id": "4-howbigistherentald",
+"po": "De quanto é a caução?"
+},
+{
+"lv": 4,
+"ctx": "",
+"sp": "Ootsä nähny ton leffan?",
+"wr": "Oletko nähnyt tuon elokuvan?",
+"en": "Have you seen that film?",
+"gl": [
+"have you",
+"seen",
+"that (object)",
+"film (whole object)"
+],
+"tp": "f",
+"pt": "Tuon → ton, elokuva → leffa.",
+"n": 4,
+"score": 9.0,
+"id": "4-t7585726",
+"po": "Já viste esse filme?",
+"src": 7585726
+},
+{
+"lv": 4,
+"ctx": "",
+"sp": "Mä oon täysin eri mieltä sun kanssa.",
+"wr": "Olen täysin eri mieltä kanssasi.",
+"en": "I completely disagree with you.",
+"gl": [
+"I",
+"am",
+"completely",
+"different",
+"of opinion",
+"your",
+"with"
+],
+"tp": "w",
+"pt": "Olla eri mieltä = discordar. Samaa mieltä = concordar.",
+"n": 7,
+"score": 9.6,
+"id": "4-t5216111",
+"po": "Discordo totalmente de ti.",
+"src": 5216111
+},
+{
+"lv": 4,
+"ctx": "",
+"sp": "Mä meen kauppaan. Tarviitsä jotain?",
+"wr": "Menen kauppaan. Tarvitsetko jotain?",
+"en": "I'm going to the shop. Do you need anything?",
+"gl": [
+"I",
+"go",
+"to the shop",
+"do you need",
+"something"
+],
+"tp": "s",
+"pt": "Kauppa → kauppaan: para dentro da loja.",
+"n": 5,
+"score": 9.7,
+"id": "4-t8823699",
+"po": "Vou às compras. Precisas de alguma coisa?",
+"src": 8823699
+},
+{
+"lv": 4,
+"ctx": "",
+"sp": "Mä luulin, et sä ymmärsit sen.",
+"wr": "Luulin, että ymmärsit sen.",
+"en": "I thought you understood that.",
+"gl": [
+"I",
+"thought (wrongly)",
+"that",
+"you",
+"understood",
+"it (object)"
+],
+"tp": "f",
+"pt": "Luulla: pensaste, mas afinal não era assim.",
+"n": 6,
+"score": 9.7,
+"id": "4-t7072221",
+"po": "Pensei que tinhas percebido isso.",
+"src": 7072221
+},
+{
+"lv": 4,
+"ctx": "Ask if someone has been up north.",
+"sp": "Ootsä ikinä käyny Lapissa?",
+"wr": "Oletko koskaan käynyt Lapissa?",
+"en": "Have you ever been to Lapland?",
+"gl": [
+"have you",
+"ever",
+"visited",
+"in Lapland"
+],
+"tp": "f",
+"pt": "Perfeito: olla + particípio. Oletko sä → ootsä, käynyt → käyny.",
+"n": 4,
+"score": 9.8,
+"id": "4-haveyoueverbeentol",
+"po": "Já alguma vez foste à Lapónia?"
+},
+{
+"lv": 4,
+"ctx": "Someone asks how the flat hunt is going.",
+"sp": "Me ei olla vielä löydetty asuntoo.",
+"wr": "Emme ole vielä löytäneet asuntoa.",
+"en": "We haven't found a flat yet.",
+"gl": [
+"we",
+"not",
+"have",
+"yet",
+"found",
+"flat (partitive after a negative)"
+],
+"tp": "h",
+"pt": "Negativa: o objeto passa a partitivo. Na fala, \"me ei olla\" = emme ole.",
+"n": 6,
+"score": 9.8,
+"id": "4-wehaventfoundaflat",
+"alt": [
+"We've already found a flat.",
+"We don't need a flat yet.",
+"They haven't found a flat yet."
+],
+"po": "Ainda não encontrámos casa."
+},
+{
+"lv": 4,
+"ctx": "",
+"sp": "Mä tarviin sun apua yhteen juttuun.",
+"wr": "Tarvitsen apuasi yhteen asiaan.",
+"en": "I need your help with something.",
+"gl": [
+"I",
+"need",
+"your",
+"help (partitive)",
+"into one",
+"thing (to)"
+],
+"tp": "w",
+"pt": "Ajuda \"para\" algo: juttu → juttuun.",
+"n": 6,
+"score": 9.8,
+"id": "4-t5368531",
+"po": "Preciso da tua ajuda numa coisa.",
+"src": 5368531
+},
+{
+"lv": 4,
+"ctx": "",
+"sp": "Me mennään rannalle. Tuutsä mukaan?",
+"wr": "Menemme rannalle. Tuletko mukaan?",
+"en": "We're going to the beach. Are you coming?",
+"gl": [
+"we",
+"let's go",
+"to the beach",
+"are you coming",
+"along"
+],
+"tp": "f",
+"pt": "Tuletko sä → tuutsä. Mukaan = connosco, junto.",
+"n": 5,
+"score": 9.9,
+"id": "4-t8286169",
+"po": "Vamos à praia. Vens connosco?",
+"src": 8286169
+},
+{
+"lv": 4,
+"ctx": "Ask for a document.",
+"sp": "Voitsä lähettää sen mulle sähköpostilla?",
+"wr": "Voitko lähettää sen minulle sähköpostilla?",
+"en": "Can you send it to me by email?",
+"gl": [
+"can you",
+"send",
+"it (object)",
+"to me",
+"by email"
+],
+"tp": "w",
+"pt": "-lla também marca o meio: sähköpostilla = por email.",
+"n": 5,
+"score": 10.2,
+"id": "4-canyousendittomeby",
+"po": "Podes enviar-me isso por email?"
+},
+{
+"lv": 4,
+"ctx": "",
+"sp": "Mä unohdin, mitä mä olin sanomassa.",
+"wr": "Unohdin, mitä olin sanomassa.",
+"en": "I forgot what I was going to say.",
+"gl": [
+"I",
+"forgot",
+"what",
+"I",
+"was",
+"about to say"
+],
+"tp": "w",
+"pt": "Olin sanomassa = estava para dizer.",
+"n": 6,
+"score": 10.3,
+"id": "4-t5531105",
+"po": "Esqueci-me do que ia dizer.",
+"src": 5531105
+},
+{
+"lv": 4,
+"ctx": "",
+"sp": "Mä en tiedä, missä mun avaimet on.",
+"wr": "En tiedä, missä avaimeni ovat.",
+"en": "I don't know where my keys are.",
+"gl": [
+"I",
+"don't (I)",
+"know",
+"where, in what (-ssä = in)",
+"my",
+"keys",
+"is"
+],
+"tp": "h",
+"pt": "Na fala usa-se on também no plural.",
+"n": 7,
+"score": 10.5,
+"id": "4-t6594173",
+"po": "Não sei onde estão as minhas chaves.",
+"src": 6594173
+},
+{
+"lv": 4,
+"ctx": "",
+"sp": "Anteeks, et mä unohdin soittaa sulle.",
+"wr": "Anteeksi, että unohdin soittaa sinulle.",
+"en": "Sorry I forgot to call you.",
+"gl": [
+"sorry",
+"that",
+"I",
+"forgot",
+"call",
+"to you"
+],
+"tp": "w",
+"pt": "Anteeksi, että... = desculpa ter...",
+"n": 6,
+"score": 10.6,
+"id": "4-t9061266",
+"po": "Desculpa ter-me esquecido de te ligar.",
+"src": 9061266
+},
+{
+"lv": 4,
+"ctx": "",
+"sp": "Mä en tuu enää toimeen naapureiden kanssa.",
+"wr": "En tule enää toimeen naapureiden kanssa.",
+"en": "I can't get along with the neighbours any more.",
+"gl": [
+"I",
+"don't (I)",
+"come",
+"any more",
+"toimeen tulla: get along",
+"neighbours (genitive)",
+"with"
+],
+"tp": "h",
+"pt": "Tulla toimeen jonkun kanssa = dar-se bem com alguém.",
+"n": 7,
+"score": 10.7,
+"id": "4-t3106829",
+"po": "Já não me dou bem com os vizinhos.",
+"src": 3106829
+},
+{
+"lv": 4,
+"ctx": "Someone asks how long you've been learning.",
+"sp": "Mä oon opiskellu suomee puol vuotta.",
+"wr": "Olen opiskellut suomea puoli vuotta.",
+"en": "I've studied Finnish for half a year.",
+"gl": [
+"I",
+"have",
+"studied",
+"Finnish (partitive)",
+"half",
+"year (partitive)"
+],
+"tp": "f",
+"pt": "Em português diz-se \"estudo há meio ano\". O finlandês usa o perfeito.",
+"n": 6,
+"score": 10.9,
+"id": "4-ivestudiedfinnishf",
+"po": "Estudo finlandês há meio ano."
+},
+{
+"lv": 4,
+"ctx": "",
+"sp": "Mä luulen, että meillä on tarpeeks rahaa.",
+"wr": "Luulen, että meillä on tarpeeksi rahaa.",
+"en": "I think we have enough money.",
+"gl": [
+"I",
+"think",
+"that",
+"we have (at us)",
+"is",
+"enough",
+"money (partitive)"
+],
+"tp": "f",
+"pt": "Tarpeeksi + partitivo = suficiente.",
+"n": 7,
+"score": 11.0,
+"id": "4-t7024260",
+"po": "Acho que temos dinheiro suficiente.",
+"src": 7024260
+},
+{
+"lv": 4,
+"ctx": "Explain why you missed something.",
+"sp": "Mä en tullu, koska mä olin kipeenä.",
+"wr": "En tullut, koska olin kipeänä.",
+"en": "I didn't come because I was ill.",
+"gl": [
+"I",
+"didn't (I)",
+"come",
+"because",
+"I",
+"was",
+"ill (as an ill person)"
+],
+"tp": "w",
+"pt": "\"Kipeänä\" está no essivo (-na/-nä): \"no estado de doente\".",
+"n": 7,
+"score": 11.2,
+"id": "4-ididntcomebecausei",
+"alt": [
+"I came even though I was ill.",
+"I won't come because I'm ill.",
+"You didn't come because you were ill."
+],
+"po": "Não fui porque estava doente."
+},
+{
+"lv": 4,
+"ctx": "",
+"sp": "Mua väsyttää. Mä meen nukkumaan. Hyvää yötä.",
+"wr": "Minua väsyttää. Menen nukkumaan. Hyvää yötä.",
+"en": "I'm tired. I'm going to bed. Good night.",
+"gl": [
+"me (partitive)",
+"makes tired",
+"I",
+"go",
+"to sleep",
+"good",
+"night (partitive)"
+],
+"tp": "f",
+"pt": "Mennä nukkumaan = ir dormir.",
+"n": 7,
+"score": 11.2,
+"id": "4-t6307152",
+"po": "Estou com sono. Vou dormir. Boa noite.",
+"src": 6307152
+},
+{
+"lv": 4,
+"ctx": "",
+"sp": "Mä näin eilen tosi mielenkiintosen dokkarin.",
+"wr": "Näin eilen todella mielenkiintoisen dokumentin.",
+"en": "I saw a really interesting documentary yesterday.",
+"gl": [
+"I",
+"saw",
+"yesterday",
+"really",
+"interesting (whole object)",
+"documentary (whole object)"
+],
+"tp": "f",
+"pt": "Adjetivo e nome ficam ambos no genitivo.",
+"n": 6,
+"score": 11.2,
+"id": "4-t8458226",
+"po": "Ontem vi um documentário muito interessante.",
+"src": 8458226
+},
+{
+"lv": 4,
+"ctx": "Give your opinion after a flat viewing.",
+"sp": "Mun mielestä tää asunto on liian kallis.",
+"wr": "Minun mielestäni tämä asunto on liian kallis.",
+"en": "I think this flat is too expensive.",
+"gl": [
+"my",
+"in (my) opinion",
+"this",
+"flat",
+"is",
+"too",
+"expensive"
+],
+"tp": "h",
+"pt": "\"Mun mielestä\" = na minha opinião. É a forma normal de dizer \"acho que\".",
+"n": 7,
+"score": 11.3,
+"id": "4-ithinkthisflatisto",
+"po": "Acho que este apartamento é demasiado caro."
+},
+{
+"lv": 4,
+"ctx": "You need a pharmacy.",
+"sp": "Tiiätsä, missä lähin apteekki on?",
+"wr": "Tiedätkö, missä lähin apteekki on?",
+"en": "Do you know where the nearest pharmacy is?",
+"gl": [
+"do you know",
+"where",
+"nearest",
+"pharmacy",
+"is"
+],
+"tp": "s",
+"pt": "Na pergunta indireta, o verbo vem depois do sujeito: missä apteekki on.",
+"n": 5,
+"score": 11.4,
+"id": "4-doyouknowwherethen",
+"po": "Sabes onde fica a farmácia mais próxima?"
+},
+{
+"lv": 4,
+"ctx": "You arrived at the wrong time.",
+"sp": "Mä luulin, et kokous alkaa yhdeksältä.",
+"wr": "Luulin, että kokous alkaa yhdeksältä.",
+"en": "I thought the meeting started at nine.",
+"gl": [
+"I",
+"thought (wrongly)",
+"that",
+"meeting",
+"starts",
+"at nine (-ltä)"
+],
+"tp": "w",
+"pt": "\"Luulla\" é achar e estar enganado. Para opinião verdadeira, usa \"mun mielestä\".",
+"n": 6,
+"score": 11.8,
+"id": "4-ithoughtthemeeting",
+"alt": [
+"I know the meeting starts at nine.",
+"I thought the meeting ended at nine.",
+"I thought the meeting started at eight."
+],
+"po": "Pensei que a reunião começava às nove."
+},
+{
+"lv": 4,
+"ctx": "",
+"sp": "Mun asunto on viiden minuutin päässä asemalta.",
+"wr": "Asuntoni on viiden minuutin päässä asemalta.",
+"en": "My flat is five minutes from the station.",
+"gl": [
+"my",
+"flat",
+"is",
+"five (genitive)",
+"minute (genitive)",
+"at a distance of",
+"from the station"
+],
+"tp": "h",
+"pt": "Distância: genitivo + päässä + -lta.",
+"n": 7,
+"score": 11.8,
+"id": "4-t10624046",
+"po": "A minha casa fica a cinco minutos da estação.",
+"src": 10624046
+},
+{
+"lv": 4,
+"ctx": "",
+"sp": "Tää asunto on liian suuri yhelle ihmiselle.",
+"wr": "Tämä asunto on liian suuri yhdelle ihmiselle.",
+"en": "This flat is too big for one person.",
+"gl": [
+"this",
+"flat",
+"is",
+"too",
+"big",
+"for one",
+"for a person"
+],
+"tp": "h",
+"pt": "Liian = demasiado. -lle = para alguém.",
+"n": 7,
+"score": 11.9,
+"id": "4-t10523122",
+"po": "Esta casa é demasiado grande para uma pessoa só.",
+"src": 10523122
+},
+{
+"lv": 4,
+"ctx": "",
+"sp": "Mä sairastuin, joten mä en päässy paikalle.",
+"wr": "Sairastuin, joten en päässyt paikalle.",
+"en": "I got ill, so I couldn't come.",
+"gl": [
+"I",
+"got ill",
+"so",
+"I",
+"don't (I)",
+"managed to get",
+"to the place"
+],
+"tp": "w",
+"pt": "Joten = por isso. Leva sempre vírgula antes.",
+"n": 7,
+"score": 11.9,
+"id": "4-t8670473",
+"po": "Fiquei doente, por isso não pude ir.",
+"src": 8670473
+},
+{
+"lv": 4,
+"ctx": "Promise to call.",
+"sp": "Mä soitan sulle heti, kun mä pääsen kotiin.",
+"wr": "Soitan sinulle heti, kun pääsen kotiin.",
+"en": "I'll call you as soon as I get home.",
+"gl": [
+"I",
+"call",
+"to you",
+"immediately",
+"when",
+"I",
+"get, manage to reach",
+"home"
+],
+"tp": "f",
+"pt": "\"Päästä\" = conseguir chegar. O presente serve também para o futuro.",
+"n": 8,
+"score": 12.0,
+"id": "4-illcallyouassoonas",
+"alt": [
+"Call me as soon as you get home.",
+"I called you as soon as I got home.",
+"I'll call you before I go home."
+],
+"po": "Ligo-te assim que chegar a casa."
+},
+{
+"lv": 4,
+"ctx": "Compare the winters.",
+"sp": "Talvi on täällä paljon pidempi ku Portugalissa.",
+"wr": "Talvi on täällä paljon pidempi kuin Portugalissa.",
+"en": "Winter here is much longer than in Portugal.",
+"gl": [
+"winter",
+"is",
+"here",
+"much",
+"longer",
+"than",
+"in Portugal"
+],
+"tp": "f",
+"pt": "Comparativo: pitkä → pidempi. \"Kuin\" = do que, na fala \"ku\".",
+"n": 7,
+"score": 12.0,
+"id": "4-winterhereismuchlo",
+"po": "O inverno aqui é muito mais longo do que em Portugal."
+},
+{
+"lv": 4,
+"ctx": "",
+"sp": "Mä luulen, et mun on aika vaihtaa työpaikkaa.",
+"wr": "Luulen, että minun on aika vaihtaa työpaikkaa.",
+"en": "I think it's time for me to change jobs.",
+"gl": [
+"I",
+"think",
+"that",
+"my",
+"is",
+"time",
+"change",
+"job (partitive)"
+],
+"tp": "w",
+"pt": "Mun on aika + infinitivo = está na altura de eu...",
+"n": 8,
+"score": 12.6,
+"id": "4-t4393828",
+"po": "Acho que está na altura de mudar de emprego.",
+"src": 4393828
+},
+{
+"lv": 4,
+"ctx": "",
+"sp": "Musta vaikuttaa siltä, et juna on myöhässä.",
+"wr": "Minusta vaikuttaa siltä, että juna on myöhässä.",
+"en": "It seems to me the train is late.",
+"gl": [
+"in my opinion, to me",
+"seems",
+"like that",
+"that",
+"train",
+"is",
+"late"
+],
+"tp": "s",
+"pt": "Vaikuttaa siltä, että... = parece que...",
+"n": 7,
+"score": 12.8,
+"id": "4-t2780323",
+"po": "Parece-me que o comboio está atrasado.",
+"src": 2780323
+},
+{
+"lv": 4,
+"ctx": "",
+"sp": "Musta ruotsii oli helpompi oppii ku suomee.",
+"wr": "Minusta ruotsia oli helpompi oppia kuin suomea.",
+"en": "I found Swedish easier to learn than Finnish.",
+"gl": [
+"in my opinion, to me",
+"Swedish (partitive)",
+"was",
+"easier",
+"learn",
+"than",
+"Finnish (partitive)"
+],
+"tp": "f",
+"pt": "Minusta → musta = na minha opinião.",
+"n": 7,
+"score": 12.9,
+"id": "4-t5722284",
+"po": "Achei o sueco mais fácil de aprender do que o finlandês.",
+"src": 5722284
+},
+{
+"lv": 4,
+"ctx": "Explain why you're at the registration office.",
+"sp": "Mä tarviin henkilötunnuksen, jotta mä voin avata pankkitilin.",
+"wr": "Tarvitsen henkilötunnuksen, jotta voin avata pankkitilin.",
+"en": "I need a personal identity code so I can open a bank account.",
+"gl": [
+"I",
+"need",
+"personal identity code",
+"so that",
+"I",
+"can",
+"open",
+"bank account"
+],
+"tp": "h",
+"pt": "\"Jotta\" = para que. Henkilötunnus é o número de identificação finlandês.",
+"n": 8,
+"score": 14.1,
+"id": "4-ineedapersonaliden",
+"po": "Preciso de um número de identificação pessoal para poder abrir uma conta no banco."
+},
+{
+"lv": 5,
+"ctx": "",
+"sp": "Ilman sun apua mä en ois onnistunu.",
+"wr": "Ilman apuasi en olisi onnistunut.",
+"en": "Without your help, I wouldn't have managed.",
+"gl": [
+"without",
+"your",
+"help (partitive)",
+"I",
+"don't (I)",
+"would be",
+"succeeded"
+],
+"tp": "w",
+"pt": "Ilman = sem, com partitivo.",
+"n": 7,
+"score": 9.5,
+"id": "5-t6383569",
+"po": "Sem a tua ajuda, não teria conseguido.",
+"src": 6383569
+},
+{
+"lv": 5,
+"ctx": "Check that you followed the instructions.",
+"sp": "Mä en oo varma, ymmärsinks mä oikein.",
+"wr": "En ole varma, ymmärsinkö oikein.",
+"en": "I'm not sure I understood correctly.",
+"gl": [
+"I",
+"not (I)",
+"am",
+"sure",
+"whether understood",
+"I",
+"correctly"
+],
+"tp": "w",
+"pt": "\"Se\" em perguntas indiretas: junta -ko/-kö ao verbo, ymmärsinkö.",
+"n": 7,
+"score": 10.7,
+"id": "5-imnotsureiundersto",
+"po": "Não tenho a certeza de ter percebido bem."
+},
+{
+"lv": 5,
+"ctx": "",
+"sp": "Mä haluun viettää enemmän aikaa mun perheen kanssa.",
+"wr": "Haluan viettää enemmän aikaa perheeni kanssa.",
+"en": "I want to spend more time with my family.",
+"gl": [
+"I",
+"want",
+"spend (time)",
+"more",
+"time (partitive)",
+"my",
+"family (genitive)",
+"with"
+],
+"tp": "f",
+"pt": "Viettää aikaa = passar tempo.",
+"n": 8,
+"score": 10.8,
+"id": "5-t5172311",
+"po": "Quero passar mais tempo com a minha família.",
+"src": 5172311
+},
+{
+"lv": 5,
+"ctx": "Talk about a work deadline.",
+"sp": "Tää pitää saada valmiiks ennen perjantaita.",
+"wr": "Tämä pitää saada valmiiksi ennen perjantaita.",
+"en": "This has to be finished before Friday.",
+"gl": [
+"this",
+"must",
+"get",
+"finished (-ksi = into a state)",
+"before",
+"Friday (partitive)"
+],
+"tp": "w",
+"pt": "-ksi indica o resultado: valmiiksi = ficar pronto.",
+"n": 6,
+"score": 11.1,
+"id": "5-thishastobefinishe",
+"po": "Isto tem de ficar pronto antes de sexta-feira."
+},
+{
+"lv": 5,
+"ctx": "Be honest about speaking Finnish at work.",
+"sp": "Mua jännittää puhua suomee töissä.",
+"wr": "Minua jännittää puhua suomea töissä.",
+"en": "I get nervous speaking Finnish at work.",
+"gl": [
+"me (partitive)",
+"makes nervous",
+"speak",
+"Finnish (partitive)",
+"at work"
+],
+"tp": "w",
+"pt": "A pessoa fica no partitivo: \"enerva-me\". O verbo está sempre na 3.ª pessoa.",
+"n": 5,
+"score": 11.1,
+"id": "5-igetnervousspeakin",
+"po": "Fico nervoso por falar finlandês no trabalho."
+},
+{
+"lv": 5,
+"ctx": "",
+"sp": "Meidän pitäis tallettaa nää rahat pankkiin.",
+"wr": "Meidän pitäisi tallettaa nämä rahat pankkiin.",
+"en": "We should deposit this money in a bank.",
+"gl": [
+"our, for us",
+"should",
+"deposit",
+"these",
+"money",
+"into the bank"
+],
+"tp": "h",
+"pt": "Pitäisi = devia. Para \"nós\": meidän pitäisi.",
+"n": 6,
+"score": 11.8,
+"id": "5-t3748524",
+"po": "Devíamos depositar este dinheiro no banco.",
+"src": 3748524
+},
+{
+"lv": 5,
+"ctx": "You walk past a café you once mentioned.",
+"sp": "Se on se kahvila, josta mä kerroin sulle.",
+"wr": "Se on se kahvila, josta kerroin sinulle.",
+"en": "That's the café I told you about.",
+"gl": [
+"it",
+"is",
+"that",
+"café",
+"about which",
+"I",
+"told",
+"to you"
+],
+"tp": "f",
+"pt": "\"Joka\" (que, o qual) leva a terminação pedida pelo verbo: kertoa jostakin → josta.",
+"n": 8,
+"score": 12.2,
+"id": "5-thatsthecafitoldyo",
+"po": "É aquele café de que te falei."
+},
+{
+"lv": 5,
+"ctx": "",
+"sp": "Mä haluisin pelata sun kanssa tennistä joku päivä.",
+"wr": "Haluaisin pelata kanssasi tennistä jonain päivänä.",
+"en": "I'd like to play tennis with you some day.",
+"gl": [
+"I",
+"would like",
+"play",
+"your",
+"with",
+"tennis (partitive)",
+"some",
+"day"
+],
+"tp": "f",
+"pt": "Os desportos que se jogam vão no partitivo: tennistä.",
+"n": 8,
+"score": 12.2,
+"id": "5-t6909571",
+"po": "Gostava de jogar ténis contigo um dia.",
+"src": 6909571
+},
+{
+"lv": 5,
+"ctx": "Ask to move a meeting.",
+"sp": "Voitaisko me siirtää palaveri ens viikolle?",
+"wr": "Voisimmeko siirtää palaverin ensi viikolle?",
+"en": "Could we move the meeting to next week?",
+"gl": [
+"could",
+"we",
+"move",
+"meeting",
+"next",
+"to the week"
+],
+"tp": "w",
+"pt": "Na fala, \"me voitais\" = nós poderíamos. Ensi → ens.",
+"n": 6,
+"score": 12.5,
+"id": "5-couldwemovethemeet",
+"po": "Podíamos passar a reunião para a próxima semana?"
+},
+{
+"lv": 5,
+"ctx": "",
+"sp": "Mä en tajunnu, kuinka vakava tilanne se oli.",
+"wr": "En tajunnut, kuinka vakava tilanne se oli.",
+"en": "I didn't realise how serious the situation was.",
+"gl": [
+"I",
+"don't (I)",
+"realised",
+"how",
+"serious",
+"situation",
+"it",
+"was"
+],
+"tp": "w",
+"pt": "Kuinka + adjetivo = quão, como era.",
+"n": 8,
+"score": 12.5,
+"id": "5-t4960456",
+"po": "Não percebi como a situação era grave.",
+"src": 4960456
+},
+{
+"lv": 5,
+"ctx": "Encourage yourself or another learner.",
+"sp": "Mitä enemmän mä puhun, sitä helpommalta se tuntuu.",
+"wr": "Mitä enemmän puhun, sitä helpommalta se tuntuu.",
+"en": "The more I speak, the easier it feels.",
+"gl": [
+"the (what)",
+"more",
+"I",
+"speak",
+"the (that)",
+"easier (-lta with tuntua)",
+"it",
+"feels"
+],
+"tp": "f",
+"pt": "Mitä..., sitä... = quanto mais..., mais...",
+"n": 8,
+"score": 12.9,
+"id": "5-themoreispeaktheea",
+"po": "Quanto mais falo, mais fácil me parece."
+},
+{
+"lv": 5,
+"ctx": "",
+"sp": "Mä en tienny, et sun kodin lähellä oli pankki.",
+"wr": "En tiennyt, että kotisi lähellä oli pankki.",
+"en": "I didn't know there was a bank near your home.",
+"gl": [
+"I",
+"don't (I)",
+"known",
+"that",
+"your",
+"home (genitive)",
+"near",
+"was",
+"bank"
+],
+"tp": "h",
+"pt": "Lähellä = perto de, depois de genitivo: kodin lähellä.",
+"n": 9,
+"score": 12.9,
+"id": "5-t7947204",
+"po": "Não sabia que havia um banco perto da tua casa.",
+"src": 7947204
+},
+{
+"lv": 5,
+"ctx": "",
+"sp": "Jos huomenna on hyvä sää, mennään patikoimaan.",
+"wr": "Jos huomenna on hyvä sää, mennään patikoimaan.",
+"en": "If the weather's nice tomorrow, let's go hiking.",
+"gl": [
+"if",
+"tomorrow",
+"is",
+"good",
+"weather",
+"let's go",
+"to hike"
+],
+"tp": "f",
+"pt": "Em finlandês, jos leva o presente, não um futuro.",
+"n": 7,
+"score": 13.0,
+"id": "5-t1016086",
+"po": "Se amanhã estiver bom tempo, vamos fazer uma caminhada.",
+"src": 1016086
+},
+{
+"lv": 5,
+"ctx": "Describe a dark evening.",
+"sp": "Vaikka ulkona oli pimeetä, me lähettiin kävelylle.",
+"wr": "Vaikka ulkona oli pimeää, lähdimme kävelylle.",
+"en": "Even though it was dark outside, we went for a walk.",
+"gl": [
+"even though",
+"outside",
+"was",
+"dark (partitive)",
+"we",
+"left",
+"for a walk"
+],
+"tp": "f",
+"pt": "\"Vaikka\" = embora. Ao contrário do português, não precisa de conjuntivo.",
+"n": 7,
+"score": 13.1,
+"id": "5-eventhoughitwasdar",
+"alt": [
+"Because it was dark outside, we didn't go for a walk.",
+"Even though it was cold outside, we went for a walk.",
+"We went for a walk before it got dark outside."
+],
+"po": "Embora estivesse escuro lá fora, fomos dar um passeio."
+},
+{
+"lv": 5,
+"ctx": "",
+"sp": "Voinks mä luottaa siihen, et sä oot huomenna kokouksessa?",
+"wr": "Voinko luottaa siihen, että olet huomenna kokouksessa?",
+"en": "Can I count on you being at the meeting tomorrow?",
+"gl": [
+"can I",
+"I",
+"rely",
+"on that, to that",
+"that",
+"you",
+"are",
+"tomorrow",
+"in the meeting"
+],
+"tp": "w",
+"pt": "Luottaa pede -hen/-Vn: luottaa siihen, että...",
+"n": 9,
+"score": 13.1,
+"id": "5-t3778295",
+"po": "Posso contar contigo na reunião de amanhã?",
+"src": 3778295
+},
+{
+"lv": 5,
+"ctx": "Follow up on an online form.",
+"sp": "Mä täytin lomakkeen, mut mä en saanu vahvistusta.",
+"wr": "Täytin lomakkeen, mutta en saanut vahvistusta.",
+"en": "I filled in the form, but I didn't get a confirmation.",
+"gl": [
+"I",
+"filled in",
+"form (whole object)",
+"but",
+"I",
+"didn't (I)",
+"get",
+"confirmation (partitive)"
+],
+"tp": "h",
+"pt": "Täyttää → täytin: preencher. O que não se recebeu fica no partitivo.",
+"n": 8,
+"score": 13.2,
+"id": "5-ifilledintheformbu",
+"alt": [
+"I got a confirmation, but I didn't fill in the form.",
+"I filled in the form and got a confirmation.",
+"I haven't filled in the form, so I didn't get a confirmation."
+],
+"po": "Preenchi o formulário, mas não recebi a confirmação."
+},
+{
+"lv": 5,
+"ctx": "",
+"sp": "Mulla on sellanen tunne, et sä saat sen työpaikan.",
+"wr": "Minulla on sellainen tunne, että saat sen työpaikan.",
+"en": "I have a feeling you'll get the job.",
+"gl": [
+"at me, I have",
+"is",
+"such a",
+"feeling",
+"that",
+"you",
+"get",
+"it (object)",
+"job (whole object)"
+],
+"tp": "w",
+"pt": "Sellainen → sellanen = um tal, assim.",
+"n": 9,
+"score": 13.3,
+"id": "5-t3741488",
+"po": "Tenho a sensação de que vais conseguir o emprego.",
+"src": 3741488
+},
+{
+"lv": 5,
+"ctx": "",
+"sp": "Musta tuntuu, ettei kukaan täällä ymmärrä suomee.",
+"wr": "Minusta tuntuu, ettei kukaan täällä ymmärrä suomea.",
+"en": "It feels like nobody here understands Finnish.",
+"gl": [
+"in my opinion, to me",
+"feels",
+"that not",
+"nobody",
+"here",
+"understand",
+"Finnish (partitive)"
+],
+"tp": "f",
+"pt": "Että + ei kukaan → ettei kukaan.",
+"n": 7,
+"score": 13.5,
+"id": "5-t13609847",
+"po": "Tenho a sensação de que ninguém aqui percebe finlandês.",
+"src": 13609847
+},
+{
+"lv": 5,
+"ctx": "You turned up to an empty room.",
+"sp": "Kukaan ei kertonu mulle, et kokous oli peruttu.",
+"wr": "Kukaan ei kertonut minulle, että kokous oli peruttu.",
+"en": "Nobody told me the meeting had been cancelled.",
+"gl": [
+"nobody",
+"didn't",
+"tell",
+"to me",
+"that",
+"meeting",
+"had been",
+"cancelled"
+],
+"tp": "w",
+"pt": "\"Kukaan\" exige sempre ei: \"ninguém não contou\". Oli peruttu = tinha sido cancelada.",
+"n": 8,
+"score": 13.6,
+"id": "5-nobodytoldmethemee",
+"alt": [
+"Nobody told me the meeting had been moved.",
+"I told nobody the meeting had been cancelled.",
+"Somebody told me the meeting had been cancelled."
+],
+"po": "Ninguém me disse que a reunião tinha sido cancelada."
+},
+{
+"lv": 5,
+"ctx": "",
+"sp": "Mulla ei ollu hauskaa, joten mä menin kotiin aikasin.",
+"wr": "Minulla ei ollut hauskaa, joten menin kotiin aikaisin.",
+"en": "I wasn't having fun, so I went home early.",
+"gl": [
+"at me, I have",
+"not",
+"been",
+"fun",
+"so",
+"I",
+"went",
+"to home: Finnish forgets things into a place",
+"early"
+],
+"tp": "f",
+"pt": "Mulla on hauskaa = estou a divertir-me.",
+"n": 9,
+"score": 13.7,
+"id": "5-t5648575",
+"po": "Não me estava a divertir, por isso fui para casa cedo.",
+"src": 5648575
+},
+{
+"lv": 5,
+"ctx": "Talk about what you'd do with more time.",
+"sp": "Jos mulla ois enemmän aikaa, mä opiskelisin joka päivä.",
+"wr": "Jos minulla olisi enemmän aikaa, opiskelisin joka päivä.",
+"en": "If I had more time, I'd study every day.",
+"gl": [
+"if",
+"at me, I have",
+"would be",
+"more",
+"time (partitive)",
+"I",
+"would study",
+"every",
+"day"
+],
+"tp": "f",
+"pt": "Condicional nas duas partes: jos mulla ois..., mä opiskelisin...",
+"n": 9,
+"score": 14.0,
+"id": "5-ifihadmoretimeidst",
+"po": "Se tivesse mais tempo, estudava todos os dias."
+},
+{
+"lv": 5,
+"ctx": "",
+"sp": "Jos sulla ei oo hommaa, niin voisitsä vähän auttaa?",
+"wr": "Jos sinulla ei ole hommaa, niin voisitko vähän auttaa?",
+"en": "If you're free, could you give me a hand?",
+"gl": [
+"if",
+"you have (at you)",
+"not",
+"am",
+"stuff to do (partitive)",
+"then, so",
+"could you",
+"a little",
+"help"
+],
+"tp": "w",
+"pt": "Homma = tarefa, coisa para fazer.",
+"n": 9,
+"score": 14.1,
+"id": "5-t7632450",
+"po": "Se não tiveres nada para fazer, podias dar-me uma ajuda?",
+"src": 7632450
+},
+{
+"lv": 5,
+"ctx": "",
+"sp": "Mun asunto on täynnä tavaraa, jota mä en käytä koskaan.",
+"wr": "Asuntoni on täynnä tavaraa, jota en käytä koskaan.",
+"en": "My flat is full of stuff I never use.",
+"gl": [
+"my",
+"flat",
+"is",
+"full of",
+"stuff (partitive)",
+"which",
+"I",
+"don't (I)",
+"use",
+"ever, never"
+],
+"tp": "h",
+"pt": "Joka no partitivo: jota, porque käyttää o pede.",
+"n": 10,
+"score": 14.2,
+"id": "5-t3352486",
+"po": "A minha casa está cheia de coisas que nunca uso.",
+"src": 3352486
+},
+{
+"lv": 5,
+"ctx": "",
+"sp": "Se ei vastannu puhelimeen, joten mä lähetin sille sähköpostia.",
+"wr": "Hän ei vastannut puhelimeen, joten lähetin hänelle sähköpostia.",
+"en": "He didn't answer the phone, so I sent him an email.",
+"gl": [
+"it",
+"not",
+"answered",
+"the phone (to)",
+"so",
+"I",
+"sent",
+"to him or her",
+"email (partitive)"
+],
+"tp": "w",
+"pt": "Hän/hänelle → se/sille na fala.",
+"n": 9,
+"score": 14.3,
+"id": "5-t1085320",
+"po": "Ele não atendeu o telefone, por isso mandei-lhe um email.",
+"src": 1085320
+},
+{
+"lv": 5,
+"ctx": "",
+"sp": "Älä avaa ovia, ennen ku juna on pysähtyny.",
+"wr": "Älä avaa ovia, ennen kuin juna on pysähtynyt.",
+"en": "Don't open the doors until the train has stopped.",
+"gl": [
+"don't",
+"open",
+"doors (partitive)",
+"before",
+"than",
+"train",
+"is",
+"stopped"
+],
+"tp": "s",
+"pt": "Älä + verbo = não faças. O objeto vai no partitivo.",
+"n": 8,
+"score": 14.3,
+"id": "5-t10477356",
+"po": "Não abras as portas antes de o comboio parar.",
+"src": 10477356
+},
+{
+"lv": 5,
+"ctx": "",
+"sp": "Tää lomake näyttää jotenkin monimutkaselta. Auta mua täyttämään se.",
+"wr": "Tämä lomake näyttää jotenkin monimutkaiselta. Auta minua täyttämään se.",
+"en": "This form looks a bit complicated. Help me fill it in.",
+"gl": [
+"this",
+"form",
+"looks",
+"somehow",
+"complicated (-lta)",
+"help",
+"me (partitive)",
+"to fill in",
+"it"
+],
+"tp": "h",
+"pt": "Näyttää + -lta = parecer (à vista).",
+"n": 9,
+"score": 14.5,
+"id": "5-t3241909",
+"po": "Este formulário parece um pouco complicado. Ajuda-me a preenchê-lo.",
+"src": 3241909
+},
+{
+"lv": 5,
+"ctx": "",
+"sp": "Se on syy siihen, miks mä en voinu osallistua kokoukseen.",
+"wr": "Se on syy siihen, miksi en voinut osallistua kokoukseen.",
+"en": "That's the reason I couldn't attend the meeting.",
+"gl": [
+"it",
+"is",
+"reason",
+"on that, to that",
+"why",
+"I",
+"don't (I)",
+"been able",
+"take part",
+"in (to) the meeting"
+],
+"tp": "w",
+"pt": "Osallistua pede \"para dentro\": kokoukseen.",
+"n": 10,
+"score": 14.5,
+"id": "5-t3717466",
+"po": "É por isso que não pude participar na reunião.",
+"src": 3717466
+},
+{
+"lv": 5,
+"ctx": "",
+"sp": "Kun ne saapu asemalle, juna oli jo lähteny.",
+"wr": "Kun he saapuivat asemalle, oli juna jo lähtenyt.",
+"en": "When they got to the station, the train had already left.",
+"gl": [
+"when",
+"they",
+"arrived",
+"to the station",
+"train",
+"was",
+"already",
+"left"
+],
+"tp": "s",
+"pt": "Oli lähtenyt = tinha partido. Na fala, he → ne.",
+"n": 8,
+"score": 14.5,
+"id": "5-t1009953",
+"po": "Quando chegaram à estação, o comboio já tinha partido.",
+"src": 1009953
+},
+{
+"lv": 5,
+"ctx": "",
+"sp": "Pitkästä aikaa! Mä kuulin, et sä oot vaihtanu taas työpaikkaa.",
+"wr": "Pitkästä aikaa! Kuulin, että olet vaihtanut taas työpaikkaa.",
+"en": "Long time no see! I hear you've changed jobs again.",
+"gl": [
+"after a long",
+"time (partitive)",
+"I",
+"heard",
+"that",
+"you",
+"are",
+"changed",
+"again",
+"job (partitive)"
+],
+"tp": "w",
+"pt": "Pitkästä aikaa é uma expressão fixa.",
+"n": 10,
+"score": 14.8,
+"id": "5-t4393859",
+"po": "Há quanto tempo! Ouvi dizer que mudaste outra vez de emprego.",
+"src": 4393859
+},
+{
+"lv": 5,
+"ctx": "Explain what the rent covers.",
+"sp": "Vuokraan kuuluu vesi, mut sähkö maksetaan erikseen.",
+"wr": "Vuokraan kuuluu vesi, mutta sähkö maksetaan erikseen.",
+"en": "Water is included in the rent, but electricity is paid separately.",
+"gl": [
+"into the rent",
+"belongs",
+"water",
+"but",
+"electricity",
+"is paid",
+"separately"
+],
+"tp": "h",
+"pt": "\"Kuulua\" pede a terminação de \"para dentro de\": vuokraan kuuluu = a renda inclui.",
+"n": 7,
+"score": 15.0,
+"id": "5-waterisincludedint",
+"alt": [
+"Electricity is included in the rent, but water is paid separately.",
+"Water and electricity are both included in the rent.",
+"Neither water nor electricity is included in the rent."
+],
+"po": "A água está incluída na renda, mas a eletricidade é paga à parte."
+},
+{
+"lv": 5,
+"ctx": "",
+"sp": "Kun harjottelee, niin kaikki muuttuu helpommaks ajan myötä.",
+"wr": "Kun harjoittelee, niin kaikki muuttuu helpommaksi ajan myötä.",
+"en": "With practice, everything gets easier over time.",
+"gl": [
+"when",
+"practises",
+"then, so",
+"everything",
+"changes, becomes",
+"easier (into)",
+"time (whole object)",
+"along with"
+],
+"tp": "f",
+"pt": "A 3.ª pessoa sem sujeito = \"a gente\", \"uma pessoa\".",
+"n": 8,
+"score": 15.0,
+"id": "5-t4237771",
+"po": "Com a prática, tudo fica mais fácil com o tempo.",
+"src": 4237771
+},
+{
+"lv": 5,
+"ctx": "Ask the landlord about pets.",
+"sp": "Saaks asuntoon ottaa lemmikkejä, jos vakuus maksetaan etukäteen?",
+"wr": "Saako asuntoon ottaa lemmikkejä, jos vakuus maksetaan etukäteen?",
+"en": "Are pets allowed in the flat if the deposit is paid in advance?",
+"gl": [
+"is one allowed",
+"into the flat",
+"take",
+"pets (partitive plural)",
+"if",
+"deposit",
+"is paid",
+"in advance"
+],
+"tp": "h",
+"pt": "\"Saako\" sem sujeito = \"pode-se?\". Lemmikkejä é partitivo plural.",
+"n": 8,
+"score": 16.3,
+"id": "5-arepetsallowedinth",
+"po": "Podem ter-se animais no apartamento se a caução for paga adiantada?"
+},
+{
+"lv": 6,
+"ctx": "",
+"sp": "Mä keskustelin siitä mun isän kanssa ja päätin vaihtaa työpaikkaa.",
+"wr": "Keskustelin siitä isäni kanssa ja päätin vaihtaa työpaikkaa.",
+"en": "I discussed it with my father and decided to change jobs.",
+"gl": [
+"I",
+"discussed",
+"on that",
+"my",
+"father (genitive)",
+"with",
+"and",
+"decided",
+"change",
+"job (partitive)"
+],
+"tp": "w",
+"pt": "Falar \"sobre\" algo leva -sta: siitä.",
+"n": 10,
+"score": 13.3,
+"id": "6-t4393835",
+"po": "Falei sobre isso com o meu pai e decidi mudar de emprego.",
+"src": 4393835
+},
+{
+"lv": 6,
+"ctx": "You missed a colleague's joke.",
+"sp": "Mä tajusin vasta jälkeenpäin, et se oli vitsaillu.",
+"wr": "Tajusin vasta jälkeenpäin, että hän oli vitsaillut.",
+"en": "I only realised afterwards that they had been joking.",
+"gl": [
+"I",
+"realised",
+"only, not until",
+"afterwards",
+"that",
+"he or she (literally it)",
+"had",
+"joked"
+],
+"tp": "w",
+"pt": "Na fala, \"se\" serve também para pessoas. Na escrita usa-se hän.",
+"n": 8,
+"score": 13.4,
+"id": "6-ionlyrealisedafter",
+"alt": [
+"I realised straight away that they were joking.",
+"They only realised afterwards that I had been joking.",
+"I only realised afterwards that they had been serious."
+],
+"po": "Só depois percebi que ele estava a brincar."
+},
+{
+"lv": 6,
+"ctx": "",
+"sp": "Mun iskä ehdotti, et me mentäis leffaan iltapäivällä.",
+"wr": "Isäni ehdotti, että menisimme elokuviin iltapäivällä.",
+"en": "My dad suggested we go to the cinema in the afternoon.",
+"gl": [
+"my",
+"dad",
+"suggested",
+"that",
+"we",
+"would go",
+"to the cinema",
+"in the afternoon"
+],
+"tp": "f",
+"pt": "Depois de sugerir usa-se o condicional, onde nós usamos conjuntivo.",
+"n": 8,
+"score": 13.6,
+"id": "6-t5031972",
+"po": "O meu pai sugeriu que fôssemos ao cinema à tarde.",
+"src": 5031972
+},
+{
+"lv": 6,
+"ctx": "Someone asks when you'll settle in.",
+"sp": "Se riippuu siitä, saadaanks me asunto ennen kesää.",
+"wr": "Se riippuu siitä, saammeko asunnon ennen kesää.",
+"en": "It depends on whether we get a flat before summer.",
+"gl": [
+"it",
+"depends",
+"on that",
+"whether get",
+"we",
+"flat",
+"before",
+"summer (partitive)"
+],
+"tp": "h",
+"pt": "\"Riippua\" pede -sta: riippuu siitä = depende disso.",
+"n": 8,
+"score": 13.8,
+"id": "6-itdependsonwhether",
+"po": "Depende de conseguirmos casa antes do verão."
+},
+{
+"lv": 6,
+"ctx": "",
+"sp": "Jos sä oisit ollu kokouksessa, niin sä oisit voinu äänestää.",
+"wr": "Jos olisit ollut kokouksessa, niin olisit voinut äänestää.",
+"en": "If you'd been at the meeting, you could have voted.",
+"gl": [
+"if",
+"you",
+"would have",
+"been",
+"in the meeting",
+"then, so",
+"you",
+"would have",
+"been able",
+"vote"
+],
+"tp": "w",
+"pt": "Condicional passado nas duas partes da frase.",
+"n": 10,
+"score": 14.3,
+"id": "6-t6878722",
+"po": "Se tivesses estado na reunião, podias ter votado.",
+"src": 6878722
+},
+{
+"lv": 6,
+"ctx": "",
+"sp": "Sillä ei oo merkitystä, onks juna myöhässä vai ei.",
+"wr": "Sillä ei ole merkitystä, onko juna myöhässä vai ei.",
+"en": "It doesn't matter whether the train is late or not.",
+"gl": [
+"with that",
+"not",
+"am",
+"significance (partitive)",
+"is there (question)",
+"train",
+"late",
+"or",
+"not"
+],
+"tp": "s",
+"pt": "-ko/-kö + vai ei = se... ou não.",
+"n": 9,
+"score": 14.3,
+"id": "6-t3342462",
+"po": "Não interessa se o comboio está atrasado ou não.",
+"src": 3342462
+},
+{
+"lv": 6,
+"ctx": "Tell your partner about the neighbour.",
+"sp": "Naapuri pyys, ettei me pidettäis meteliä kymmenen jälkeen.",
+"wr": "Naapuri pyysi, ettemme pitäisi meteliä kymmenen jälkeen.",
+"en": "The neighbour asked us not to make noise after ten.",
+"gl": [
+"neighbour",
+"asked",
+"that not",
+"we",
+"would keep",
+"noise (partitive)",
+"ten (genitive)",
+"after"
+],
+"tp": "h",
+"pt": "\"Ettei\" = että + ei. Aqui: pediu que não fizéssemos barulho.",
+"n": 8,
+"score": 14.5,
+"id": "6-theneighbouraskedu",
+"po": "O vizinho pediu-nos que não fizéssemos barulho depois das dez."
+},
+{
+"lv": 6,
+"ctx": "You're stuck in the middle of explaining something.",
+"sp": "Mun on vaikee selittää, mitä mä tarkotan, mut mä yritän.",
+"wr": "Minun on vaikea selittää, mitä tarkoitan, mutta yritän.",
+"en": "It's hard for me to explain what I mean, but I'm trying.",
+"gl": [
+"my, for me",
+"is",
+"hard",
+"explain",
+"what",
+"I",
+"mean",
+"but",
+"I",
+"try"
+],
+"tp": "f",
+"pt": "Mun on vaikea + infinitivo = é-me difícil fazer algo.",
+"n": 10,
+"score": 14.6,
+"id": "6-itshardformetoexpl",
+"po": "É-me difícil explicar o que quero dizer, mas estou a tentar."
+},
+{
+"lv": 6,
+"ctx": "You're late. Explain what happened.",
+"sp": "Mä oisin tullu aikasemmin, jos juna ei ois ollu myöhässä.",
+"wr": "Olisin tullut aikaisemmin, jos juna ei olisi ollut myöhässä.",
+"en": "I would have come earlier if the train hadn't been late.",
+"gl": [
+"I",
+"would have",
+"come",
+"earlier",
+"if",
+"train",
+"not",
+"would have",
+"been",
+"late"
+],
+"tp": "s",
+"pt": "Condicional passado: olisi + particípio. Na fala: mä oisin tullu.",
+"n": 10,
+"score": 14.9,
+"id": "6-iwouldhavecomeearl",
+"alt": [
+"I came earlier because the train wasn't late.",
+"I'll come earlier if the train isn't late.",
+"The train would have come earlier if I hadn't been late."
+],
+"po": "Teria chegado mais cedo se o comboio não se tivesse atrasado."
+},
+{
+"lv": 6,
+"ctx": "",
+"sp": "Mä tulin vaan ilmottamaan, etten mä tällä viikolla pääse kokoukseen.",
+"wr": "Tulin vain ilmoittamaan, etten tällä viikolla pääse kokoukseen.",
+"en": "I just came to say I can't make this week's meeting.",
+"gl": [
+"I",
+"came",
+"just, or: but rather",
+"to announce",
+"that I not",
+"I",
+"on this",
+"in the week",
+"make it",
+"in (to) the meeting"
+],
+"tp": "w",
+"pt": "Että + en → etten.",
+"n": 10,
+"score": 15.1,
+"id": "6-t4615272",
+"po": "Só vim avisar que esta semana não posso ir à reunião.",
+"src": 4615272
+},
+{
+"lv": 6,
+"ctx": "Someone asks how you're finding Finland.",
+"sp": "Mitä pidempään mä oon asunu täällä, sitä enemmän mä tykkään hiljaisuudesta.",
+"wr": "Mitä pidempään olen asunut täällä, sitä enemmän pidän hiljaisuudesta.",
+"en": "The longer I've lived here, the more I like the silence.",
+"gl": [
+"the (what)",
+"longer",
+"I",
+"have",
+"lived",
+"here",
+"the (that)",
+"more",
+"I",
+"like",
+"silence (-sta with tykätä)"
+],
+"tp": "f",
+"pt": "\"Tykätä\" e \"pitää\" pedem ambos -sta: hiljaisuudesta.",
+"n": 11,
+"score": 15.2,
+"id": "6-thelongerivelivedh",
+"po": "Quanto mais tempo vivo aqui, mais gosto do silêncio."
+},
+{
+"lv": 6,
+"ctx": "Suggest a safer release plan at work.",
+"sp": "Mun mielestä meidän kannattais testata tää ennen ku se julkaistaan.",
+"wr": "Mielestäni meidän kannattaisi testata tämä, ennen kuin se julkaistaan.",
+"en": "I think we should test this before it's released.",
+"gl": [
+"my",
+"in (my) opinion",
+"our, for us",
+"would be worth",
+"test",
+"this",
+"before",
+"than (ennen kuin = before)",
+"it",
+"is released"
+],
+"tp": "w",
+"pt": "\"Kannattaa\" = valer a pena. Meidän kannattaisi = seria boa ideia nós...",
+"n": 10,
+"score": 15.3,
+"id": "6-ithinkweshouldtest",
+"po": "Acho que devíamos testar isto antes de ser lançado."
+},
+{
+"lv": 6,
+"ctx": "",
+"sp": "Sää oli upee vaan hetki sitten. Miten nyt voi yhtäkkii sataa?",
+"wr": "Sää oli upea vain hetki sitten. Miten nyt voi yhtäkkiä sataa?",
+"en": "The weather was lovely just a moment ago. How can it suddenly be raining?",
+"gl": [
+"weather",
+"was",
+"gorgeous",
+"just, or: but rather",
+"a moment",
+"ago",
+"how",
+"now",
+"can",
+"suddenly",
+"rain"
+],
+"tp": "f",
+"pt": "Sitten depois de um tempo = há: hetki sitten.",
+"n": 11,
+"score": 15.3,
+"id": "6-t3350571",
+"po": "Há bocadinho estava um tempo ótimo. Como é que de repente está a chover?",
+"src": 3350571
+},
+{
+"lv": 6,
+"ctx": "A colleague struggled alone. Say you'd have helped.",
+"sp": "Jos sä oisit sanonu aikasemmin, me oltais voitu hoitaa se yhdessä.",
+"wr": "Jos olisit sanonut aikaisemmin, olisimme voineet hoitaa sen yhdessä.",
+"en": "If you'd said something earlier, we could have handled it together.",
+"gl": [
+"if",
+"you",
+"would have",
+"said",
+"earlier",
+"we",
+"would have",
+"been able",
+"take care of",
+"it",
+"together"
+],
+"tp": "w",
+"pt": "\"Me oltais voitu\" = olisimme voineet: teríamos podido.",
+"n": 11,
+"score": 15.5,
+"id": "6-ifyoudsaidsomethin",
+"alt": [
+"If you say something earlier, we can handle it together.",
+"If I'd said something earlier, you could have handled it alone.",
+"You said something earlier, so we handled it together."
+],
+"po": "Se tivesses dito mais cedo, podíamos ter tratado disso juntos."
+},
+{
+"lv": 6,
+"ctx": "",
+"sp": "Luuletsä, et sä pystyt löytämään aikaa lukee tän ennen kokousta?",
+"wr": "Luuletko, että pystyt löytämään aikaa lukea tämän ennen kokousta?",
+"en": "Do you think you can find time to read this before the meeting?",
+"gl": [
+"do you think",
+"that",
+"you",
+"are able",
+"to find",
+"time (partitive)",
+"read",
+"this (object)",
+"before",
+"meeting (partitive)"
+],
+"tp": "w",
+"pt": "Pystyä + -maan/-mään = ser capaz de.",
+"n": 10,
+"score": 15.7,
+"id": "6-t3325315",
+"po": "Achas que consegues arranjar tempo para ler isto antes da reunião?",
+"src": 3325315
+},
+{
+"lv": 6,
+"ctx": "",
+"sp": "Kun mä kuulen tän kappaleen, niin mä ajattelen sua ja ikävöin sua.",
+"wr": "Kun kuulen tämän kappaleen, niin ajattelen sinua ja ikävöin sinua.",
+"en": "When I hear this song, I think of you and miss you.",
+"gl": [
+"when",
+"I",
+"hear",
+"this (object)",
+"song (whole object)",
+"then, so",
+"I",
+"think of",
+"you (partitive)",
+"and",
+"miss",
+"you (partitive)"
+],
+"tp": "f",
+"pt": "Ajatella e ikävöidä pedem partitivo: sua.",
+"n": 12,
+"score": 15.9,
+"id": "6-t4416856",
+"po": "Quando ouço esta música, penso em ti e sinto a tua falta.",
+"src": 4416856
+},
+{
+"lv": 6,
+"ctx": "",
+"sp": "Mun asunnon ikkunat on etelään päin, joten on hirveen kuuma.",
+"wr": "Asuntoni ikkunat ovat etelään päin, joten on hirveän kuuma.",
+"en": "My flat's windows face south, so it's terribly hot.",
+"gl": [
+"my",
+"of the flat",
+"windows",
+"is",
+"to the south",
+"towards",
+"so",
+"is",
+"terribly",
+"hot"
+],
+"tp": "h",
+"pt": "Päin = na direção de. Hirveän = terrivelmente, imenso.",
+"n": 10,
+"score": 16.0,
+"id": "6-t10199947",
+"po": "As janelas da minha casa estão viradas a sul, por isso faz imenso calor.",
+"src": 10199947
+},
+{
+"lv": 6,
+"ctx": "",
+"sp": "Moi. Ellen mä oo erehtyny, niin sä oot meidän uus naapuri.",
+"wr": "Hei. Ellen ole erehtynyt, niin sinä olet meidän uusi naapurimme.",
+"en": "Hi. If I'm not mistaken, you're our new neighbour.",
+"gl": [
+"hi",
+"if I don't",
+"I",
+"am",
+"mistaken",
+"then, so",
+"you",
+"are",
+"our, for us",
+"new",
+"neighbour"
+],
+"tp": "h",
+"pt": "Jos + en → ellen: se eu não...",
+"n": 11,
+"score": 16.0,
+"id": "6-t5272396",
+"po": "Olá. Se não me engano, és o nosso novo vizinho.",
+"src": 5272396
+},
+{
+"lv": 6,
+"ctx": "",
+"sp": "Kuus henkee haki työpaikkaa, mut kukaan niistä ei saanu sitä.",
+"wr": "Kuusi henkeä haki työpaikkaa, mutta kukaan heistä ei saanut sitä.",
+"en": "Six people applied for the job, but none of them got it.",
+"gl": [
+"six",
+"people (partitive)",
+"applied for",
+"job (partitive)",
+"but",
+"nobody",
+"of them",
+"not",
+"get",
+"the (that)"
+],
+"tp": "w",
+"pt": "Hakea työpaikkaa = candidatar-se a um emprego.",
+"n": 10,
+"score": 16.3,
+"id": "6-t7758604",
+"po": "Seis pessoas candidataram-se ao emprego, mas nenhuma o conseguiu.",
+"src": 7758604
+},
+{
+"lv": 6,
+"ctx": "Describe following a group conversation.",
+"sp": "Vaikka mä ymmärrän melkein kaiken, mun on välillä vaikee pysyä keskustelussa mukana.",
+"wr": "Vaikka ymmärrän melkein kaiken, minun on välillä vaikea pysyä keskustelussa mukana.",
+"en": "Even though I understand almost everything, it's sometimes hard for me to keep up with the conversation.",
+"gl": [
+"even though",
+"I",
+"understand",
+"almost",
+"everything",
+"my, for me",
+"is",
+"sometimes",
+"hard",
+"stay",
+"in the conversation",
+"along"
+],
+"tp": "w",
+"pt": "\"Pysyä mukana\" = acompanhar. Mukana quer dizer \"junto, com\".",
+"n": 12,
+"score": 17.4,
+"id": "6-eventhoughiunderst",
+"po": "Embora perceba quase tudo, às vezes é-me difícil acompanhar a conversa."
+},
+{
+"lv": 6,
+"ctx": "",
+"sp": "Tää yö on todennäkösesti aika kylmä, joten sä saatat tarvita toista peittoo.",
+"wr": "Tämä yö on todennäköisesti aika kylmä, joten saatat tarvita toista peittoa.",
+"en": "It'll probably be quite cold tonight, so you may need another blanket.",
+"gl": [
+"this",
+"night",
+"is",
+"probably",
+"time",
+"cold",
+"so",
+"you",
+"may",
+"need",
+"another (partitive)",
+"blanket (partitive)"
+],
+"tp": "f",
+"pt": "Saattaa + infinitivo = pode ser que.",
+"n": 12,
+"score": 17.9,
+"id": "6-t6924771",
+"po": "Esta noite deve estar bastante frio, por isso podes precisar de outro cobertor.",
+"src": 6924771
+},
+{
+"lv": 6,
+"ctx": "",
+"sp": "Älä unohda, et hyvii työpaikkoja sattuu vaan harvoin kohdalle tänä päivänä.",
+"wr": "Älä unohda, että hyviä työpaikkoja sattuu vain harvoin kohdalle tänä päivänä.",
+"en": "Don't forget that good jobs don't come along often these days.",
+"gl": [
+"don't",
+"forget",
+"that",
+"good (partitive plural)",
+"jobs (partitive)",
+"happen",
+"just, or: but rather",
+"rarely",
+"one's way",
+"on this",
+"on a day"
+],
+"tp": "w",
+"pt": "Sattua kohdalle = calhar, aparecer no caminho.",
+"n": 11,
+"score": 17.9,
+"id": "6-t4142863",
+"po": "Não te esqueças de que hoje em dia é raro aparecerem bons empregos.",
+"src": 4142863
+},
+{
+"lv": 6,
+"ctx": "",
+"sp": "Viime päivinä on tullu paljon valituksii siitä, et sun asunnosta tulee paljon meteliä.",
+"wr": "Viime päivinä on tullut paljon valituksia siitä, että asunnostasi tulee paljon meteliä.",
+"en": "There have been a lot of complaints lately about noise coming from your flat.",
+"gl": [
+"last",
+"days (on)",
+"is",
+"come",
+"how much",
+"complaints (partitive)",
+"on that",
+"that",
+"your",
+"from the flat",
+"comes, will",
+"how much",
+"noise (partitive)"
+],
+"tp": "h",
+"pt": "Paljon + partitivo plural: valituksia.",
+"n": 13,
+"score": 18.5,
+"id": "6-t4328852",
+"po": "Nos últimos dias tem havido muitas queixas por causa do barulho que vem da tua casa.",
+"src": 4328852
+},
+{
+"lv": 6,
+"ctx": "",
+"sp": "Mä harkitsin työpaikan vaihtoo, mut loppujen lopuks mä päätin, etten vaihda.",
+"wr": "Harkitsin työpaikan vaihtoa, mutta loppujen lopuksi päätin, etten vaihda.",
+"en": "I considered changing jobs, but in the end I decided not to.",
+"gl": [
+"I",
+"considered",
+"job (whole object)",
+"change (partitive)",
+"but",
+"of the ends",
+"in the end",
+"I",
+"decided",
+"that I not",
+"change"
+],
+"tp": "w",
+"pt": "Loppujen lopuksi = no fim de contas.",
+"n": 11,
+"score": 18.7,
+"id": "6-t4393849",
+"po": "Pensei em mudar de emprego, mas acabei por decidir que não.",
+"src": 4393849
+},
+{
+"lv": 6,
+"ctx": "",
+"sp": "Mä oon opiskellu suomee yli kymmenen vuotta, ja mulla on edelleen hankaluuksii ymmärtää sitä.",
+"wr": "Olen opiskellut suomea yli kymmenen vuotta, ja minulla on edelleen hankaluuksia ymmärtää sitä.",
+"en": "I've been studying Finnish for over ten years, and I still have trouble understanding it.",
+"gl": [
+"I",
+"am",
+"studied",
+"Finnish (partitive)",
+"over",
+"ten (genitive)",
+"year (partitive)",
+"and",
+"at me, I have",
+"is",
+"still",
+"difficulties (partitive)",
+"understand",
+"the (that)"
+],
+"tp": "f",
+"pt": "Yli = mais de. Edelleen = ainda, continuamente.",
+"n": 14,
+"score": 19.2,
+"id": "6-t5722345",
+"po": "Estudo finlandês há mais de dez anos e ainda tenho dificuldade em percebê-lo.",
+"src": 5722345
+},
+{
+"lv": 6,
+"ctx": "Explain how locals cope with winter.",
+"sp": "Ihmiset, jotka on asunu täällä koko ikänsä, ei enää ees huomaa pimeyttä.",
+"wr": "Ihmiset, jotka ovat asuneet täällä koko ikänsä, eivät enää edes huomaa pimeyttä.",
+"en": "People who have lived here all their lives don't even notice the darkness any more.",
+"gl": [
+"people",
+"who",
+"have",
+"lived",
+"here",
+"whole",
+"their life",
+"not",
+"any more",
+"even",
+"notice",
+"darkness (partitive)"
+],
+"tp": "f",
+"pt": "\"Jotka\" é o plural de \"joka\". Na fala, o verbo fica no singular: jotka on.",
+"n": 12,
+"score": 20.2,
+"id": "6-peoplewhohavelived",
+"po": "As pessoas que viveram aqui toda a vida já nem reparam na escuridão."
+},
+{
+"lv": 6,
+"ctx": "Chase an application that has gone quiet.",
+"sp": "Mulle sanottiin, et hakemuksen käsittely kestää noin kuukauden, mut mä en oo kuullu mitään.",
+"wr": "Minulle sanottiin, että hakemuksen käsittely kestää noin kuukauden, mutta en ole kuullut mitään.",
+"en": "I was told that processing the application takes about a month, but I haven't heard anything.",
+"gl": [
+"to me",
+"was said",
+"that",
+"of the application",
+"processing",
+"lasts",
+"about",
+"a month",
+"but",
+"I",
+"not (I)",
+"have",
+"heard",
+"anything"
+],
+"tp": "h",
+"pt": "\"Mulle sanottiin\" = disseram-me. Passiva no passado, sem dizer quem.",
+"n": 14,
+"score": 20.6,
+"id": "6-iwastoldthatproces",
+"alt": [
+"I was told that my application had been processed about a month ago.",
+"I told them I'd applied about a month ago, but they haven't answered.",
+"I was told that processing the application takes about a week, and I've now heard back."
+],
+"po": "Disseram-me que o processamento do pedido demora cerca de um mês, mas ainda não soube de nada."
+},
+{
+"lv": 6,
+"ctx": "Your lease is running out. Ask for more time.",
+"sp": "Jos vuokrasopimus päättyy ennen ku me löydetään uus asunto, voidaanks me jatkaa sitä kuukaudella?",
+"wr": "Jos vuokrasopimus päättyy, ennen kuin löydämme uuden asunnon, voimmeko jatkaa sitä kuukaudella?",
+"en": "If the lease ends before we find a new flat, can we extend it by a month?",
+"gl": [
+"if",
+"lease",
+"ends",
+"before",
+"than (ennen kuin = before)",
+"we",
+"find",
+"new",
+"flat",
+"can we (question)",
+"we",
+"extend",
+"it (partitive)",
+"by a month"
+],
+"tp": "h",
+"pt": "-lla pode medir a diferença: kuukaudella = por um mês a mais.",
+"n": 14,
+"score": 20.6,
+"id": "6-iftheleaseendsbefo",
+"po": "Se o contrato de arrendamento acabar antes de encontrarmos outra casa, podemos prolongá-lo por um mês?"
+},
+{
+"lv": 6,
+"ctx": "",
+"sp": "Vaikka me ollaan asuttu tässä asunnossa kuus vuotta, niin se ei oo koskaan tuntunu kunnolla kodilta.",
+"wr": "Vaikka olemme asuneet tässä asunnossa kuusi vuotta, niin se ei ole koskaan tuntunut kunnolla kodilta.",
+"en": "Even though we've lived in this flat for six years, it has never really felt like home.",
+"gl": [
+"even though",
+"we",
+"have, are",
+"lived",
+"here, in this",
+"in the flat",
+"six",
+"year (partitive)",
+"then, so",
+"it",
+"not",
+"am",
+"ever, never",
+"felt",
+"properly",
+"like a home"
+],
+"tp": "h",
+"pt": "Tuntua + -lta: sentir-se como. Kodilta = como um lar.",
+"n": 16,
+"score": 21.2,
+"id": "6-t6095606",
+"po": "Apesar de vivermos nesta casa há seis anos, nunca a sentimos verdadeiramente como um lar.",
+"src": 6095606
+},
+{
+"lv": 6,
+"ctx": "",
+"sp": "Me ajateltiin, et kokouksesta oli tulossa lyhyt, mut itse asiassa se jatku melkein kolme tuntii.",
+"wr": "Ajattelimme, että kokouksesta oli tulossa lyhyt, mutta itse asiassa se jatkui melkein kolme tuntia.",
+"en": "We thought the meeting was going to be short, but it actually went on for almost three hours.",
+"gl": [
+"we",
+"thought",
+"that",
+"meeting (-sta)",
+"was",
+"coming, going to be",
+"short",
+"but",
+"itself, self",
+"in the matter (itse asiassa = actually)",
+"it",
+"continued",
+"almost",
+"three",
+"hours (partitive)"
+],
+"tp": "w",
+"pt": "Tulla joksikin/jostakin: \"da reunião ia sair\" algo curto.",
+"n": 15,
+"score": 21.9,
+"id": "6-t3123738",
+"po": "Pensávamos que a reunião ia ser curta, mas afinal durou quase três horas.",
+"src": 3123738
+},
+{
+"lv": 6,
+"ctx": "",
+"sp": "Me vuokrattiin talo, ei siks, et me oltiin siihen tyytyväisiä, vaan koska se oli aseman lähellä.",
+"wr": "Vuokrasimme talon, ei siksi, että olimme siihen tyytyväisiä, vaan koska se oli aseman lähellä.",
+"en": "We rented the house not because we were happy with it, but because it was near the station.",
+"gl": [
+"we",
+"rented",
+"house",
+"not",
+"for that reason",
+"that",
+"we",
+"were",
+"on that, to that",
+"satisfied",
+"just, or: but rather",
+"because",
+"it",
+"was",
+"station (genitive)",
+"near"
+],
+"tp": "h",
+"pt": "Ei..., vaan... = não..., mas sim...",
+"n": 16,
+"score": 23.1,
+"id": "6-t3045459",
+"po": "Arrendámos a casa não por gostarmos dela, mas porque ficava perto da estação.",
+"src": 3045459
+}
+],
+"w": [
+{
+"lv": 1,
+"w": "moi",
+"en": "hi",
+"rank": 2057
+},
+{
+"lv": 1,
+"w": "kiitos",
+"en": "thanks, please",
+"rank": 47
+},
+{
+"lv": 1,
+"w": "anteeksi",
+"en": "sorry, excuse me",
+"rank": 71
+},
+{
+"lv": 1,
+"w": "minä",
+"en": "I",
+"rank": 16
+},
+{
+"lv": 1,
+"w": "olla",
+"en": "to be",
+"rank": 29
+},
+{
+"lv": 1,
+"w": "uusi",
+"en": "new",
+"rank": 316
+},
+{
+"lv": 1,
+"w": "täällä",
+"en": "here",
+"rank": 28
+},
+{
+"lv": 1,
+"w": "hyvä",
+"en": "good",
+"rank": 34
+},
+{
+"lv": 1,
+"w": "vähän",
+"en": "a little",
+"rank": 139
+},
+{
+"lv": 1,
+"w": "puhua",
+"en": "to speak",
+"rank": 172
+},
+{
+"lv": 1,
+"w": "ymmärtää",
+"en": "to understand",
+"rank": 861
+},
+{
+"lv": 1,
+"w": "tietää",
+"en": "to know",
+"rank": 122
+},
+{
+"lv": 1,
+"w": "yksi",
+"en": "one",
+"rank": 105
+},
+{
+"lv": 1,
+"w": "kahvi",
+"en": "coffee",
+"rank": 4418
+},
+{
+"lv": 1,
+"w": "huomenna",
+"en": "tomorrow",
+"rank": 314
+},
+{
+"lv": 2,
+"w": "missä",
+"en": "where",
+"rank": 64
+},
+{
+"lv": 2,
+"w": "asua",
+"en": "to live",
+"rank": 1704
+},
+{
+"lv": 2,
+"w": "maksaa",
+"en": "to cost, to pay",
+"rank": 522
+},
+{
+"lv": 2,
+"w": "kissa",
+"en": "cat",
+"rank": 2545
+},
+{
+"lv": 2,
+"w": "kolme",
+"en": "three",
+"rank": 206
+},
+{
+"lv": 2,
+"w": "kauppa",
+"en": "shop",
+"rank": 3934
+},
+{
+"lv": 2,
+"w": "aika",
+"en": "time",
+"rank": 134
+},
+{
+"lv": 2,
+"w": "mennä",
+"en": "to go",
+"rank": 119
+},
+{
+"lv": 2,
+"w": "kiinni",
+"en": "closed",
+"rank": 189
+},
+{
+"lv": 2,
+"w": "bussi",
+"en": "bus",
+"rank": 5768
+},
+{
+"lv": 2,
+"w": "voida",
+"en": "can, to be able to",
+"rank": 3102
+},
+{
+"lv": 2,
+"w": "hitaasti",
+"en": "slowly",
+"rank": 1710
+},
+{
+"lv": 2,
+"w": "tykätä",
+"en": "to like (everyday)",
+"rank": 11765
+},
+{
+"lv": 2,
+"w": "paikka",
+"en": "place",
+"rank": 341
+},
+{
+"lv": 2,
+"w": "viikonloppu",
+"en": "weekend",
+"rank": 6077
+},
+{
+"lv": 3,
+"w": "eilen",
+"en": "yesterday",
+"rank": 437
+},
+{
+"lv": 3,
+"w": "tänään",
+"en": "today",
+"rank": 173
+},
+{
+"lv": 3,
+"w": "ilta",
+"en": "evening",
+"rank": 1079
+},
+{
+"lv": 3,
+"w": "sauna",
+"en": "sauna",
+"rank": 39046
+},
+{
+"lv": 3,
+"w": "ottaa",
+"en": "to take",
+"rank": 264
+},
+{
+"lv": 3,
+"w": "auttaa",
+"en": "to help",
+"rank": 164
+},
+{
+"lv": 3,
+"w": "ehtiä",
+"en": "to have time",
+"rank": 4916
+},
+{
+"lv": 3,
+"w": "syödä",
+"en": "to eat",
+"rank": 870
+},
+{
+"lv": 3,
+"w": "aamupala",
+"en": "breakfast",
+"rank": 32127
+},
+{
+"lv": 3,
+"w": "jälkeen",
+"en": "after",
+"rank": 166
+},
+{
+"lv": 3,
+"w": "käydä",
+"en": "to visit, to pop in",
+"rank": 623
+},
+{
+"lv": 3,
+"w": "muuttaa",
+"en": "to move, to change",
+"rank": 692
+},
+{
+"lv": 3,
+"w": "kuukausi",
+"en": "month",
+"rank": 2875
+},
+{
+"lv": 3,
+"w": "kylmä",
+"en": "cold",
+"rank": 1523
+},
+{
+"lv": 3,
+"w": "avain",
+"en": "key",
+"rank": 1678
+},
+{
+"lv": 4,
+"w": "koskaan",
+"en": "ever, never",
+"rank": 120
+},
+{
+"lv": 4,
+"w": "opiskella",
+"en": "to study",
+"rank": 6579
+},
+{
+"lv": 4,
+"w": "vuosi",
+"en": "year",
+"rank": 1039
+},
+{
+"lv": 4,
+"w": "luulla",
+"en": "to think (wrongly)",
+"rank": 4356
+},
+{
+"lv": 4,
+"w": "kokous",
+"en": "meeting",
+"rank": 3435
+},
+{
+"lv": 4,
+"w": "alkaa",
+"en": "to begin",
+"rank": 352
+},
+{
+"lv": 4,
+"w": "lähin",
+"en": "nearest",
+"rank": 5907
+},
+{
+"lv": 4,
+"w": "apteekki",
+"en": "pharmacy",
+"rank": 27053
+},
+{
+"lv": 4,
+"w": "asunto",
+"en": "flat, home",
+"rank": 3032
+},
+{
+"lv": 4,
+"w": "kallis",
+"en": "expensive",
+"rank": 3898
+},
+{
+"lv": 4,
+"w": "soittaa",
+"en": "to call, to play music",
+"rank": 387
+},
+{
+"lv": 4,
+"w": "löytää",
+"en": "to find",
+"rank": 403
+},
+{
+"lv": 4,
+"w": "lähettää",
+"en": "to send",
+"rank": 1026
+},
+{
+"lv": 4,
+"w": "sähköposti",
+"en": "email",
+"rank": 19850
+},
+{
+"lv": 4,
+"w": "talvi",
+"en": "winter",
+"rank": 9416
+},
+{
+"lv": 5,
+"w": "enemmän",
+"en": "more",
+"rank": 222
+},
+{
+"lv": 5,
+"w": "päivä",
+"en": "day",
+"rank": 305
+},
+{
+"lv": 5,
+"w": "kertoa",
+"en": "to tell",
+"rank": 209
+},
+{
+"lv": 5,
+"w": "valmis",
+"en": "ready, finished",
+"rank": 273
+},
+{
+"lv": 5,
+"w": "ennen",
+"en": "before",
+"rank": 93
+},
+{
+"lv": 5,
+"w": "perjantai",
+"en": "Friday",
+"rank": 6720
+},
+{
+"lv": 5,
+"w": "vuokra",
+"en": "rent",
+"rank": 11059
+},
+{
+"lv": 5,
+"w": "sähkö",
+"en": "electricity",
+"rank": 13392
+},
+{
+"lv": 5,
+"w": "erikseen",
+"en": "separately",
+"rank": 10017
+},
+{
+"lv": 5,
+"w": "varma",
+"en": "sure",
+"rank": 254
+},
+{
+"lv": 5,
+"w": "siirtää",
+"en": "to move, to postpone",
+"rank": 2274
+},
+{
+"lv": 5,
+"w": "helppo",
+"en": "easy",
+"rank": 1177
+},
+{
+"lv": 5,
+"w": "jännittää",
+"en": "to make nervous",
+"rank": 8621
+},
+{
+"lv": 5,
+"w": "vaikka",
+"en": "although",
+"rank": 178
+},
+{
+"lv": 5,
+"w": "pimeä",
+"en": "dark",
+"rank": 5290
+},
+{
+"lv": 6,
+"w": "aikaisemmin",
+"en": "earlier",
+"rank": 1681
+},
+{
+"lv": 6,
+"w": "juna",
+"en": "train",
+"rank": 3332
+},
+{
+"lv": 6,
+"w": "myöhässä",
+"en": "late",
+"rank": 924
+},
+{
+"lv": 6,
+"w": "hiljaisuus",
+"en": "silence",
+"rank": 6423
+},
+{
+"lv": 6,
+"w": "selittää",
+"en": "to explain",
+"rank": 857
+},
+{
+"lv": 6,
+"w": "tarkoittaa",
+"en": "to mean",
+"rank": 380
+},
+{
+"lv": 6,
+"w": "yrittää",
+"en": "to try",
+"rank": 425
+},
+{
+"lv": 6,
+"w": "naapuri",
+"en": "neighbour",
+"rank": 5904
+},
+{
+"lv": 6,
+"w": "kannattaa",
+"en": "to be worth doing",
+"rank": 1265
+},
+{
+"lv": 6,
+"w": "julkaista",
+"en": "to publish, to release",
+"rank": 8917
+},
+{
+"lv": 6,
+"w": "huomata",
+"en": "to notice",
+"rank": 4827
+},
+{
+"lv": 6,
+"w": "riippua",
+"en": "to depend",
+"rank": 45772
+},
+{
+"lv": 6,
+"w": "kesä",
+"en": "summer",
+"rank": 5682
+},
+{
+"lv": 6,
+"w": "keskustelu",
+"en": "conversation",
+"rank": 3681
+},
+{
+"lv": 6,
+"w": "tajuta",
+"en": "to realise",
+"rank": 3748
+}
+]
+}

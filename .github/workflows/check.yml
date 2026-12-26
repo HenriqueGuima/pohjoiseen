@@ -1,0 +1,22 @@
+# API tests against a throwaway MySQL.
+name: check
+on:
+  push:
+    paths: ['api/**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  api:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo systemctl start mysql && mysql -uroot -proot -e 'CREATE DATABASE t'
+      - run: bash api/tests/smoke.sh
+        env:
+          DB_DSN: mysql:host=127.0.0.1;dbname=t;charset=utf8mb4
+          DB_USER: root
+          DB_PASS: root

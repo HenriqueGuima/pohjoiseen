@@ -1,0 +1,44 @@
+<?php
+declare(strict_types=1);
+
+// Deployed to ~/public_html/pohjoiseen-api/; private code lives in ~/pohjoiseen-private/ (not web-reachable).
+$private = getenv('POHJOISEEN_PRIVATE') ?: dirname(__DIR__, 2) . '/pohjoiseen-private';
+foreach (['bootstrap', 'auth', 'admin', 'app_release', 'sync'] as $f) {
+    require "$private/$f.php";
+}
+
+$method = $_SERVER['REQUEST_METHOD'];
+$base = PHP_SAPI === 'cli-server' ? '' : rtrim(dirname($_SERVER['SCRIPT_NAME']), '/'); // cli-server: tests
+$path = '/' . trim(substr(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH) ?: '', strlen($base)), '/');
+
+if ($method === 'GET' && $path === '/health') {
+    try {
+        $ok = db()->query('SELECT 1')->fetchColumn() == 1;
+    } catch (Throwable $e) {
+        error_log('[pohjoiseen] health: ' . $e->getMessage());
+        $ok = false;
+    }
+    json_out($ok ? 200 : 503, ['ok' => $ok]);
+}
+
+try {
+    auto_migrate();
+    app_release_pending();
+} catch (Throwable $e) {
+    error_log('[pohjoiseen] after-deploy check: ' . $e->getMessage());
+}
+
+// Handlers authenticate themselves (login is public, admin needs the admin token).
+$routes = [
+    'POST /admin/migrate' => 'admin_migrate',
+    'POST /admin/set-user' => 'admin_set_user',
+    'POST /auth/login' => 'auth_login',
+    'POST /auth/logout' => 'auth_logout',
+    'GET /me' => 'me',
+    'POST /sync' => 'sync',
+    'GET /app/latest' => 'app_latest',
+    'GET /app/apk-link' => 'app_apk_link',
+    'GET /app/apk' => 'app_apk',
+];
+$handler = $routes["$method $path"] ?? throw new ApiError(404, 'not_found');
+$handler();
