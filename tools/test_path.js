@@ -17,7 +17,7 @@ let now = new Date(2026, 0, 5, 20, 0).getTime();
 const RealDate = Date;
 globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.length ? a : [now])); } static now() { return now; } };
 
-(0, eval)(code + ';globalThis.T={session,rate,merge,answer,check,act,here,L,V,get ui(){return ui},get st(){return st},get D(){return D}}}');
+(0, eval)(code + ';globalThis.T={session,rate,settle,merge,answer,check,act,here,L,V,study,dueNow,lessons,sameNumber,goal,get SETS(){return SETS},get C(){return C},byId,get ui(){return ui},get st(){return st},get D(){return D}}}');
 
 (async () => {
   await new Promise(r => setTimeout(r, 50));
@@ -116,12 +116,50 @@ globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.lengt
   assert.deepEqual(st.cards[f], again, 'rating it again counts');
   delete st.gone;
 
+  // Words and numbers: meet, recognise, produce, use. Only producing on a later day counts as learned.
+  st.cards = {}; st.days = {};
+  const words = T.SETS.find(s => s.k === 'v'), nums = T.SETS.find(s => s.k === 'n'), w0 = words.ids[0], n0 = nums.ids[0];
+  const right = () => { while (T.ui.i < T.ui.q.length) { const [id, k] = T.ui.q[T.ui.i]; k === 'vmeet' ? T.act.next() : ['nsay', 'say', 'hear'].includes(k) ? T.rate(2) : (T.ui.res = { r: 2, o: [] }, T.settle(2)); } };
+  T.study(words.id);
+  const steps = k => T.ui.q.filter(q => q[1] === k).length;
+  assert.deepEqual(['vmeet', 'vpick', 'vtype', 'vuse'].map(steps), [5, 5, 5, 5]);
+  T.ui.q.filter(q => q[1] === 'vpick').forEach(q => assert(q[2].includes(q[0]) && new Set(q[2]).size === 4));
+  right();
+  assert.equal(st.cards[w0].b, 0, 'the first round does not count yet');
+  assert.deepEqual(st.days[Object.keys(st.days)[0]].v, [15, 15]);
+  assert.equal(T.dueNow().length, 0);
+  now += 24 * 36e5;
+  assert.deepEqual(T.dueNow().map(q => q[1]), Array(5).fill('vtype'));
+  T.act.review(); right();
+  assert.equal(st.cards[w0].b, 1, 'typed from memory a day later');
+  T.study(words.id); assert.equal(steps('vmeet'), words.ids.length - 5, 'then the rest of the set');
+  T.study(nums.id); assert.deepEqual(['vmeet', 'vpick', 'nsay', 'nhear'].map(steps), [5, 5, 5, 5]);
+  st.cards[n0] = { b: 2, t: now, due: now - 1 }; T.ui.q = [[n0, 'nhear']]; T.ui.i = 0; T.ui.res = { r: 0, o: [] }; T.settle(0);
+  assert.equal(st.cards[n0].b, 1); assert.deepEqual(T.ui.q[1], [n0, 'nhear', null, 1], 'a miss comes back once');
+  T.ui.res = { r: 0, o: [] }; T.settle(0); assert.equal(T.ui.q.length, 2);
+  // A missed grammar drill and an early right answer.
+  st.cards['g1-0'] = { b: 1, t: now, due: now + 9e8 }; T.ui.q = [['g1-0', 'drill']]; T.ui.i = 0; T.ui.res = { r: 2, o: [] }; T.settle(2);
+  assert.equal(st.cards['g1-0'].b, 1, 'early practice changes nothing for drills either');
+  delete st.cards['g1-0']; T.ui.q = [['g1-0', 'drill']]; T.ui.i = 0; T.ui.res = { r: 2, o: [] }; T.settle(2);
+  assert.equal(st.cards['g1-0'].b, 0, 'a first right answer waits for a later day');
+  // Two phones: the larger count wins.
+  st.days = { '2026-01-01': { v: [5, 2] } }; T.merge({ days: { '2026-01-01': { v: [3, 3], n: [1, 1] } } });
+  assert.deepEqual(st.days['2026-01-01'], { v: [5, 3], n: [1, 1] });
+  // The data: every word in a set has an example with one marked word, and every number reads back.
+  const seen = new Set();
+  T.SETS.forEach(s => { assert(s.ch >= 1 && s.ch <= 12 && T.C[s.ch - 1].lv === s.lv, s.id); s.ids.forEach(id => { assert(!seen.has(id), id); seen.add(id); const x = T.byId[id];
+    if (s.k === 'v') { assert(x.x && x.po && x.en, id); [x.x.sp, x.x.wr].forEach(t => assert.equal(t.split('*').length, 3, t)); assert(T.goal(id, 'vuse')[0]); }
+    else assert(T.sameNumber(x, x.d), id); }); });
+  assert(T.sameNumber({ d: '2:30' }, '14.30') && T.sameNumber({ d: '3,50 €' }, '3.50') && !T.sameNumber({ d: '2:30' }, '3:30'));
+  assert(T.C.every(c => T.lessons(c).some(l => l.set)), 'every chapter opens a set');
+  st.cards = {}; st.days = {};
+
   // Level check: one slip in a level is forgiven, two are not.
   const ans = ok => { const [id, o] = T.ui.q[T.ui.i]; T.answer(o ? (ok ? o.indexOf(T.D.s.find(s => s.id === id).en) : 'no') : ok ? 'yes' : 'no'); };
   T.check(); ans(false); ans(true); ans(true); assert(!T.ui.done);
   ans(true); ans(false); ans(false); assert.equal(T.ui.done, 2);
   T.check(); for (let i = 0; i < 18; i++) ans(i % 3 !== 0); assert.equal(T.ui.done, 6);
 
-  for (const v of ['route', 'stats', 'words', 'practise']) { T.ui.q = null; assert(!/undefined|NaN/.test(T.V[v]()), v); }
+  for (const v of ['route', 'stats', 'words', 'practise', 'learn']) { T.ui.q = null; assert(!/undefined|NaN/.test(T.V[v]()), v); }
   console.log('ok');
 })().catch(e => { console.error(e); process.exit(1); });

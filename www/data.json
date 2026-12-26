@@ -4765,84 +4765,156 @@
 "w": "moi",
 "en": "hi",
 "rank": 2057,
-"po": "olá"
+"po": "olá",
+"x": {
+"sp": "*Moi*, mitä kuuluu?",
+"wr": "*Moi*, mitä kuuluu?",
+"en": "Hi, how are you?",
+"po": "Olá, como estás?"
+}
 },
 {
 "lv": 1,
 "w": "kiitos",
 "en": "thanks, please",
 "rank": 47,
-"po": "obrigado, obrigada, por favor"
+"po": "obrigado, obrigada, por favor",
+"x": {
+"sp": "*Kiitos* avusta!",
+"wr": "*Kiitos* avusta!",
+"en": "Thanks for the help!",
+"po": "Obrigado pela ajuda!"
+}
 },
 {
 "lv": 1,
 "w": "anteeksi",
 "en": "sorry, excuse me",
 "rank": 71,
-"po": "desculpe, com licença"
+"po": "desculpe, com licença",
+"x": {
+"sp": "*Anteeks*, mä oon myöhässä.",
+"wr": "*Anteeksi*, olen myöhässä.",
+"en": "Sorry, I'm late.",
+"po": "Desculpa, estou atrasado."
+}
 },
 {
 "lv": 1,
 "w": "minä",
 "en": "I",
 "rank": 16,
-"po": "eu"
+"po": "eu",
+"x": {
+"sp": "*Mä* oon Portugalista.",
+"wr": "*Minä* olen Portugalista.",
+"en": "I'm from Portugal.",
+"po": "Eu sou de Portugal."
+}
 },
 {
 "lv": 1,
 "w": "olla",
 "en": "to be",
 "rank": 29,
-"po": "ser, estar"
+"po": "ser, estar",
+"x": {
+"sp": "Mä *oon* kotona.",
+"wr": "Minä *olen* kotona.",
+"en": "I'm at home.",
+"po": "Estou em casa."
+}
 },
 {
 "lv": 1,
 "w": "uusi",
 "en": "new",
 "rank": 316,
-"po": "novo"
+"po": "novo",
+"x": {
+"sp": "Onks toi *uus*?",
+"wr": "Onko tuo *uusi*?",
+"en": "Is that new?",
+"po": "Isso é novo?"
+}
 },
 {
 "lv": 1,
 "w": "täällä",
 "en": "here",
 "rank": 28,
-"po": "aqui"
+"po": "aqui",
+"x": {
+"sp": "*Täällä* on kylmä.",
+"wr": "*Täällä* on kylmä.",
+"en": "It's cold in here.",
+"po": "Está frio aqui."
+}
 },
 {
 "lv": 1,
 "w": "hyvä",
 "en": "good",
 "rank": 34,
-"po": "bom"
+"po": "bom",
+"x": {
+"sp": "Tää on tosi *hyvää*.",
+"wr": "Tämä on todella *hyvää*.",
+"en": "This is really good.",
+"po": "Isto é mesmo bom."
+}
 },
 {
 "lv": 1,
 "w": "vähän",
 "en": "a little",
 "rank": 139,
-"po": "um pouco"
+"po": "um pouco",
+"x": {
+"sp": "Mä puhun *vähän* suomee.",
+"wr": "Puhun *vähän* suomea.",
+"en": "I speak a little Finnish.",
+"po": "Falo um pouco de finlandês."
+}
 },
 {
 "lv": 1,
 "w": "puhua",
 "en": "to speak",
 "rank": 172,
-"po": "falar"
+"po": "falar",
+"x": {
+"sp": "*Puhutsä* englantii?",
+"wr": "*Puhutko* englantia?",
+"en": "Do you speak English?",
+"po": "Falas inglês?"
+}
 },
 {
 "lv": 1,
 "w": "ymmärtää",
 "en": "to understand",
 "rank": 861,
-"po": "perceber, compreender"
+"po": "perceber, compreender",
+"x": {
+"sp": "Mä en *ymmärrä*.",
+"wr": "En *ymmärrä*.",
+"en": "I don't understand.",
+"po": "Não percebo."
+}
 },
 {
 "lv": 1,
 "w": "tietää",
 "en": "to know",
 "rank": 122,
-"po": "saber"
+"po": "saber",
+"x": {
+"sp": "Mä *tiiän* sen.",
+"wr": "*Tiedän* sen.",
+"en": "I know that.",
+"po": "Eu sei isso."
+}
 },
 {
 "lv": 1,
@@ -4856,42 +4928,78 @@
 "w": "kahvi",
 "en": "coffee",
 "rank": 4418,
-"po": "café"
+"po": "café",
+"x": {
+"sp": "Juoksä *kahvii*?",
+"wr": "Juotko *kahvia*?",
+"en": "Do you drink coffee?",
+"po": "Bebes café?"
+}
 },
 {
 "lv": 1,
 "w": "huomenna",
 "en": "tomorrow",
 "rank": 314,
-"po": "amanhã"
+"po": "amanhã",
+"x": {
+"sp": "Mä tuun *huomenna*.",
+"wr": "Tulen *huomenna*.",
+"en": "I'll come tomorrow.",
+"po": "Venho amanhã."
+}
 },
 {
 "lv": 2,
 "w": "missä",
 "en": "where",
 "rank": 64,
-"po": "onde"
+"po": "onde",
+"x": {
+"sp": "*Missä* vessa on?",
+"wr": "*Missä* vessa on?",
+"en": "Where's the toilet?",
+"po": "Onde é a casa de banho?"
+}
 },
 {
 "lv": 2,
 "w": "asua",
 "en": "to live",
 "rank": 1704,
-"po": "viver, morar"
+"po": "viver, morar",
+"x": {
+"sp": "Missä sä *asut*?",
+"wr": "Missä sinä *asut*?",
+"en": "Where do you live?",
+"po": "Onde moras?"
+}
 },
 {
 "lv": 2,
 "w": "maksaa",
 "en": "to cost, to pay",
 "rank": 522,
-"po": "custar, pagar"
+"po": "custar, pagar",
+"x": {
+"sp": "Mitä tää *maksaa*?",
+"wr": "Mitä tämä *maksaa*?",
+"en": "What does this cost?",
+"po": "Quanto custa isto?"
+}
 },
 {
 "lv": 2,
 "w": "kissa",
 "en": "cat",
 "rank": 2545,
-"po": "gato"
+"po": "gato",
+"x": {
+"sp": "*Kissa* nukkuu sohvalla.",
+"wr": "*Kissa* nukkuu sohvalla.",
+"en": "The cat is sleeping on the sofa.",
+"po": "O gato está a dormir no sofá."
+}
 },
 {
 "lv": 2,
@@ -4905,490 +5013,4774 @@
 "w": "kauppa",
 "en": "shop",
 "rank": 3934,
-"po": "loja"
+"po": "loja",
+"x": {
+"sp": "Mä käyn *kaupassa*.",
+"wr": "Käyn *kaupassa*.",
+"en": "I'm popping to the shop.",
+"po": "Vou só à loja."
+}
 },
 {
 "lv": 2,
 "w": "aika",
 "en": "time",
 "rank": 134,
-"po": "tempo"
+"po": "tempo",
+"x": {
+"sp": "Onks sulla *aikaa*?",
+"wr": "Onko sinulla *aikaa*?",
+"en": "Do you have time?",
+"po": "Tens tempo?"
+}
 },
 {
 "lv": 2,
 "w": "mennä",
 "en": "to go",
 "rank": 119,
-"po": "ir"
+"po": "ir",
+"x": {
+"sp": "Mä *meen* kotiin.",
+"wr": "*Menen* kotiin.",
+"en": "I'm going home.",
+"po": "Vou para casa."
+}
 },
 {
 "lv": 2,
 "w": "kiinni",
 "en": "closed",
 "rank": 189,
-"po": "fechado"
+"po": "fechado",
+"x": {
+"sp": "Kauppa on *kiinni*.",
+"wr": "Kauppa on *kiinni*.",
+"en": "The shop is closed.",
+"po": "A loja está fechada."
+}
 },
 {
 "lv": 2,
 "w": "bussi",
 "en": "bus",
 "rank": 5768,
-"po": "autocarro"
+"po": "autocarro",
+"x": {
+"sp": "*Bussi* tulee kohta.",
+"wr": "*Bussi* tulee kohta.",
+"en": "The bus is coming soon.",
+"po": "O autocarro vem já."
+}
 },
 {
 "lv": 2,
 "w": "voida",
 "en": "can, to be able to",
 "rank": 3102,
-"po": "poder, conseguir"
+"po": "poder, conseguir",
+"x": {
+"sp": "*Voitsä* auttaa?",
+"wr": "*Voitko* auttaa?",
+"en": "Can you help?",
+"po": "Podes ajudar?"
+}
 },
 {
 "lv": 2,
 "w": "hitaasti",
 "en": "slowly",
 "rank": 1710,
-"po": "devagar"
+"po": "devagar",
+"x": {
+"sp": "Voitsä puhua *hitaammin*?",
+"wr": "Voitko puhua *hitaammin*?",
+"en": "Can you speak more slowly?",
+"po": "Podes falar mais devagar?"
+}
 },
 {
 "lv": 2,
 "w": "tykätä",
 "en": "to like (everyday)",
 "rank": 11765,
-"po": "gostar (na fala)"
+"po": "gostar (na fala)",
+"x": {
+"sp": "Mä *tykkään* susta.",
+"wr": "*Tykkään* sinusta.",
+"en": "I like you.",
+"po": "Gosto de ti."
+}
 },
 {
 "lv": 2,
 "w": "paikka",
 "en": "place",
 "rank": 341,
-"po": "lugar, sítio"
+"po": "lugar, sítio",
+"x": {
+"sp": "Onks tää *paikka* vapaa?",
+"wr": "Onko tämä *paikka* vapaa?",
+"en": "Is this seat free?",
+"po": "Este lugar está livre?"
+}
 },
 {
 "lv": 2,
 "w": "viikonloppu",
 "en": "weekend",
 "rank": 6077,
-"po": "fim de semana"
+"po": "fim de semana",
+"x": {
+"sp": "Hyvää *viikonloppua*!",
+"wr": "Hyvää *viikonloppua*!",
+"en": "Have a good weekend!",
+"po": "Bom fim de semana!"
+}
 },
 {
 "lv": 3,
 "w": "eilen",
 "en": "yesterday",
 "rank": 437,
-"po": "ontem"
+"po": "ontem",
+"x": {
+"sp": "Mä olin kotona *eilen*.",
+"wr": "Olin kotona *eilen*.",
+"en": "I was at home yesterday.",
+"po": "Ontem estive em casa."
+}
 },
 {
 "lv": 3,
 "w": "tänään",
 "en": "today",
 "rank": 173,
-"po": "hoje"
+"po": "hoje",
+"x": {
+"sp": "Mitä sä teet *tänään*?",
+"wr": "Mitä teet *tänään*?",
+"en": "What are you doing today?",
+"po": "O que fazes hoje?"
+}
 },
 {
 "lv": 3,
 "w": "ilta",
 "en": "evening",
 "rank": 1079,
-"po": "noite, serão"
+"po": "noite, serão",
+"x": {
+"sp": "*Illalla* mä katon telkkarii.",
+"wr": "*Illalla* katson televisiota.",
+"en": "In the evening I watch TV.",
+"po": "À noite vejo televisão."
+}
 },
 {
 "lv": 3,
 "w": "sauna",
 "en": "sauna",
 "rank": 39046,
-"po": "sauna"
+"po": "sauna",
+"x": {
+"sp": "Sauna lämpenee. Tuutsä *saunaan*?",
+"wr": "Sauna lämpenee. Tuletko *saunaan*?",
+"en": "The sauna is warming up. Are you coming?",
+"po": "A sauna está a aquecer. Vens?"
+}
 },
 {
 "lv": 3,
 "w": "ottaa",
 "en": "to take",
 "rank": 264,
-"po": "tomar, levar"
+"po": "tomar, levar",
+"x": {
+"sp": "Mä *otan* tän.",
+"wr": "*Otan* tämän.",
+"en": "I'll take this one.",
+"po": "Levo este."
+}
 },
 {
 "lv": 3,
 "w": "auttaa",
 "en": "to help",
 "rank": 164,
-"po": "ajudar"
+"po": "ajudar",
+"x": {
+"sp": "Mä voin *auttaa* sua.",
+"wr": "Voin *auttaa* sinua.",
+"en": "I can help you.",
+"po": "Posso ajudar-te."
+}
 },
 {
 "lv": 3,
 "w": "ehtiä",
 "en": "to have time",
 "rank": 4916,
-"po": "ter tempo"
+"po": "ter tempo",
+"x": {
+"sp": "Mä en *ehdi* tänään.",
+"wr": "En *ehdi* tänään.",
+"en": "I don't have time today.",
+"po": "Hoje não tenho tempo."
+}
 },
 {
 "lv": 3,
 "w": "syödä",
 "en": "to eat",
 "rank": 870,
-"po": "comer"
+"po": "comer",
+"x": {
+"sp": "Mitä me *syödään* tänään?",
+"wr": "Mitä *syömme* tänään?",
+"en": "What are we eating today?",
+"po": "O que vamos comer hoje?"
+}
 },
 {
 "lv": 3,
 "w": "aamupala",
 "en": "breakfast",
 "rank": 32127,
-"po": "pequeno-almoço"
+"po": "pequeno-almoço",
+"x": {
+"sp": "*Aamupala* on valmis.",
+"wr": "*Aamupala* on valmis.",
+"en": "Breakfast is ready.",
+"po": "O pequeno-almoço está pronto."
+}
 },
 {
 "lv": 3,
 "w": "jälkeen",
 "en": "after",
 "rank": 166,
-"po": "depois de"
+"po": "depois de",
+"x": {
+"sp": "Nähdään töiden *jälkeen*.",
+"wr": "Nähdään töiden *jälkeen*.",
+"en": "See you after work.",
+"po": "Vemo-nos depois do trabalho."
+}
 },
 {
 "lv": 3,
 "w": "käydä",
 "en": "to visit, to pop in",
 "rank": 623,
-"po": "visitar, dar um salto a"
+"po": "visitar, dar um salto a",
+"x": {
+"sp": "Mä *kävin* lääkärissä.",
+"wr": "*Kävin* lääkärissä.",
+"en": "I went to the doctor.",
+"po": "Fui ao médico."
+}
 },
 {
 "lv": 3,
 "w": "muuttaa",
 "en": "to move, to change",
 "rank": 692,
-"po": "mudar, mudar de casa"
+"po": "mudar, mudar de casa",
+"x": {
+"sp": "Mä *muutin* Helsinkiin.",
+"wr": "*Muutin* Helsinkiin.",
+"en": "I moved to Helsinki.",
+"po": "Mudei-me para Helsínquia."
+}
 },
 {
 "lv": 3,
 "w": "kuukausi",
 "en": "month",
 "rank": 2875,
-"po": "mês"
+"po": "mês",
+"x": {
+"sp": "Mä oon ollu täällä *kuukauden*.",
+"wr": "Olen ollut täällä *kuukauden*.",
+"en": "I've been here for a month.",
+"po": "Estou cá há um mês."
+}
 },
 {
 "lv": 3,
 "w": "kylmä",
 "en": "cold",
 "rank": 1523,
-"po": "frio"
+"po": "frio",
+"x": {
+"sp": "Mulla on *kylmä*.",
+"wr": "Minulla on *kylmä*.",
+"en": "I'm cold.",
+"po": "Tenho frio."
+}
 },
 {
 "lv": 3,
 "w": "avain",
 "en": "key",
 "rank": 1678,
-"po": "chave"
+"po": "chave",
+"x": {
+"sp": "Mä en löydä mun *avainta*.",
+"wr": "En löydä *avaintani*.",
+"en": "I can't find my key.",
+"po": "Não encontro a minha chave."
+}
 },
 {
 "lv": 4,
 "w": "koskaan",
 "en": "ever, never",
 "rank": 120,
-"po": "alguma vez, nunca"
+"po": "alguma vez, nunca",
+"x": {
+"sp": "Ootsä *koskaan* käyny Lapissa?",
+"wr": "Oletko *koskaan* käynyt Lapissa?",
+"en": "Have you ever been to Lapland?",
+"po": "Já alguma vez foste à Lapónia?"
+}
 },
 {
 "lv": 4,
 "w": "opiskella",
 "en": "to study",
 "rank": 6579,
-"po": "estudar"
+"po": "estudar",
+"x": {
+"sp": "Mä *opiskelen* suomee.",
+"wr": "*Opiskelen* suomea.",
+"en": "I'm studying Finnish.",
+"po": "Estudo finlandês."
+}
 },
 {
 "lv": 4,
 "w": "vuosi",
 "en": "year",
 "rank": 1039,
-"po": "ano"
+"po": "ano",
+"x": {
+"sp": "Mä muutin tänne kaks *vuotta* sitten.",
+"wr": "Muutin tänne kaksi *vuotta* sitten.",
+"en": "I moved here two years ago.",
+"po": "Mudei-me para cá há dois anos."
+}
 },
 {
 "lv": 4,
 "w": "luulla",
 "en": "to think (wrongly)",
 "rank": 4356,
-"po": "julgar (sem razão)"
+"po": "julgar (sem razão)",
+"x": {
+"sp": "Mä *luulin*, et sä oot kotona.",
+"wr": "*Luulin*, että olet kotona.",
+"en": "I thought you were at home.",
+"po": "Pensava que estavas em casa."
+}
 },
 {
 "lv": 4,
 "w": "kokous",
 "en": "meeting",
 "rank": 3435,
-"po": "reunião"
+"po": "reunião",
+"x": {
+"sp": "*Kokous* alkaa yheksältä.",
+"wr": "*Kokous* alkaa yhdeksältä.",
+"en": "The meeting starts at nine.",
+"po": "A reunião começa às nove."
+}
 },
 {
 "lv": 4,
 "w": "alkaa",
 "en": "to begin",
 "rank": 352,
-"po": "começar"
+"po": "começar",
+"x": {
+"sp": "Mihin aikaan se *alkaa*?",
+"wr": "Mihin aikaan se *alkaa*?",
+"en": "What time does it start?",
+"po": "A que horas começa?"
+}
 },
 {
 "lv": 4,
 "w": "lähin",
 "en": "nearest",
 "rank": 5907,
-"po": "o mais próximo"
+"po": "o mais próximo",
+"x": {
+"sp": "Missä *lähin* metroasema on?",
+"wr": "Missä *lähin* metroasema on?",
+"en": "Where's the nearest metro station?",
+"po": "Onde fica a estação de metro mais próxima?"
+}
 },
 {
 "lv": 4,
 "w": "apteekki",
 "en": "pharmacy",
 "rank": 27053,
-"po": "farmácia"
+"po": "farmácia",
+"x": {
+"sp": "*Apteekki* on tuolla.",
+"wr": "*Apteekki* on tuolla.",
+"en": "The pharmacy is over there.",
+"po": "A farmácia é ali."
+}
 },
 {
 "lv": 4,
 "w": "asunto",
 "en": "flat, home",
 "rank": 3032,
-"po": "apartamento, casa"
+"po": "apartamento, casa",
+"x": {
+"sp": "Me etitään *asuntoo*.",
+"wr": "Etsimme *asuntoa*.",
+"en": "We're looking for a flat.",
+"po": "Andamos à procura de casa."
+}
 },
 {
 "lv": 4,
 "w": "kallis",
 "en": "expensive",
 "rank": 3898,
-"po": "caro"
+"po": "caro",
+"x": {
+"sp": "Se on liian *kallis*.",
+"wr": "Se on liian *kallis*.",
+"en": "It's too expensive.",
+"po": "É demasiado caro."
+}
 },
 {
 "lv": 4,
 "w": "soittaa",
 "en": "to call, to play music",
 "rank": 387,
-"po": "telefonar, tocar (música)"
+"po": "telefonar, tocar (música)",
+"x": {
+"sp": "Mä *soitan* sulle illalla.",
+"wr": "*Soitan* sinulle illalla.",
+"en": "I'll call you in the evening.",
+"po": "Ligo-te à noite."
+}
 },
 {
 "lv": 4,
 "w": "löytää",
 "en": "to find",
 "rank": 403,
-"po": "encontrar"
+"po": "encontrar",
+"x": {
+"sp": "*Löysitsä* sun avaimet?",
+"wr": "*Löysitkö* avaimesi?",
+"en": "Did you find your keys?",
+"po": "Encontraste as tuas chaves?"
+}
 },
 {
 "lv": 4,
 "w": "lähettää",
 "en": "to send",
 "rank": 1026,
-"po": "enviar, mandar"
+"po": "enviar, mandar",
+"x": {
+"sp": "Voitsä *lähettää* sen mulle?",
+"wr": "Voitko *lähettää* sen minulle?",
+"en": "Can you send it to me?",
+"po": "Podes enviar-mo?"
+}
 },
 {
 "lv": 4,
 "w": "sähköposti",
 "en": "email",
 "rank": 19850,
-"po": "e-mail"
+"po": "e-mail",
+"x": {
+"sp": "Laita mulle *sähköpostia*.",
+"wr": "Laita minulle *sähköpostia*.",
+"en": "Send me an email.",
+"po": "Manda-me um e-mail."
+}
 },
 {
 "lv": 4,
 "w": "talvi",
 "en": "winter",
 "rank": 9416,
-"po": "inverno"
+"po": "inverno",
+"x": {
+"sp": "*Talvella* on pimeetä.",
+"wr": "*Talvella* on pimeää.",
+"en": "It's dark in winter.",
+"po": "No inverno está escuro."
+}
 },
 {
 "lv": 5,
 "w": "enemmän",
 "en": "more",
 "rank": 222,
-"po": "mais"
+"po": "mais",
+"x": {
+"sp": "Mä haluisin puhuu *enemmän* suomee.",
+"wr": "Haluaisin puhua *enemmän* suomea.",
+"en": "I'd like to speak more Finnish.",
+"po": "Queria falar mais finlandês."
+}
 },
 {
 "lv": 5,
 "w": "päivä",
 "en": "day",
 "rank": 305,
-"po": "dia"
+"po": "dia",
+"x": {
+"sp": "Hyvää *päivää*!",
+"wr": "Hyvää *päivää*!",
+"en": "Good day!",
+"po": "Bom dia!"
+}
 },
 {
 "lv": 5,
 "w": "kertoa",
 "en": "to tell",
 "rank": 209,
-"po": "contar, dizer"
+"po": "contar, dizer",
+"x": {
+"sp": "*Kerro* mulle lisää.",
+"wr": "*Kerro* minulle lisää.",
+"en": "Tell me more.",
+"po": "Conta-me mais."
+}
 },
 {
 "lv": 5,
 "w": "valmis",
 "en": "ready, finished",
 "rank": 273,
-"po": "pronto, acabado"
+"po": "pronto, acabado",
+"x": {
+"sp": "Ootsä *valmis*?",
+"wr": "Oletko *valmis*?",
+"en": "Are you ready?",
+"po": "Estás pronto?"
+}
 },
 {
 "lv": 5,
 "w": "ennen",
 "en": "before",
 "rank": 93,
-"po": "antes de"
+"po": "antes de",
+"x": {
+"sp": "Syö jotain *ennen* matkaa.",
+"wr": "Syö jotain *ennen* matkaa.",
+"en": "Eat something before the journey.",
+"po": "Come alguma coisa antes da viagem."
+}
 },
 {
 "lv": 5,
 "w": "perjantai",
 "en": "Friday",
 "rank": 6720,
-"po": "sexta-feira"
+"po": "sexta-feira",
+"x": {
+"sp": "Vihdoin on *perjantai*!",
+"wr": "Vihdoin on *perjantai*!",
+"en": "It's finally Friday!",
+"po": "Finalmente é sexta-feira!"
+}
 },
 {
 "lv": 5,
 "w": "vuokra",
 "en": "rent",
 "rank": 11059,
-"po": "renda"
+"po": "renda",
+"x": {
+"sp": "*Vuokra* on kahdeksansataa euroo.",
+"wr": "*Vuokra* on kahdeksansataa euroa.",
+"en": "The rent is eight hundred euros.",
+"po": "A renda é de oitocentos euros."
+}
 },
 {
 "lv": 5,
 "w": "sähkö",
 "en": "electricity",
 "rank": 13392,
-"po": "eletricidade"
+"po": "eletricidade",
+"x": {
+"sp": "Onks *sähkö* mukana vuokrassa?",
+"wr": "Kuuluuko *sähkö* vuokraan?",
+"en": "Is electricity included in the rent?",
+"po": "A eletricidade está incluída na renda?"
+}
 },
 {
 "lv": 5,
 "w": "erikseen",
 "en": "separately",
 "rank": 10017,
-"po": "em separado"
+"po": "em separado",
+"x": {
+"sp": "Voidaaks me maksaa *erikseen*?",
+"wr": "Voimmeko maksaa *erikseen*?",
+"en": "Can we pay separately?",
+"po": "Podemos pagar em separado?"
+}
 },
 {
 "lv": 5,
 "w": "varma",
 "en": "sure",
 "rank": 254,
-"po": "certo, seguro"
+"po": "certo, seguro",
+"x": {
+"sp": "Ootsä *varma*?",
+"wr": "Oletko *varma*?",
+"en": "Are you sure?",
+"po": "Tens a certeza?"
+}
 },
 {
 "lv": 5,
 "w": "siirtää",
 "en": "to move, to postpone",
 "rank": 2274,
-"po": "mudar, adiar"
+"po": "mudar, adiar",
+"x": {
+"sp": "Voidaaks me *siirtää* kokousta?",
+"wr": "Voimmeko *siirtää* kokousta?",
+"en": "Can we move the meeting?",
+"po": "Podemos adiar a reunião?"
+}
 },
 {
 "lv": 5,
 "w": "helppo",
 "en": "easy",
 "rank": 1177,
-"po": "fácil"
+"po": "fácil",
+"x": {
+"sp": "Tää on *helppoo*.",
+"wr": "Tämä on *helppoa*.",
+"en": "This is easy.",
+"po": "Isto é fácil."
+}
 },
 {
 "lv": 5,
 "w": "jännittää",
 "en": "to make nervous",
 "rank": 8621,
-"po": "pôr nervoso, estar nervoso"
+"po": "pôr nervoso, estar nervoso",
+"x": {
+"sp": "Mua *jännittää* vähän.",
+"wr": "Minua *jännittää* vähän.",
+"en": "I'm a bit nervous.",
+"po": "Estou um pouco nervoso."
+}
 },
 {
 "lv": 5,
 "w": "vaikka",
 "en": "although",
 "rank": 178,
-"po": "embora"
+"po": "embora",
+"x": {
+"sp": "Mä tuun, *vaikka* mulla on kiire.",
+"wr": "Tulen, *vaikka* minulla on kiire.",
+"en": "I'll come although I'm busy.",
+"po": "Vou, embora esteja com pressa."
+}
 },
 {
 "lv": 5,
 "w": "pimeä",
 "en": "dark",
 "rank": 5290,
-"po": "escuro"
+"po": "escuro",
+"x": {
+"sp": "Ulkona on jo *pimeetä*.",
+"wr": "Ulkona on jo *pimeää*.",
+"en": "It's already dark outside.",
+"po": "Já está escuro lá fora."
+}
 },
 {
 "lv": 6,
 "w": "aikaisemmin",
 "en": "earlier",
 "rank": 1681,
-"po": "mais cedo"
+"po": "mais cedo",
+"x": {
+"sp": "Mä heräsin *aikasemmin* ku yleensä.",
+"wr": "Heräsin *aikaisemmin* kuin yleensä.",
+"en": "I woke up earlier than usual.",
+"po": "Acordei mais cedo do que é costume."
+}
 },
 {
 "lv": 6,
 "w": "juna",
 "en": "train",
 "rank": 3332,
-"po": "comboio"
+"po": "comboio",
+"x": {
+"sp": "*Juna* lähtee kympiltä.",
+"wr": "*Juna* lähtee kymmeneltä.",
+"en": "The train leaves at ten.",
+"po": "O comboio parte às dez."
+}
 },
 {
 "lv": 6,
 "w": "myöhässä",
 "en": "late",
 "rank": 924,
-"po": "atrasado"
+"po": "atrasado",
+"x": {
+"sp": "Lento on tunnin *myöhässä*.",
+"wr": "Lento on tunnin *myöhässä*.",
+"en": "The flight is an hour late.",
+"po": "O voo está atrasado uma hora."
+}
 },
 {
 "lv": 6,
 "w": "hiljaisuus",
 "en": "silence",
 "rank": 6423,
-"po": "silêncio"
+"po": "silêncio",
+"x": {
+"sp": "Mä nautin *hiljaisuudesta*.",
+"wr": "Nautin *hiljaisuudesta*.",
+"en": "I enjoy the silence.",
+"po": "Gosto do silêncio."
+}
 },
 {
 "lv": 6,
 "w": "selittää",
 "en": "to explain",
 "rank": 857,
-"po": "explicar"
+"po": "explicar",
+"x": {
+"sp": "Voitsä *selittää* ton uudestaan?",
+"wr": "Voitko *selittää* tuon uudestaan?",
+"en": "Can you explain that again?",
+"po": "Podes explicar isso outra vez?"
+}
 },
 {
 "lv": 6,
 "w": "tarkoittaa",
 "en": "to mean",
 "rank": 380,
-"po": "querer dizer, significar"
+"po": "querer dizer, significar",
+"x": {
+"sp": "Mitä sä *tarkotat*?",
+"wr": "Mitä *tarkoitat*?",
+"en": "What do you mean?",
+"po": "O que queres dizer?"
+}
 },
 {
 "lv": 6,
 "w": "yrittää",
 "en": "to try",
 "rank": 425,
-"po": "tentar"
+"po": "tentar",
+"x": {
+"sp": "Mä *yritän* parhaani.",
+"wr": "*Yritän* parhaani.",
+"en": "I'm doing my best.",
+"po": "Faço o meu melhor."
+}
 },
 {
 "lv": 6,
 "w": "naapuri",
 "en": "neighbour",
 "rank": 5904,
-"po": "vizinho"
+"po": "vizinho",
+"x": {
+"sp": "Mun *naapuri* soittaa pianoo.",
+"wr": "*Naapurini* soittaa pianoa.",
+"en": "My neighbour plays the piano.",
+"po": "O meu vizinho toca piano."
+}
 },
 {
 "lv": 6,
 "w": "kannattaa",
 "en": "to be worth doing",
 "rank": 1265,
-"po": "valer a pena"
+"po": "valer a pena",
+"x": {
+"sp": "Sun *kannattaa* varata ajoissa.",
+"wr": "Sinun *kannattaa* varata ajoissa.",
+"en": "You should book in good time.",
+"po": "Vale a pena reservares com antecedência."
+}
 },
 {
 "lv": 6,
 "w": "julkaista",
 "en": "to publish, to release",
 "rank": 8917,
-"po": "publicar, lançar"
+"po": "publicar, lançar",
+"x": {
+"sp": "Ne *julkas* uuden version.",
+"wr": "He *julkaisivat* uuden version.",
+"en": "They released a new version.",
+"po": "Lançaram uma versão nova."
+}
 },
 {
 "lv": 6,
 "w": "huomata",
 "en": "to notice",
 "rank": 4827,
-"po": "reparar em, notar"
+"po": "reparar em, notar",
+"x": {
+"sp": "Mä en *huomannu* mitään.",
+"wr": "En *huomannut* mitään.",
+"en": "I didn't notice anything.",
+"po": "Não reparei em nada."
+}
 },
 {
 "lv": 6,
 "w": "riippua",
 "en": "to depend",
 "rank": 45772,
-"po": "depender"
+"po": "depender",
+"x": {
+"sp": "Se *riippuu* säästä.",
+"wr": "Se *riippuu* säästä.",
+"en": "It depends on the weather.",
+"po": "Depende do tempo."
+}
 },
 {
 "lv": 6,
 "w": "kesä",
 "en": "summer",
 "rank": 5682,
-"po": "verão"
+"po": "verão",
+"x": {
+"sp": "*Kesällä* me ollaan mökillä.",
+"wr": "*Kesällä* olemme mökillä.",
+"en": "In summer we're at the cottage.",
+"po": "No verão estamos na casa de campo."
+}
 },
 {
 "lv": 6,
 "w": "keskustelu",
 "en": "conversation",
 "rank": 3681,
-"po": "conversa"
+"po": "conversa",
+"x": {
+"sp": "Meillä oli hyvä *keskustelu*.",
+"wr": "Meillä oli hyvä *keskustelu*.",
+"en": "We had a good conversation.",
+"po": "Tivemos uma boa conversa."
+}
 },
 {
 "lv": 6,
 "w": "tajuta",
 "en": "to realise",
 "rank": 3748,
-"po": "perceber, dar-se conta"
+"po": "perceber, dar-se conta",
+"x": {
+"sp": "Mä *tajusin* sen vasta nyt.",
+"wr": "*Tajusin* sen vasta nyt.",
+"en": "I only realised it now.",
+"po": "Só agora é que percebi."
+}
+},
+{
+"lv": 1,
+"w": "huomenta",
+"en": "good morning",
+"po": "bom dia",
+"x": {
+"sp": "*Huomenta*! Nukuitsä hyvin?",
+"wr": "*Huomenta*! Nukuitko hyvin?",
+"en": "Good morning! Did you sleep well?",
+"po": "Bom dia! Dormiste bem?"
+}
+},
+{
+"lv": 1,
+"w": "hei hei",
+"en": "bye",
+"po": "adeus, tchau",
+"x": {
+"sp": "Mun pitää mennä. *Hei hei*!",
+"wr": "Minun pitää mennä. *Hei hei*!",
+"en": "I have to go. Bye!",
+"po": "Tenho de ir. Adeus!"
+}
+},
+{
+"lv": 1,
+"w": "nähdään",
+"en": "see you",
+"po": "até à próxima, vemo-nos",
+"x": {
+"sp": "*Nähdään* huomenna!",
+"wr": "*Nähdään* huomenna!",
+"en": "See you tomorrow!",
+"po": "Até amanhã!"
+}
+},
+{
+"lv": 1,
+"w": "kyllä",
+"en": "yes",
+"po": "sim",
+"x": {
+"sp": "*Kyllä*, se sopii.",
+"wr": "*Kyllä*, se sopii.",
+"en": "Yes, that's fine.",
+"po": "Sim, pode ser."
+}
+},
+{
+"lv": 1,
+"w": "ei",
+"en": "no",
+"po": "não",
+"x": {
+"sp": "*Ei*, kiitos.",
+"wr": "*Ei*, kiitos.",
+"en": "No, thanks.",
+"po": "Não, obrigado."
+}
+},
+{
+"lv": 1,
+"w": "ole hyvä",
+"en": "here you are, you're welcome",
+"po": "aqui tens, de nada",
+"x": {
+"sp": "Tässä sun kahvi, *ole hyvä*.",
+"wr": "Tässä kahvisi, *ole hyvä*.",
+"en": "Here's your coffee, there you go.",
+"po": "Aqui está o teu café."
+}
+},
+{
+"lv": 1,
+"w": "sinä",
+"en": "you",
+"po": "tu",
+"x": {
+"sp": "Mistä *sä* oot kotosin?",
+"wr": "Mistä *sinä* olet kotoisin?",
+"en": "Where are you from?",
+"po": "De onde és?"
+}
+},
+{
+"lv": 1,
+"w": "hän",
+"en": "he, she",
+"po": "ele, ela",
+"x": {
+"sp": "*Se* puhuu suomee.",
+"wr": "*Hän* puhuu suomea.",
+"en": "He speaks Finnish.",
+"po": "Ele fala finlandês."
+}
+},
+{
+"lv": 1,
+"w": "me",
+"en": "we",
+"po": "nós",
+"x": {
+"sp": "*Me* asutaan Helsingissä.",
+"wr": "*Me* asumme Helsingissä.",
+"en": "We live in Helsinki.",
+"po": "Nós moramos em Helsínquia."
+}
+},
+{
+"lv": 1,
+"w": "te",
+"en": "you (several)",
+"po": "vocês",
+"x": {
+"sp": "Mihin *te* meette?",
+"wr": "Mihin *te* menette?",
+"en": "Where are you all going?",
+"po": "Aonde vão vocês?"
+}
+},
+{
+"lv": 1,
+"w": "he",
+"en": "they",
+"po": "eles, elas",
+"x": {
+"sp": "*Ne* tulee huomenna.",
+"wr": "*He* tulevat huomenna.",
+"en": "They're coming tomorrow.",
+"po": "Eles vêm amanhã."
+}
+},
+{
+"lv": 1,
+"w": "nimi",
+"en": "name",
+"po": "nome",
+"x": {
+"sp": "Mikä sun *nimi* on?",
+"wr": "Mikä sinun *nimesi* on?",
+"en": "What's your name?",
+"po": "Como te chamas?"
+}
+},
+{
+"lv": 1,
+"w": "ystävä",
+"en": "friend",
+"po": "amigo",
+"x": {
+"sp": "Tää on mun *ystävä*.",
+"wr": "Tämä on minun *ystäväni*.",
+"en": "This is my friend.",
+"po": "Este é o meu amigo."
+}
+},
+{
+"lv": 1,
+"w": "tee",
+"en": "tea",
+"po": "chá",
+"x": {
+"sp": "Mä otan *teetä*, kiitos.",
+"wr": "Otan *teetä*, kiitos.",
+"en": "I'll have tea, please.",
+"po": "Quero chá, por favor."
+}
+},
+{
+"lv": 1,
+"w": "vesi",
+"en": "water",
+"po": "água",
+"x": {
+"sp": "Saisinks mä lasin *vettä*?",
+"wr": "Saisinko lasin *vettä*?",
+"en": "Could I have a glass of water?",
+"po": "Podia dar-me um copo de água?"
+}
+},
+{
+"lv": 1,
+"w": "maito",
+"en": "milk",
+"po": "leite",
+"x": {
+"sp": "Onks meillä *maitoo*?",
+"wr": "Onko meillä *maitoa*?",
+"en": "Do we have milk?",
+"po": "Temos leite?"
+}
+},
+{
+"lv": 1,
+"w": "leipä",
+"en": "bread",
+"po": "pão",
+"x": {
+"sp": "Mä syön *leipää* aamulla.",
+"wr": "Syön *leipää* aamulla.",
+"en": "I eat bread in the morning.",
+"po": "Como pão de manhã."
+}
+},
+{
+"lv": 1,
+"w": "voi",
+"en": "butter",
+"po": "manteiga",
+"x": {
+"sp": "*Voi* on jääkaapissa.",
+"wr": "*Voi* on jääkaapissa.",
+"en": "The butter is in the fridge.",
+"po": "A manteiga está no frigorífico."
+}
+},
+{
+"lv": 1,
+"w": "juusto",
+"en": "cheese",
+"po": "queijo",
+"x": {
+"sp": "Mä haluisin *juustoo*.",
+"wr": "Haluaisin *juustoa*.",
+"en": "I'd like some cheese.",
+"po": "Queria queijo."
+}
+},
+{
+"lv": 1,
+"w": "kananmuna",
+"en": "egg",
+"po": "ovo",
+"x": {
+"sp": "Mä keitän *kananmunan*.",
+"wr": "Keitän *kananmunan*.",
+"en": "I'll boil an egg.",
+"po": "Vou cozer um ovo."
+}
+},
+{
+"lv": 1,
+"w": "nyt",
+"en": "now",
+"po": "agora",
+"x": {
+"sp": "Mä en voi puhua *nyt*.",
+"wr": "En voi puhua *nyt*.",
+"en": "I can't talk now.",
+"po": "Não posso falar agora."
+}
+},
+{
+"lv": 1,
+"w": "aamu",
+"en": "morning",
+"po": "manhã",
+"x": {
+"sp": "Mä juon kahvii *aamulla*.",
+"wr": "Juon kahvia *aamulla*.",
+"en": "I drink coffee in the morning.",
+"po": "Bebo café de manhã."
+}
+},
+{
+"lv": 1,
+"w": "yö",
+"en": "night",
+"po": "noite",
+"x": {
+"sp": "Mä nukuin hyvin viime *yönä*.",
+"wr": "Nukuin hyvin viime *yönä*.",
+"en": "I slept well last night.",
+"po": "Dormi bem esta noite."
+}
+},
+{
+"lv": 1,
+"w": "tulla",
+"en": "to come",
+"po": "vir",
+"x": {
+"sp": "*Tuutsä* mukaan?",
+"wr": "*Tuletko* mukaan?",
+"en": "Are you coming along?",
+"po": "Vens connosco?"
+}
+},
+{
+"lv": 1,
+"w": "tehdä",
+"en": "to do, to make",
+"po": "fazer",
+"x": {
+"sp": "Mitä sä *teet*?",
+"wr": "Mitä sinä *teet*?",
+"en": "What are you doing?",
+"po": "O que estás a fazer?"
+}
+},
+{
+"lv": 1,
+"w": "nähdä",
+"en": "to see",
+"po": "ver",
+"x": {
+"sp": "Mä en *nää* mitään.",
+"wr": "En *näe* mitään.",
+"en": "I can't see anything.",
+"po": "Não vejo nada."
+}
+},
+{
+"lv": 1,
+"w": "kuulla",
+"en": "to hear",
+"po": "ouvir",
+"x": {
+"sp": "*Kuuletsä* mua?",
+"wr": "*Kuuletko* minua?",
+"en": "Can you hear me?",
+"po": "Consegues ouvir-me?"
+}
+},
+{
+"lv": 1,
+"w": "mikä",
+"en": "what, which",
+"po": "o que, qual",
+"x": {
+"sp": "*Mikä* tää on?",
+"wr": "*Mikä* tämä on?",
+"en": "What is this?",
+"po": "O que é isto?"
+}
+},
+{
+"lv": 1,
+"w": "kuka",
+"en": "who",
+"po": "quem",
+"x": {
+"sp": "*Kuka* toi on?",
+"wr": "*Kuka* tuo on?",
+"en": "Who is that?",
+"po": "Quem é aquele?"
+}
+},
+{
+"lv": 1,
+"w": "minne",
+"en": "where to",
+"po": "para onde",
+"x": {
+"sp": "*Minne* sä meet?",
+"wr": "*Minne* menet?",
+"en": "Where are you going?",
+"po": "Para onde vais?"
+}
+},
+{
+"lv": 1,
+"w": "milloin",
+"en": "when? (asking)",
+"po": "quando",
+"x": {
+"sp": "*Millon* sä tuut?",
+"wr": "*Milloin* tulet?",
+"en": "When are you coming?",
+"po": "Quando vens?"
+}
+},
+{
+"lv": 1,
+"w": "miksi",
+"en": "why",
+"po": "porquê",
+"x": {
+"sp": "*Miks* sä naurat?",
+"wr": "*Miksi* naurat?",
+"en": "Why are you laughing?",
+"po": "Porque é que te estás a rir?"
+}
+},
+{
+"lv": 1,
+"w": "miten",
+"en": "how",
+"po": "como",
+"x": {
+"sp": "*Miten* menee?",
+"wr": "*Miten* menee?",
+"en": "How's it going?",
+"po": "Como vai isso?"
+}
+},
+{
+"lv": 1,
+"w": "kuinka",
+"en": "how (much, long)",
+"po": "quão, quanto",
+"x": {
+"sp": "*Kuinka* kauan se kestää?",
+"wr": "*Kuinka* kauan se kestää?",
+"en": "How long does it take?",
+"po": "Quanto tempo demora?"
+}
+},
+{
+"lv": 1,
+"w": "huono",
+"en": "bad",
+"po": "mau",
+"x": {
+"sp": "Mulla on *huono* päivä.",
+"wr": "Minulla on *huono* päivä.",
+"en": "I'm having a bad day.",
+"po": "Estou a ter um mau dia."
+}
+},
+{
+"lv": 1,
+"w": "iso",
+"en": "big",
+"po": "grande",
+"x": {
+"sp": "Toi on *iso* koira.",
+"wr": "Tuo on *iso* koira.",
+"en": "That's a big dog.",
+"po": "Aquele é um cão grande."
+}
+},
+{
+"lv": 1,
+"w": "pieni",
+"en": "small",
+"po": "pequeno",
+"x": {
+"sp": "Mun huone on *pieni*.",
+"wr": "Huoneeni on *pieni*.",
+"en": "My room is small.",
+"po": "O meu quarto é pequeno."
+}
+},
+{
+"lv": 1,
+"w": "vanha",
+"en": "old",
+"po": "velho, antigo",
+"x": {
+"sp": "Tää talo on *vanha*.",
+"wr": "Tämä talo on *vanha*.",
+"en": "This house is old.",
+"po": "Esta casa é antiga."
+}
+},
+{
+"lv": 1,
+"w": "paljon",
+"en": "a lot",
+"po": "muito",
+"x": {
+"sp": "Mulla on *paljon* töitä.",
+"wr": "Minulla on *paljon* töitä.",
+"en": "I have a lot of work.",
+"po": "Tenho muito trabalho."
+}
+},
+{
+"lv": 1,
+"w": "perhe",
+"en": "family",
+"po": "família",
+"x": {
+"sp": "Mun *perhe* asuu Portugalissa.",
+"wr": "*Perheeni* asuu Portugalissa.",
+"en": "My family lives in Portugal.",
+"po": "A minha família vive em Portugal."
+}
+},
+{
+"lv": 1,
+"w": "äiti",
+"en": "mother",
+"po": "mãe",
+"x": {
+"sp": "Mun *äiti* soitti.",
+"wr": "*Äitini* soitti.",
+"en": "My mother called.",
+"po": "A minha mãe telefonou."
+}
+},
+{
+"lv": 1,
+"w": "isä",
+"en": "father",
+"po": "pai",
+"x": {
+"sp": "Mun *isä* on kotona.",
+"wr": "*Isäni* on kotona.",
+"en": "My father is at home.",
+"po": "O meu pai está em casa."
+}
+},
+{
+"lv": 1,
+"w": "sisko",
+"en": "sister",
+"po": "irmã",
+"x": {
+"sp": "Mulla on yks *sisko*.",
+"wr": "Minulla on yksi *sisko*.",
+"en": "I have one sister.",
+"po": "Tenho uma irmã."
+}
+},
+{
+"lv": 1,
+"w": "veli",
+"en": "brother",
+"po": "irmão",
+"x": {
+"sp": "Onks sulla *veli*?",
+"wr": "Onko sinulla *veli*?",
+"en": "Do you have a brother?",
+"po": "Tens um irmão?"
+}
+},
+{
+"lv": 1,
+"w": "lapsi",
+"en": "child",
+"po": "criança, filho",
+"x": {
+"sp": "Niillä on kaks *lasta*.",
+"wr": "Heillä on kaksi *lasta*.",
+"en": "They have two children.",
+"po": "Eles têm dois filhos."
+}
+},
+{
+"lv": 1,
+"w": "vaimo",
+"en": "wife",
+"po": "mulher, esposa",
+"x": {
+"sp": "Mun *vaimo* on töissä.",
+"wr": "*Vaimoni* on töissä.",
+"en": "My wife is at work.",
+"po": "A minha mulher está no trabalho."
+}
+},
+{
+"lv": 1,
+"w": "mies",
+"en": "man, husband",
+"po": "homem, marido",
+"x": {
+"sp": "Kuka toi *mies* on?",
+"wr": "Kuka tuo *mies* on?",
+"en": "Who's that man?",
+"po": "Quem é aquele homem?"
+}
+},
+{
+"lv": 1,
+"w": "koira",
+"en": "dog",
+"po": "cão",
+"x": {
+"sp": "Mä vien *koiran* ulos.",
+"wr": "Vien *koiran* ulos.",
+"en": "I'll take the dog out.",
+"po": "Vou levar o cão à rua."
+}
+},
+{
+"lv": 2,
+"w": "kahvila",
+"en": "café",
+"po": "café (sítio)",
+"x": {
+"sp": "Nähdään *kahvilassa*.",
+"wr": "Nähdään *kahvilassa*.",
+"en": "See you at the café.",
+"po": "Vemo-nos no café."
+}
+},
+{
+"lv": 2,
+"w": "ravintola",
+"en": "restaurant",
+"po": "restaurante",
+"x": {
+"sp": "Tää *ravintola* on hyvä.",
+"wr": "Tämä *ravintola* on hyvä.",
+"en": "This restaurant is good.",
+"po": "Este restaurante é bom."
+}
+},
+{
+"lv": 2,
+"w": "kirjasto",
+"en": "library",
+"po": "biblioteca",
+"x": {
+"sp": "*Kirjasto* on auki.",
+"wr": "*Kirjasto* on auki.",
+"en": "The library is open.",
+"po": "A biblioteca está aberta."
+}
+},
+{
+"lv": 2,
+"w": "pankki",
+"en": "bank",
+"po": "banco",
+"x": {
+"sp": "Mun pitää käydä *pankissa*.",
+"wr": "Minun pitää käydä *pankissa*.",
+"en": "I need to go to the bank.",
+"po": "Tenho de ir ao banco."
+}
+},
+{
+"lv": 2,
+"w": "sairaala",
+"en": "hospital",
+"po": "hospital",
+"x": {
+"sp": "Se on *sairaalassa* töissä.",
+"wr": "Hän on *sairaalassa* töissä.",
+"en": "She works at the hospital.",
+"po": "Ela trabalha no hospital."
+}
+},
+{
+"lv": 2,
+"w": "koulu",
+"en": "school",
+"po": "escola",
+"x": {
+"sp": "Lapset on *koulussa*.",
+"wr": "Lapset ovat *koulussa*.",
+"en": "The children are at school.",
+"po": "As crianças estão na escola."
+}
+},
+{
+"lv": 2,
+"w": "katu",
+"en": "street",
+"po": "rua",
+"x": {
+"sp": "Mä asun tällä *kadulla*.",
+"wr": "Asun tällä *kadulla*.",
+"en": "I live on this street.",
+"po": "Moro nesta rua."
+}
+},
+{
+"lv": 2,
+"w": "pysäkki",
+"en": "bus stop",
+"po": "paragem",
+"x": {
+"sp": "Jäätsä pois tällä *pysäkillä*?",
+"wr": "Jäätkö pois tällä *pysäkillä*?",
+"en": "Are you getting off at this stop?",
+"po": "Sais nesta paragem?"
+}
+},
+{
+"lv": 2,
+"w": "asema",
+"en": "station",
+"po": "estação",
+"x": {
+"sp": "Missä *asema* on?",
+"wr": "Missä *asema* on?",
+"en": "Where's the station?",
+"po": "Onde fica a estação?"
+}
+},
+{
+"lv": 2,
+"w": "lippu",
+"en": "ticket",
+"po": "bilhete",
+"x": {
+"sp": "Mä ostin jo *lipun*.",
+"wr": "Ostin jo *lipun*.",
+"en": "I've already bought a ticket.",
+"po": "Já comprei o bilhete."
+}
+},
+{
+"lv": 2,
+"w": "auto",
+"en": "car",
+"po": "carro",
+"x": {
+"sp": "Mulla ei oo *autoo*.",
+"wr": "Minulla ei ole *autoa*.",
+"en": "I don't have a car.",
+"po": "Não tenho carro."
+}
+},
+{
+"lv": 2,
+"w": "pyörä",
+"en": "bike",
+"po": "bicicleta",
+"x": {
+"sp": "Mä tulin *pyörällä*.",
+"wr": "Tulin *pyörällä*.",
+"en": "I came by bike.",
+"po": "Vim de bicicleta."
+}
+},
+{
+"lv": 2,
+"w": "kävellä",
+"en": "to walk",
+"po": "andar a pé",
+"x": {
+"sp": "Mä *kävelen* töihin.",
+"wr": "*Kävelen* töihin.",
+"en": "I walk to work.",
+"po": "Vou a pé para o trabalho."
+}
+},
+{
+"lv": 2,
+"w": "ostaa",
+"en": "to buy",
+"po": "comprar",
+"x": {
+"sp": "Mä *ostin* uuden puhelimen.",
+"wr": "*Ostin* uuden puhelimen.",
+"en": "I bought a new phone.",
+"po": "Comprei um telemóvel novo."
+}
+},
+{
+"lv": 2,
+"w": "raha",
+"en": "money",
+"po": "dinheiro",
+"x": {
+"sp": "Mulla ei oo *rahaa*.",
+"wr": "Minulla ei ole *rahaa*.",
+"en": "I have no money.",
+"po": "Não tenho dinheiro."
+}
+},
+{
+"lv": 2,
+"w": "kortti",
+"en": "card",
+"po": "cartão",
+"x": {
+"sp": "Mä maksan *kortilla*.",
+"wr": "Maksan *kortilla*.",
+"en": "I'll pay by card.",
+"po": "Pago com cartão."
+}
+},
+{
+"lv": 2,
+"w": "kuitti",
+"en": "receipt",
+"po": "recibo, talão",
+"x": {
+"sp": "Tarviitsä *kuitin*?",
+"wr": "Tarvitsetko *kuitin*?",
+"en": "Do you need the receipt?",
+"po": "Precisas do talão?"
+}
+},
+{
+"lv": 2,
+"w": "kassi",
+"en": "shopping bag",
+"po": "saco de compras",
+"x": {
+"sp": "Yks *kassi*, kiitos.",
+"wr": "Yksi *kassi*, kiitos.",
+"en": "One bag, please.",
+"po": "Um saco, por favor."
+}
+},
+{
+"lv": 2,
+"w": "halpa",
+"en": "cheap",
+"po": "barato",
+"x": {
+"sp": "Tää oli tosi *halpa*.",
+"wr": "Tämä oli todella *halpa*.",
+"en": "This was really cheap.",
+"po": "Isto foi mesmo barato."
+}
+},
+{
+"lv": 2,
+"w": "auki",
+"en": "open",
+"po": "aberto",
+"x": {
+"sp": "Onks kauppa *auki*?",
+"wr": "Onko kauppa *auki*?",
+"en": "Is the shop open?",
+"po": "A loja está aberta?"
+}
+},
+{
+"lv": 2,
+"w": "viikko",
+"en": "week",
+"po": "semana",
+"x": {
+"sp": "Ens *viikolla* mä oon lomalla.",
+"wr": "Ensi *viikolla* olen lomalla.",
+"en": "Next week I'm on holiday.",
+"po": "Na próxima semana estou de férias."
+}
+},
+{
+"lv": 2,
+"w": "maanantai",
+"en": "Monday",
+"po": "segunda-feira",
+"x": {
+"sp": "Kokous on *maanantaina*.",
+"wr": "Kokous on *maanantaina*.",
+"en": "The meeting is on Monday.",
+"po": "A reunião é na segunda-feira."
+}
+},
+{
+"lv": 2,
+"w": "tiistai",
+"en": "Tuesday",
+"po": "terça-feira",
+"x": {
+"sp": "Mä tuun *tiistaina*.",
+"wr": "Tulen *tiistaina*.",
+"en": "I'll come on Tuesday.",
+"po": "Venho na terça-feira."
+}
+},
+{
+"lv": 2,
+"w": "keskiviikko",
+"en": "Wednesday",
+"po": "quarta-feira",
+"x": {
+"sp": "Sopiiks *keskiviikko*?",
+"wr": "Sopiiko *keskiviikko*?",
+"en": "Does Wednesday suit you?",
+"po": "Quarta-feira dá-te jeito?"
+}
+},
+{
+"lv": 2,
+"w": "torstai",
+"en": "Thursday",
+"po": "quinta-feira",
+"x": {
+"sp": "*Torstaina* mä käyn salilla.",
+"wr": "*Torstaina* käyn salilla.",
+"en": "On Thursday I go to the gym.",
+"po": "Na quinta-feira vou ao ginásio."
+}
+},
+{
+"lv": 2,
+"w": "lauantai",
+"en": "Saturday",
+"po": "sábado",
+"x": {
+"sp": "Me mennään mökille *lauantaina*.",
+"wr": "Menemme mökille *lauantaina*.",
+"en": "We're going to the cottage on Saturday.",
+"po": "Vamos para a casa de campo no sábado."
+}
+},
+{
+"lv": 2,
+"w": "sunnuntai",
+"en": "Sunday",
+"po": "domingo",
+"x": {
+"sp": "*Sunnuntaina* mä nukun pitkään.",
+"wr": "*Sunnuntaina* nukun pitkään.",
+"en": "On Sunday I sleep late.",
+"po": "No domingo durmo até tarde."
+}
+},
+{
+"lv": 2,
+"w": "ruoka",
+"en": "food",
+"po": "comida",
+"x": {
+"sp": "*Ruoka* on valmista.",
+"wr": "*Ruoka* on valmista.",
+"en": "The food is ready.",
+"po": "A comida está pronta."
+}
+},
+{
+"lv": 2,
+"w": "lounas",
+"en": "lunch",
+"po": "almoço",
+"x": {
+"sp": "Mennääks *lounaalle*?",
+"wr": "Mennäänkö *lounaalle*?",
+"en": "Shall we go for lunch?",
+"po": "Vamos almoçar?"
+}
+},
+{
+"lv": 2,
+"w": "kala",
+"en": "fish",
+"po": "peixe",
+"x": {
+"sp": "Mä en syö *kalaa*.",
+"wr": "En syö *kalaa*.",
+"en": "I don't eat fish.",
+"po": "Não como peixe."
+}
+},
+{
+"lv": 2,
+"w": "liha",
+"en": "meat",
+"po": "carne",
+"x": {
+"sp": "Onks tässä *lihaa*?",
+"wr": "Onko tässä *lihaa*?",
+"en": "Is there meat in this?",
+"po": "Isto tem carne?"
+}
+},
+{
+"lv": 2,
+"w": "kana",
+"en": "chicken",
+"po": "frango",
+"x": {
+"sp": "Mä teen *kanaa* ja riisii.",
+"wr": "Teen *kanaa* ja riisiä.",
+"en": "I'm making chicken and rice.",
+"po": "Estou a fazer frango com arroz."
+}
+},
+{
+"lv": 2,
+"w": "peruna",
+"en": "potato",
+"po": "batata",
+"x": {
+"sp": "Kuori *perunat*, kiitos.",
+"wr": "Kuori *perunat*, kiitos.",
+"en": "Peel the potatoes, please.",
+"po": "Descasca as batatas, por favor."
+}
+},
+{
+"lv": 2,
+"w": "salaatti",
+"en": "salad",
+"po": "salada",
+"x": {
+"sp": "Mä otan pelkän *salaatin*.",
+"wr": "Otan pelkän *salaatin*.",
+"en": "I'll just have a salad.",
+"po": "Quero só uma salada."
+}
+},
+{
+"lv": 2,
+"w": "omena",
+"en": "apple",
+"po": "maçã",
+"x": {
+"sp": "Haluutsä *omenan*?",
+"wr": "Haluatko *omenan*?",
+"en": "Do you want an apple?",
+"po": "Queres uma maçã?"
+}
+},
+{
+"lv": 2,
+"w": "kakku",
+"en": "cake",
+"po": "bolo",
+"x": {
+"sp": "Kuka teki tän *kakun*?",
+"wr": "Kuka teki tämän *kakun*?",
+"en": "Who made this cake?",
+"po": "Quem fez este bolo?"
+}
+},
+{
+"lv": 2,
+"w": "koti",
+"en": "home",
+"po": "casa, lar",
+"x": {
+"sp": "Mä oon *kotona*.",
+"wr": "Olen *kotona*.",
+"en": "I'm at home.",
+"po": "Estou em casa."
+}
+},
+{
+"lv": 2,
+"w": "huone",
+"en": "room",
+"po": "quarto, divisão",
+"x": {
+"sp": "Siivoo sun *huone*!",
+"wr": "Siivoa *huoneesi*!",
+"en": "Tidy your room!",
+"po": "Arruma o teu quarto!"
+}
+},
+{
+"lv": 2,
+"w": "keittiö",
+"en": "kitchen",
+"po": "cozinha",
+"x": {
+"sp": "Se on *keittiössä*.",
+"wr": "Se on *keittiössä*.",
+"en": "It's in the kitchen.",
+"po": "Está na cozinha."
+}
+},
+{
+"lv": 2,
+"w": "sänky",
+"en": "bed",
+"po": "cama",
+"x": {
+"sp": "Mä oon vielä *sängyssä*.",
+"wr": "Olen vielä *sängyssä*.",
+"en": "I'm still in bed.",
+"po": "Ainda estou na cama."
+}
+},
+{
+"lv": 2,
+"w": "pöytä",
+"en": "table",
+"po": "mesa",
+"x": {
+"sp": "Avaimet on *pöydällä*.",
+"wr": "Avaimet ovat *pöydällä*.",
+"en": "The keys are on the table.",
+"po": "As chaves estão em cima da mesa."
+}
+},
+{
+"lv": 2,
+"w": "tuoli",
+"en": "chair",
+"po": "cadeira",
+"x": {
+"sp": "Tarvitaan yks *tuoli* lisää.",
+"wr": "Tarvitaan yksi *tuoli* lisää.",
+"en": "We need one more chair.",
+"po": "Precisamos de mais uma cadeira."
+}
+},
+{
+"lv": 2,
+"w": "ovi",
+"en": "door",
+"po": "porta",
+"x": {
+"sp": "Laita *ovi* kiinni.",
+"wr": "Laita *ovi* kiinni.",
+"en": "Close the door.",
+"po": "Fecha a porta."
+}
+},
+{
+"lv": 2,
+"w": "ikkuna",
+"en": "window",
+"po": "janela",
+"x": {
+"sp": "Voiks mä avata *ikkunan*?",
+"wr": "Voinko avata *ikkunan*?",
+"en": "Can I open the window?",
+"po": "Posso abrir a janela?"
+}
+},
+{
+"lv": 2,
+"w": "haluta",
+"en": "to want",
+"po": "querer",
+"x": {
+"sp": "Mitä sä *haluut*?",
+"wr": "Mitä sinä *haluat*?",
+"en": "What do you want?",
+"po": "O que queres?"
+}
+},
+{
+"lv": 2,
+"w": "antaa",
+"en": "to give",
+"po": "dar",
+"x": {
+"sp": "*Anna* mulle sun numero.",
+"wr": "*Anna* minulle numerosi.",
+"en": "Give me your number.",
+"po": "Dá-me o teu número."
+}
+},
+{
+"lv": 2,
+"w": "laittaa",
+"en": "to put, to make (food)",
+"po": "pôr, preparar",
+"x": {
+"sp": "Mä *laitan* ruokaa.",
+"wr": "*Laitan* ruokaa.",
+"en": "I'm cooking.",
+"po": "Estou a fazer a comida."
+}
+},
+{
+"lv": 2,
+"w": "lukea",
+"en": "to read",
+"po": "ler",
+"x": {
+"sp": "Mä *luen* illalla.",
+"wr": "*Luen* illalla.",
+"en": "I read in the evening.",
+"po": "Leio à noite."
+}
+},
+{
+"lv": 2,
+"w": "kirjoittaa",
+"en": "to write",
+"po": "escrever",
+"x": {
+"sp": "Voitsä *kirjottaa* sen?",
+"wr": "Voitko *kirjoittaa* sen?",
+"en": "Can you write it down?",
+"po": "Podes escrevê-lo?"
+}
+},
+{
+"lv": 2,
+"w": "nukkua",
+"en": "to sleep",
+"po": "dormir",
+"x": {
+"sp": "Mä en *nukkunu* hyvin.",
+"wr": "En *nukkunut* hyvin.",
+"en": "I didn't sleep well.",
+"po": "Não dormi bem."
+}
+},
+{
+"lv": 2,
+"w": "herätä",
+"en": "to wake up",
+"po": "acordar",
+"x": {
+"sp": "Mä *herään* seittemältä.",
+"wr": "*Herään* seitsemältä.",
+"en": "I wake up at seven.",
+"po": "Acordo às sete."
+}
+},
+{
+"lv": 2,
+"w": "kuuma",
+"en": "hot",
+"po": "quente",
+"x": {
+"sp": "Varo, se on *kuumaa*!",
+"wr": "Varo, se on *kuumaa*!",
+"en": "Careful, it's hot!",
+"po": "Cuidado, está quente!"
+}
+},
+{
+"lv": 2,
+"w": "nopea",
+"en": "fast",
+"po": "rápido",
+"x": {
+"sp": "Tää on *nopee* juna.",
+"wr": "Tämä on *nopea* juna.",
+"en": "This is a fast train.",
+"po": "Este é um comboio rápido."
+}
+},
+{
+"lv": 2,
+"w": "kaunis",
+"en": "beautiful",
+"po": "bonito",
+"x": {
+"sp": "Täällä on tosi *kaunista*.",
+"wr": "Täällä on todella *kaunista*.",
+"en": "It's really beautiful here.",
+"po": "Isto aqui é mesmo bonito."
+}
+},
+{
+"lv": 2,
+"w": "tyhjä",
+"en": "empty",
+"po": "vazio",
+"x": {
+"sp": "Jääkaappi on *tyhjä*.",
+"wr": "Jääkaappi on *tyhjä*.",
+"en": "The fridge is empty.",
+"po": "O frigorífico está vazio."
+}
+},
+{
+"lv": 2,
+"w": "täynnä",
+"en": "full",
+"po": "cheio",
+"x": {
+"sp": "Bussi oli ihan *täynnä*.",
+"wr": "Bussi oli ihan *täynnä*.",
+"en": "The bus was completely full.",
+"po": "O autocarro estava completamente cheio."
+}
+},
+{
+"lv": 2,
+"w": "väsynyt",
+"en": "tired",
+"po": "cansado",
+"x": {
+"sp": "Mä oon tosi *väsyny*.",
+"wr": "Olen todella *väsynyt*.",
+"en": "I'm really tired.",
+"po": "Estou mesmo cansado."
+}
+},
+{
+"lv": 2,
+"w": "nälkä",
+"en": "hunger",
+"po": "fome",
+"x": {
+"sp": "Mulla on *nälkä*.",
+"wr": "Minulla on *nälkä*.",
+"en": "I'm hungry.",
+"po": "Tenho fome."
+}
+},
+{
+"lv": 3,
+"w": "sää",
+"en": "weather",
+"po": "tempo (clima)",
+"x": {
+"sp": "Millanen *sää* siellä on?",
+"wr": "Millainen *sää* siellä on?",
+"en": "What's the weather like there?",
+"po": "Como está o tempo aí?"
+}
+},
+{
+"lv": 3,
+"w": "aurinko",
+"en": "sun",
+"po": "sol",
+"x": {
+"sp": "*Aurinko* paistaa!",
+"wr": "*Aurinko* paistaa!",
+"en": "The sun is shining!",
+"po": "Está sol!"
+}
+},
+{
+"lv": 3,
+"w": "sade",
+"en": "rain",
+"po": "chuva",
+"x": {
+"sp": "*Sade* loppuu kohta.",
+"wr": "*Sade* loppuu kohta.",
+"en": "The rain will stop soon.",
+"po": "A chuva vai parar daqui a pouco."
+}
+},
+{
+"lv": 3,
+"w": "lumi",
+"en": "snow",
+"po": "neve",
+"x": {
+"sp": "Ulkona on paljon *lunta*.",
+"wr": "Ulkona on paljon *lunta*.",
+"en": "There's a lot of snow outside.",
+"po": "Há muita neve lá fora."
+}
+},
+{
+"lv": 3,
+"w": "tuuli",
+"en": "wind",
+"po": "vento",
+"x": {
+"sp": "*Tuuli* on tänään kova.",
+"wr": "*Tuuli* on tänään kova.",
+"en": "The wind is strong today.",
+"po": "O vento está forte hoje."
+}
+},
+{
+"lv": 3,
+"w": "lämmin",
+"en": "warm",
+"po": "quente, ameno",
+"x": {
+"sp": "Tänään on *lämmin* päivä.",
+"wr": "Tänään on *lämmin* päivä.",
+"en": "It's a warm day today.",
+"po": "Hoje está um dia ameno."
+}
+},
+{
+"lv": 3,
+"w": "kevät",
+"en": "spring",
+"po": "primavera",
+"x": {
+"sp": "*Keväällä* päivät pitenee.",
+"wr": "*Keväällä* päivät pitenevät.",
+"en": "In spring the days get longer.",
+"po": "Na primavera os dias ficam maiores."
+}
+},
+{
+"lv": 3,
+"w": "syksy",
+"en": "autumn",
+"po": "outono",
+"x": {
+"sp": "*Syksyllä* sataa paljon.",
+"wr": "*Syksyllä* sataa paljon.",
+"en": "It rains a lot in autumn.",
+"po": "No outono chove muito."
+}
+},
+{
+"lv": 3,
+"w": "uida",
+"en": "to swim",
+"po": "nadar",
+"x": {
+"sp": "Osaatsä *uida*?",
+"wr": "Osaatko *uida*?",
+"en": "Can you swim?",
+"po": "Sabes nadar?"
+}
+},
+{
+"lv": 3,
+"w": "hiihtää",
+"en": "to ski",
+"po": "esquiar",
+"x": {
+"sp": "Talvella mä *hiihdän*.",
+"wr": "Talvella *hiihdän*.",
+"en": "In winter I ski.",
+"po": "No inverno faço esqui."
+}
+},
+{
+"lv": 3,
+"w": "kuunnella",
+"en": "to listen",
+"po": "ouvir, escutar",
+"x": {
+"sp": "Mä *kuuntelen* musiikkii.",
+"wr": "*Kuuntelen* musiikkia.",
+"en": "I'm listening to music.",
+"po": "Estou a ouvir música."
+}
+},
+{
+"lv": 3,
+"w": "katsoa",
+"en": "to watch, to look",
+"po": "ver, olhar",
+"x": {
+"sp": "*Katotaaks* leffa?",
+"wr": "*Katsotaanko* elokuva?",
+"en": "Shall we watch a film?",
+"po": "Vemos um filme?"
+}
+},
+{
+"lv": 3,
+"w": "elokuva",
+"en": "film",
+"po": "filme",
+"x": {
+"sp": "Se oli hyvä *elokuva*.",
+"wr": "Se oli hyvä *elokuva*.",
+"en": "It was a good film.",
+"po": "Foi um bom filme."
+}
+},
+{
+"lv": 3,
+"w": "kirja",
+"en": "book",
+"po": "livro",
+"x": {
+"sp": "Mä luen tosi hyvää *kirjaa*.",
+"wr": "Luen todella hyvää *kirjaa*.",
+"en": "I'm reading a really good book.",
+"po": "Estou a ler um livro muito bom."
+}
+},
+{
+"lv": 3,
+"w": "peli",
+"en": "game",
+"po": "jogo",
+"x": {
+"sp": "Mihin aikaan *peli* alkaa?",
+"wr": "Mihin aikaan *peli* alkaa?",
+"en": "What time does the game start?",
+"po": "A que horas começa o jogo?"
+}
+},
+{
+"lv": 3,
+"w": "harrastus",
+"en": "hobby",
+"po": "passatempo",
+"x": {
+"sp": "Onks sulla *harrastuksii*?",
+"wr": "Onko sinulla *harrastuksia*?",
+"en": "Do you have any hobbies?",
+"po": "Tens passatempos?"
+}
+},
+{
+"lv": 3,
+"w": "mökki",
+"en": "summer cottage",
+"po": "casa de campo",
+"x": {
+"sp": "Meillä on *mökki* järven rannalla.",
+"wr": "Meillä on *mökki* järven rannalla.",
+"en": "We have a cottage by the lake.",
+"po": "Temos uma casa de campo junto ao lago."
+}
+},
+{
+"lv": 3,
+"w": "järvi",
+"en": "lake",
+"po": "lago",
+"x": {
+"sp": "Vesi *järvessä* on kylmää.",
+"wr": "Vesi *järvessä* on kylmää.",
+"en": "The water in the lake is cold.",
+"po": "A água do lago está fria."
+}
+},
+{
+"lv": 3,
+"w": "metsä",
+"en": "forest",
+"po": "floresta",
+"x": {
+"sp": "Mä kävelin *metsässä*.",
+"wr": "Kävelin *metsässä*.",
+"en": "I walked in the forest.",
+"po": "Passeei pela floresta."
+}
+},
+{
+"lv": 3,
+"w": "meri",
+"en": "sea",
+"po": "mar",
+"x": {
+"sp": "Mä asun lähellä *merta*.",
+"wr": "Asun lähellä *merta*.",
+"en": "I live near the sea.",
+"po": "Moro perto do mar."
+}
+},
+{
+"lv": 3,
+"w": "puu",
+"en": "tree, wood",
+"po": "árvore, madeira",
+"x": {
+"sp": "Hae vähän *puita*.",
+"wr": "Hae vähän *puita*.",
+"en": "Go and get some wood.",
+"po": "Vai buscar alguma lenha."
+}
+},
+{
+"lv": 3,
+"w": "marja",
+"en": "berry",
+"po": "baga, fruto silvestre",
+"x": {
+"sp": "Me kerättiin *marjoja*.",
+"wr": "Keräsimme *marjoja*.",
+"en": "We picked berries.",
+"po": "Apanhámos frutos silvestres."
+}
+},
+{
+"lv": 3,
+"w": "sieni",
+"en": "mushroom",
+"po": "cogumelo",
+"x": {
+"sp": "Onks tää *sieni* myrkyllinen?",
+"wr": "Onko tämä *sieni* myrkyllinen?",
+"en": "Is this mushroom poisonous?",
+"po": "Este cogumelo é venenoso?"
+}
+},
+{
+"lv": 3,
+"w": "lintu",
+"en": "bird",
+"po": "pássaro",
+"x": {
+"sp": "Kuuletsä ton *linnun*?",
+"wr": "Kuuletko tuon *linnun*?",
+"en": "Can you hear that bird?",
+"po": "Estás a ouvir aquele pássaro?"
+}
+},
+{
+"lv": 3,
+"w": "ranta",
+"en": "beach, shore",
+"po": "praia, margem",
+"x": {
+"sp": "Mennään *rannalle*!",
+"wr": "Mennään *rannalle*!",
+"en": "Let's go to the beach!",
+"po": "Vamos à praia!"
+}
+},
+{
+"lv": 3,
+"w": "takki",
+"en": "coat, jacket",
+"po": "casaco",
+"x": {
+"sp": "Ota *takki* mukaan.",
+"wr": "Ota *takki* mukaan.",
+"en": "Take a coat with you.",
+"po": "Leva um casaco."
+}
+},
+{
+"lv": 3,
+"w": "kenkä",
+"en": "shoe",
+"po": "sapato",
+"x": {
+"sp": "Ota *kengät* pois.",
+"wr": "Ota *kengät* pois.",
+"en": "Take your shoes off.",
+"po": "Tira os sapatos."
+}
+},
+{
+"lv": 3,
+"w": "paita",
+"en": "shirt",
+"po": "camisa, camisola",
+"x": {
+"sp": "Kiva *paita*!",
+"wr": "Kiva *paita*!",
+"en": "Nice shirt!",
+"po": "Que camisola gira!"
+}
+},
+{
+"lv": 3,
+"w": "housut",
+"en": "trousers",
+"po": "calças",
+"x": {
+"sp": "Nää *housut* on liian pitkät.",
+"wr": "Nämä *housut* ovat liian pitkät.",
+"en": "These trousers are too long.",
+"po": "Estas calças são demasiado compridas."
+}
+},
+{
+"lv": 3,
+"w": "pipo",
+"en": "woolly hat",
+"po": "gorro",
+"x": {
+"sp": "Laita *pipo* päähän.",
+"wr": "Laita *pipo* päähän.",
+"en": "Put your hat on.",
+"po": "Põe o gorro."
+}
+},
+{
+"lv": 3,
+"w": "hanska",
+"en": "glove",
+"po": "luva",
+"x": {
+"sp": "Mä hukkasin mun *hanskan*.",
+"wr": "Hukkasin *hanskani*.",
+"en": "I lost my glove.",
+"po": "Perdi a minha luva."
+}
+},
+{
+"lv": 3,
+"w": "sukka",
+"en": "sock",
+"po": "meia",
+"x": {
+"sp": "Mun *sukat* on märät.",
+"wr": "*Sukkani* ovat märät.",
+"en": "My socks are wet.",
+"po": "As minhas meias estão molhadas."
+}
+},
+{
+"lv": 3,
+"w": "laukku",
+"en": "bag, handbag",
+"po": "mala, carteira",
+"x": {
+"sp": "Mun *laukku* jäi junaan.",
+"wr": "*Laukkuni* jäi junaan.",
+"en": "I left my bag on the train.",
+"po": "A minha mala ficou no comboio."
+}
+},
+{
+"lv": 3,
+"w": "juoda",
+"en": "to drink",
+"po": "beber",
+"x": {
+"sp": "Mitä te *juotte*?",
+"wr": "Mitä te *juotte*?",
+"en": "What will you drink?",
+"po": "O que bebem?"
+}
+},
+{
+"lv": 3,
+"w": "odottaa",
+"en": "to wait",
+"po": "esperar",
+"x": {
+"sp": "*Odota* hetki!",
+"wr": "*Odota* hetki!",
+"en": "Wait a moment!",
+"po": "Espera um momento!"
+}
+},
+{
+"lv": 3,
+"w": "kysyä",
+"en": "to ask",
+"po": "perguntar",
+"x": {
+"sp": "Saanks mä *kysyy* jotain?",
+"wr": "Saanko *kysyä* jotain?",
+"en": "Can I ask something?",
+"po": "Posso perguntar uma coisa?"
+}
+},
+{
+"lv": 3,
+"w": "vastata",
+"en": "to answer",
+"po": "responder",
+"x": {
+"sp": "Se ei *vastaa* puhelimeen.",
+"wr": "Hän ei *vastaa* puhelimeen.",
+"en": "He's not answering the phone.",
+"po": "Ele não atende o telefone."
+}
+},
+{
+"lv": 3,
+"w": "muistaa",
+"en": "to remember",
+"po": "lembrar-se",
+"x": {
+"sp": "*Muistatsä* mua?",
+"wr": "*Muistatko* minut?",
+"en": "Do you remember me?",
+"po": "Lembras-te de mim?"
+}
+},
+{
+"lv": 3,
+"w": "unohtaa",
+"en": "to forget",
+"po": "esquecer",
+"x": {
+"sp": "Mä *unohdin* salasanan.",
+"wr": "*Unohdin* salasanan.",
+"en": "I forgot the password.",
+"po": "Esqueci-me da palavra-passe."
+}
+},
+{
+"lv": 3,
+"w": "pää",
+"en": "head",
+"po": "cabeça",
+"x": {
+"sp": "Mun *pää* on kipee.",
+"wr": "*Pääni* on kipeä.",
+"en": "My head hurts.",
+"po": "Dói-me a cabeça."
+}
+},
+{
+"lv": 3,
+"w": "silmä",
+"en": "eye",
+"po": "olho",
+"x": {
+"sp": "Sulla on siniset *silmät*.",
+"wr": "Sinulla on siniset *silmät*.",
+"en": "You have blue eyes.",
+"po": "Tens olhos azuis."
+}
+},
+{
+"lv": 3,
+"w": "korva",
+"en": "ear",
+"po": "orelha, ouvido",
+"x": {
+"sp": "Mun *korva* on kipee.",
+"wr": "*Korvani* on kipeä.",
+"en": "My ear hurts.",
+"po": "Dói-me o ouvido."
+}
+},
+{
+"lv": 3,
+"w": "suu",
+"en": "mouth",
+"po": "boca",
+"x": {
+"sp": "Avaa *suu*, kiitos.",
+"wr": "Avaa *suu*, kiitos.",
+"en": "Open your mouth, please.",
+"po": "Abra a boca, por favor."
+}
+},
+{
+"lv": 3,
+"w": "käsi",
+"en": "hand, arm",
+"po": "mão, braço",
+"x": {
+"sp": "Pese *kädet*!",
+"wr": "Pese *kädet*!",
+"en": "Wash your hands!",
+"po": "Lava as mãos!"
+}
+},
+{
+"lv": 3,
+"w": "jalka",
+"en": "leg, foot",
+"po": "perna, pé",
+"x": {
+"sp": "Mä satutin mun *jalan*.",
+"wr": "Satutin *jalkani*.",
+"en": "I hurt my leg.",
+"po": "Magoei a perna."
+}
+},
+{
+"lv": 3,
+"w": "selkä",
+"en": "back",
+"po": "costas",
+"x": {
+"sp": "Mun *selkä* on kipee.",
+"wr": "*Selkäni* on kipeä.",
+"en": "My back hurts.",
+"po": "Doem-me as costas."
+}
+},
+{
+"lv": 3,
+"w": "vatsa",
+"en": "stomach",
+"po": "barriga, estômago",
+"x": {
+"sp": "Mun *vatsa* on täynnä.",
+"wr": "*Vatsani* on täynnä.",
+"en": "My stomach is full.",
+"po": "Tenho a barriga cheia."
+}
+},
+{
+"lv": 3,
+"w": "hammas",
+"en": "tooth",
+"po": "dente",
+"x": {
+"sp": "Mulla on *hammas* kipee.",
+"wr": "Minulla on *hammas* kipeä.",
+"en": "I have toothache.",
+"po": "Dói-me um dente."
+}
+},
+{
+"lv": 3,
+"w": "väri",
+"en": "colour",
+"po": "cor",
+"x": {
+"sp": "Minkä *värinen* se on?",
+"wr": "Minkä *värinen* se on?",
+"en": "What colour is it?",
+"po": "De que cor é?"
+}
+},
+{
+"lv": 3,
+"w": "musta",
+"en": "black",
+"po": "preto",
+"x": {
+"sp": "Mä otan *mustan* kahvin.",
+"wr": "Otan *mustan* kahvin.",
+"en": "I'll have a black coffee.",
+"po": "Quero um café simples."
+}
+},
+{
+"lv": 3,
+"w": "valkoinen",
+"en": "white",
+"po": "branco",
+"x": {
+"sp": "Lumi on *valkosta*.",
+"wr": "Lumi on *valkoista*.",
+"en": "Snow is white.",
+"po": "A neve é branca."
+}
+},
+{
+"lv": 3,
+"w": "punainen",
+"en": "red",
+"po": "vermelho",
+"x": {
+"sp": "Niillä on *punanen* talo.",
+"wr": "Heillä on *punainen* talo.",
+"en": "They have a red house.",
+"po": "Eles têm uma casa vermelha."
+}
+},
+{
+"lv": 3,
+"w": "sininen",
+"en": "blue",
+"po": "azul",
+"x": {
+"sp": "Taivas on *sininen*.",
+"wr": "Taivas on *sininen*.",
+"en": "The sky is blue.",
+"po": "O céu está azul."
+}
+},
+{
+"lv": 3,
+"w": "vihreä",
+"en": "green",
+"po": "verde",
+"x": {
+"sp": "Valo on jo *vihree*.",
+"wr": "Valo on jo *vihreä*.",
+"en": "The light is already green.",
+"po": "O semáforo já está verde."
+}
+},
+{
+"lv": 3,
+"w": "keltainen",
+"en": "yellow",
+"po": "amarelo",
+"x": {
+"sp": "Kenen toi *keltanen* auto on?",
+"wr": "Kenen tuo *keltainen* auto on?",
+"en": "Whose is that yellow car?",
+"po": "De quem é aquele carro amarelo?"
+}
+},
+{
+"lv": 3,
+"w": "harmaa",
+"en": "grey",
+"po": "cinzento",
+"x": {
+"sp": "Marraskuu on *harmaa*.",
+"wr": "Marraskuu on *harmaa*.",
+"en": "November is grey.",
+"po": "Novembro é cinzento."
+}
+},
+{
+"lv": 3,
+"w": "tammikuu",
+"en": "January",
+"po": "janeiro",
+"x": {
+"sp": "*Tammikuussa* on kylmä.",
+"wr": "*Tammikuussa* on kylmä.",
+"en": "It's cold in January.",
+"po": "Em janeiro está frio."
+}
+},
+{
+"lv": 3,
+"w": "helmikuu",
+"en": "February",
+"po": "fevereiro",
+"x": {
+"sp": "*Helmikuussa* on hiihtoloma.",
+"wr": "*Helmikuussa* on hiihtoloma.",
+"en": "There's a skiing holiday in February.",
+"po": "Em fevereiro há férias da neve."
+}
+},
+{
+"lv": 3,
+"w": "maaliskuu",
+"en": "March",
+"po": "março",
+"x": {
+"sp": "Mun kurssi alkaa *maaliskuussa*.",
+"wr": "Kurssini alkaa *maaliskuussa*.",
+"en": "My course starts in March.",
+"po": "O meu curso começa em março."
+}
+},
+{
+"lv": 3,
+"w": "huhtikuu",
+"en": "April",
+"po": "abril",
+"x": {
+"sp": "Lumi sulaa *huhtikuussa*.",
+"wr": "Lumi sulaa *huhtikuussa*.",
+"en": "The snow melts in April.",
+"po": "A neve derrete em abril."
+}
+},
+{
+"lv": 3,
+"w": "toukokuu",
+"en": "May",
+"po": "maio",
+"x": {
+"sp": "*Toukokuussa* on jo valoisaa.",
+"wr": "*Toukokuussa* on jo valoisaa.",
+"en": "It's already light in May.",
+"po": "Em maio já há muita luz."
+}
+},
+{
+"lv": 3,
+"w": "kesäkuu",
+"en": "June",
+"po": "junho",
+"x": {
+"sp": "Juhannus on *kesäkuussa*.",
+"wr": "Juhannus on *kesäkuussa*.",
+"en": "Midsummer is in June.",
+"po": "O São João é em junho."
+}
+},
+{
+"lv": 3,
+"w": "heinäkuu",
+"en": "July",
+"po": "julho",
+"x": {
+"sp": "Kaikki on lomalla *heinäkuussa*.",
+"wr": "Kaikki ovat lomalla *heinäkuussa*.",
+"en": "Everyone's on holiday in July.",
+"po": "Em julho está toda a gente de férias."
+}
+},
+{
+"lv": 3,
+"w": "elokuu",
+"en": "August",
+"po": "agosto",
+"x": {
+"sp": "Koulu alkaa *elokuussa*.",
+"wr": "Koulu alkaa *elokuussa*.",
+"en": "School starts in August.",
+"po": "A escola começa em agosto."
+}
+},
+{
+"lv": 3,
+"w": "syyskuu",
+"en": "September",
+"po": "setembro",
+"x": {
+"sp": "Mä muutan *syyskuussa*.",
+"wr": "Muutan *syyskuussa*.",
+"en": "I'm moving in September.",
+"po": "Mudo de casa em setembro."
+}
+},
+{
+"lv": 3,
+"w": "lokakuu",
+"en": "October",
+"po": "outubro",
+"x": {
+"sp": "*Lokakuussa* sataa usein.",
+"wr": "*Lokakuussa* sataa usein.",
+"en": "It often rains in October.",
+"po": "Em outubro chove muitas vezes."
+}
+},
+{
+"lv": 3,
+"w": "marraskuu",
+"en": "November",
+"po": "novembro",
+"x": {
+"sp": "*Marraskuu* on pimee.",
+"wr": "*Marraskuu* on pimeä.",
+"en": "November is dark.",
+"po": "Novembro é escuro."
+}
+},
+{
+"lv": 3,
+"w": "joulukuu",
+"en": "December",
+"po": "dezembro",
+"x": {
+"sp": "Mä lennän kotiin *joulukuussa*.",
+"wr": "Lennän kotiin *joulukuussa*.",
+"en": "I'm flying home in December.",
+"po": "Vou a casa de avião em dezembro."
+}
+},
+{
+"lv": 4,
+"w": "työ",
+"en": "work, job",
+"po": "trabalho",
+"x": {
+"sp": "Mä oon *töissä*.",
+"wr": "Olen *töissä*.",
+"en": "I'm at work.",
+"po": "Estou no trabalho."
+}
+},
+{
+"lv": 4,
+"w": "työpaikka",
+"en": "workplace, job",
+"po": "emprego, local de trabalho",
+"x": {
+"sp": "Mä sain uuden *työpaikan*.",
+"wr": "Sain uuden *työpaikan*.",
+"en": "I got a new job.",
+"po": "Arranjei um emprego novo."
+}
+},
+{
+"lv": 4,
+"w": "pomo",
+"en": "boss",
+"po": "chefe",
+"x": {
+"sp": "Mun *pomo* on mukava.",
+"wr": "*Pomoni* on mukava.",
+"en": "My boss is nice.",
+"po": "O meu chefe é simpático."
+}
+},
+{
+"lv": 4,
+"w": "työkaveri",
+"en": "colleague",
+"po": "colega de trabalho",
+"x": {
+"sp": "Mä lounastan *työkaverin* kanssa.",
+"wr": "Lounastan *työkaverin* kanssa.",
+"en": "I have lunch with a colleague.",
+"po": "Almoço com um colega de trabalho."
+}
+},
+{
+"lv": 4,
+"w": "palkka",
+"en": "salary",
+"po": "salário",
+"x": {
+"sp": "*Palkka* tulee huomenna.",
+"wr": "*Palkka* tulee huomenna.",
+"en": "We get paid tomorrow.",
+"po": "O salário cai amanhã."
+}
+},
+{
+"lv": 4,
+"w": "tauko",
+"en": "break",
+"po": "pausa",
+"x": {
+"sp": "Pidetääks *tauko*?",
+"wr": "Pidetäänkö *tauko*?",
+"en": "Shall we take a break?",
+"po": "Fazemos uma pausa?"
+}
+},
+{
+"lv": 4,
+"w": "kiire",
+"en": "hurry",
+"po": "pressa",
+"x": {
+"sp": "Mulla on *kiire*.",
+"wr": "Minulla on *kiire*.",
+"en": "I'm in a hurry.",
+"po": "Estou com pressa."
+}
+},
+{
+"lv": 4,
+"w": "loma",
+"en": "holiday",
+"po": "férias",
+"x": {
+"sp": "Mä jään *lomalle* perjantaina.",
+"wr": "Jään *lomalle* perjantaina.",
+"en": "I start my holiday on Friday.",
+"po": "Entro de férias na sexta-feira."
+}
+},
+{
+"lv": 4,
+"w": "tietokone",
+"en": "computer",
+"po": "computador",
+"x": {
+"sp": "Mun *tietokone* on rikki.",
+"wr": "*Tietokoneeni* on rikki.",
+"en": "My computer is broken.",
+"po": "O meu computador está avariado."
+}
+},
+{
+"lv": 4,
+"w": "puhelin",
+"en": "phone",
+"po": "telemóvel, telefone",
+"x": {
+"sp": "Mun *puhelin* soi.",
+"wr": "*Puhelimeni* soi.",
+"en": "My phone is ringing.",
+"po": "O meu telemóvel está a tocar."
+}
+},
+{
+"lv": 4,
+"w": "tiedosto",
+"en": "file",
+"po": "ficheiro",
+"x": {
+"sp": "Mä en saa *tiedostoo* auki.",
+"wr": "En saa *tiedostoa* auki.",
+"en": "I can't open the file.",
+"po": "Não consigo abrir o ficheiro."
+}
+},
+{
+"lv": 4,
+"w": "salasana",
+"en": "password",
+"po": "palavra-passe",
+"x": {
+"sp": "Vaihda sun *salasana*.",
+"wr": "Vaihda *salasanasi*.",
+"en": "Change your password.",
+"po": "Muda a tua palavra-passe."
+}
+},
+{
+"lv": 4,
+"w": "viesti",
+"en": "message",
+"po": "mensagem",
+"x": {
+"sp": "Saitsä mun *viestin*?",
+"wr": "Saitko *viestini*?",
+"en": "Did you get my message?",
+"po": "Recebeste a minha mensagem?"
+}
+},
+{
+"lv": 4,
+"w": "näyttö",
+"en": "screen, showing",
+"po": "ecrã",
+"x": {
+"sp": "*Näyttö* on ihan pimee.",
+"wr": "*Näyttö* on aivan pimeä.",
+"en": "The screen is completely dark.",
+"po": "O ecrã está todo preto."
+}
+},
+{
+"lv": 4,
+"w": "aina",
+"en": "always",
+"po": "sempre",
+"x": {
+"sp": "Sä oot *aina* myöhässä.",
+"wr": "Olet *aina* myöhässä.",
+"en": "You're always late.",
+"po": "Estás sempre atrasado."
+}
+},
+{
+"lv": 4,
+"w": "yleensä",
+"en": "usually",
+"po": "normalmente",
+"x": {
+"sp": "Mä meen *yleensä* bussilla.",
+"wr": "Menen *yleensä* bussilla.",
+"en": "I usually go by bus.",
+"po": "Normalmente vou de autocarro."
+}
+},
+{
+"lv": 4,
+"w": "usein",
+"en": "often",
+"po": "muitas vezes",
+"x": {
+"sp": "Käytsä täällä *usein*?",
+"wr": "Käytkö täällä *usein*?",
+"en": "Do you come here often?",
+"po": "Vens cá muitas vezes?"
+}
+},
+{
+"lv": 4,
+"w": "joskus",
+"en": "sometimes",
+"po": "às vezes",
+"x": {
+"sp": "*Joskus* mä oon yksin.",
+"wr": "*Joskus* olen yksin.",
+"en": "Sometimes I'm alone.",
+"po": "Às vezes estou sozinho."
+}
+},
+{
+"lv": 4,
+"w": "harvoin",
+"en": "rarely",
+"po": "raramente",
+"x": {
+"sp": "Me nähdään tosi *harvoin*.",
+"wr": "Näemme todella *harvoin*.",
+"en": "We see each other very rarely.",
+"po": "Vemo-nos muito raramente."
+}
+},
+{
+"lv": 4,
+"w": "heti",
+"en": "right away",
+"po": "já, imediatamente",
+"x": {
+"sp": "Mä tuun *heti*.",
+"wr": "Tulen *heti*.",
+"en": "I'll be right there.",
+"po": "Vou já."
+}
+},
+{
+"lv": 4,
+"w": "melkein",
+"en": "almost",
+"po": "quase",
+"x": {
+"sp": "Mä oon *melkein* valmis.",
+"wr": "Olen *melkein* valmis.",
+"en": "I'm almost ready.",
+"po": "Estou quase pronto."
+}
+},
+{
+"lv": 4,
+"w": "iloinen",
+"en": "happy",
+"po": "feliz, contente",
+"x": {
+"sp": "Mä oon niin *ilonen*!",
+"wr": "Olen niin *iloinen*!",
+"en": "I'm so happy!",
+"po": "Estou tão contente!"
+}
+},
+{
+"lv": 4,
+"w": "surullinen",
+"en": "sad",
+"po": "triste",
+"x": {
+"sp": "Miks sä oot *surullinen*?",
+"wr": "Miksi olet *surullinen*?",
+"en": "Why are you sad?",
+"po": "Porque estás triste?"
+}
+},
+{
+"lv": 4,
+"w": "vihainen",
+"en": "angry",
+"po": "zangado",
+"x": {
+"sp": "Ootsä *vihanen* mulle?",
+"wr": "Oletko *vihainen* minulle?",
+"en": "Are you angry with me?",
+"po": "Estás zangado comigo?"
+}
+},
+{
+"lv": 4,
+"w": "pelätä",
+"en": "to be afraid",
+"po": "ter medo",
+"x": {
+"sp": "Mä *pelkään* koiria.",
+"wr": "*Pelkään* koiria.",
+"en": "I'm afraid of dogs.",
+"po": "Tenho medo de cães."
+}
+},
+{
+"lv": 4,
+"w": "hauska",
+"en": "funny, fun",
+"po": "divertido",
+"x": {
+"sp": "Se oli tosi *hauska* ilta.",
+"wr": "Se oli todella *hauska* ilta.",
+"en": "It was a really fun evening.",
+"po": "Foi uma noite muito divertida."
+}
+},
+{
+"lv": 4,
+"w": "tylsä",
+"en": "boring",
+"po": "aborrecido",
+"x": {
+"sp": "Tää on *tylsä* peli.",
+"wr": "Tämä on *tylsä* peli.",
+"en": "This is a boring game.",
+"po": "Este jogo é aborrecido."
+}
+},
+{
+"lv": 4,
+"w": "rakastaa",
+"en": "to love",
+"po": "amar, adorar",
+"x": {
+"sp": "Mä *rakastan* saunaa.",
+"wr": "*Rakastan* saunaa.",
+"en": "I love the sauna.",
+"po": "Adoro sauna."
+}
+},
+{
+"lv": 4,
+"w": "vuokrata",
+"en": "to rent",
+"po": "arrendar",
+"x": {
+"sp": "Mä haluisin *vuokrata* kaksion.",
+"wr": "Haluaisin *vuokrata* kaksion.",
+"en": "I'd like to rent a two-room flat.",
+"po": "Queria arrendar um T1."
+}
+},
+{
+"lv": 4,
+"w": "sopimus",
+"en": "contract",
+"po": "contrato",
+"x": {
+"sp": "Lue *sopimus* ennen ku allekirjotat.",
+"wr": "Lue *sopimus* ennen kuin allekirjoitat.",
+"en": "Read the contract before you sign.",
+"po": "Lê o contrato antes de assinares."
+}
+},
+{
+"lv": 4,
+"w": "kerros",
+"en": "floor, storey",
+"po": "andar, piso",
+"x": {
+"sp": "Mä asun kolmannessa *kerroksessa*.",
+"wr": "Asun kolmannessa *kerroksessa*.",
+"en": "I live on the third floor.",
+"po": "Moro no segundo andar."
+}
+},
+{
+"lv": 4,
+"w": "hissi",
+"en": "lift",
+"po": "elevador",
+"x": {
+"sp": "*Hissi* ei toimi.",
+"wr": "*Hissi* ei toimi.",
+"en": "The lift isn't working.",
+"po": "O elevador não funciona."
+}
+},
+{
+"lv": 4,
+"w": "parveke",
+"en": "balcony",
+"po": "varanda",
+"x": {
+"sp": "Onks asunnossa *parveke*?",
+"wr": "Onko asunnossa *parveke*?",
+"en": "Does the flat have a balcony?",
+"po": "A casa tem varanda?"
+}
+},
+{
+"lv": 4,
+"w": "kylpyhuone",
+"en": "bathroom",
+"po": "casa de banho",
+"x": {
+"sp": "*Kylpyhuone* on remontoitu.",
+"wr": "*Kylpyhuone* on remontoitu.",
+"en": "The bathroom has been renovated.",
+"po": "A casa de banho foi remodelada."
+}
+},
+{
+"lv": 4,
+"w": "huonekalu",
+"en": "piece of furniture",
+"po": "móvel",
+"x": {
+"sp": "Meillä ei oo vielä *huonekaluja*.",
+"wr": "Meillä ei ole vielä *huonekaluja*.",
+"en": "We don't have any furniture yet.",
+"po": "Ainda não temos móveis."
+}
+},
+{
+"lv": 4,
+"w": "lääkäri",
+"en": "doctor",
+"po": "médico",
+"x": {
+"sp": "Mun pitää mennä *lääkäriin*.",
+"wr": "Minun pitää mennä *lääkäriin*.",
+"en": "I have to go to the doctor.",
+"po": "Tenho de ir ao médico."
+}
+},
+{
+"lv": 4,
+"w": "lääke",
+"en": "medicine",
+"po": "medicamento",
+"x": {
+"sp": "Ota tää *lääke* aamulla.",
+"wr": "Ota tämä *lääke* aamulla.",
+"en": "Take this medicine in the morning.",
+"po": "Tome este medicamento de manhã."
+}
+},
+{
+"lv": 4,
+"w": "kuume",
+"en": "fever",
+"po": "febre",
+"x": {
+"sp": "Mulla on *kuumetta*.",
+"wr": "Minulla on *kuumetta*.",
+"en": "I have a fever.",
+"po": "Tenho febre."
+}
+},
+{
+"lv": 4,
+"w": "flunssa",
+"en": "cold, flu",
+"po": "constipação, gripe",
+"x": {
+"sp": "Mä oon *flunssassa*.",
+"wr": "Olen *flunssassa*.",
+"en": "I have a cold.",
+"po": "Estou constipado."
+}
+},
+{
+"lv": 4,
+"w": "yskä",
+"en": "cough",
+"po": "tosse",
+"x": {
+"sp": "Mulla on paha *yskä*.",
+"wr": "Minulla on paha *yskä*.",
+"en": "I have a bad cough.",
+"po": "Tenho muita tosse."
+}
+},
+{
+"lv": 4,
+"w": "sairas",
+"en": "ill",
+"po": "doente",
+"x": {
+"sp": "Se on tänään *sairaana*.",
+"wr": "Hän on tänään *sairaana*.",
+"en": "He's ill today.",
+"po": "Ele hoje está doente."
+}
+},
+{
+"lv": 4,
+"w": "terve",
+"en": "healthy",
+"po": "saudável",
+"x": {
+"sp": "Mä oon taas *terve*.",
+"wr": "Olen taas *terve*.",
+"en": "I'm well again.",
+"po": "Já estou bom."
+}
+},
+{
+"lv": 4,
+"w": "kipeä",
+"en": "sore, ill",
+"po": "dorido, doente",
+"x": {
+"sp": "Mun kurkku on *kipee*.",
+"wr": "Kurkkuni on *kipeä*.",
+"en": "My throat is sore.",
+"po": "Dói-me a garganta."
+}
+},
+{
+"lv": 4,
+"w": "resepti",
+"en": "prescription, recipe",
+"po": "receita",
+"x": {
+"sp": "Tarviinks mä *reseptin*?",
+"wr": "Tarvitsenko *reseptin*?",
+"en": "Do I need a prescription?",
+"po": "Preciso de receita?"
+}
+},
+{
+"lv": 4,
+"w": "loppua",
+"en": "to end, to run out",
+"po": "acabar",
+"x": {
+"sp": "Maito on *loppunu*.",
+"wr": "Maito on *loppunut*.",
+"en": "We've run out of milk.",
+"po": "O leite acabou."
+}
+},
+{
+"lv": 4,
+"w": "etsiä",
+"en": "to look for",
+"po": "procurar",
+"x": {
+"sp": "Mitä sä *etit*?",
+"wr": "Mitä sinä *etsit*?",
+"en": "What are you looking for?",
+"po": "De que estás à procura?"
+}
+},
+{
+"lv": 4,
+"w": "tarvita",
+"en": "to need",
+"po": "precisar",
+"x": {
+"sp": "Mä *tarviin* apua.",
+"wr": "*Tarvitsen* apua.",
+"en": "I need help.",
+"po": "Preciso de ajuda."
+}
+},
+{
+"lv": 4,
+"w": "avata",
+"en": "to open",
+"po": "abrir",
+"x": {
+"sp": "Kuka *avas* oven?",
+"wr": "Kuka *avasi* oven?",
+"en": "Who opened the door?",
+"po": "Quem abriu a porta?"
+}
+},
+{
+"lv": 4,
+"w": "sulkea",
+"en": "to close",
+"po": "fechar",
+"x": {
+"sp": "Voitsä *sulkee* ikkunan?",
+"wr": "Voitko *sulkea* ikkunan?",
+"en": "Can you close the window?",
+"po": "Podes fechar a janela?"
+}
+},
+{
+"lv": 4,
+"w": "kieli",
+"en": "language, tongue",
+"po": "língua",
+"x": {
+"sp": "Montaks *kieltä* sä puhut?",
+"wr": "Montako *kieltä* puhut?",
+"en": "How many languages do you speak?",
+"po": "Quantas línguas falas?"
+}
+},
+{
+"lv": 4,
+"w": "suomi",
+"en": "Finnish",
+"po": "finlandês",
+"x": {
+"sp": "Voidaaks me puhuu *suomee*?",
+"wr": "Voimmeko puhua *suomea*?",
+"en": "Can we speak Finnish?",
+"po": "Podemos falar finlandês?"
+}
+},
+{
+"lv": 4,
+"w": "portugali",
+"en": "Portuguese",
+"po": "português",
+"x": {
+"sp": "Mun äidinkieli on *portugali*.",
+"wr": "Äidinkieleni on *portugali*.",
+"en": "My mother tongue is Portuguese.",
+"po": "A minha língua materna é o português."
+}
+},
+{
+"lv": 4,
+"w": "englanti",
+"en": "English",
+"po": "inglês",
+"x": {
+"sp": "Mitä tää on *englanniks*?",
+"wr": "Mitä tämä on *englanniksi*?",
+"en": "What's this in English?",
+"po": "Como se diz isto em inglês?"
+}
+},
+{
+"lv": 4,
+"w": "sana",
+"en": "word",
+"po": "palavra",
+"x": {
+"sp": "Mitä tää *sana* tarkottaa?",
+"wr": "Mitä tämä *sana* tarkoittaa?",
+"en": "What does this word mean?",
+"po": "O que significa esta palavra?"
+}
+},
+{
+"lv": 4,
+"w": "lause",
+"en": "sentence",
+"po": "frase",
+"x": {
+"sp": "Voitsä toistaa sen *lauseen*?",
+"wr": "Voitko toistaa sen *lauseen*?",
+"en": "Can you repeat that sentence?",
+"po": "Podes repetir essa frase?"
+}
+},
+{
+"lv": 4,
+"w": "kurssi",
+"en": "course",
+"po": "curso",
+"x": {
+"sp": "Mä käyn suomen *kurssilla*.",
+"wr": "Käyn suomen *kurssilla*.",
+"en": "I'm doing a Finnish course.",
+"po": "Ando num curso de finlandês."
+}
+},
+{
+"lv": 4,
+"w": "virhe",
+"en": "mistake",
+"po": "erro",
+"x": {
+"sp": "Mä teen paljon *virheitä*.",
+"wr": "Teen paljon *virheitä*.",
+"en": "I make a lot of mistakes.",
+"po": "Dou muitos erros."
+}
+},
+{
+"lv": 4,
+"w": "maa",
+"en": "country, land",
+"po": "país, terra",
+"x": {
+"sp": "Mistä *maasta* sä tuut?",
+"wr": "Mistä *maasta* tulet?",
+"en": "Which country do you come from?",
+"po": "De que país vens?"
+}
+},
+{
+"lv": 5,
+"w": "lasku",
+"en": "bill, invoice",
+"po": "conta, fatura",
+"x": {
+"sp": "Mä maksoin jo *laskun*.",
+"wr": "Maksoin jo *laskun*.",
+"en": "I already paid the bill.",
+"po": "Já paguei a fatura."
+}
+},
+{
+"lv": 5,
+"w": "tili",
+"en": "account",
+"po": "conta (bancária)",
+"x": {
+"sp": "Rahat on jo *tilillä*.",
+"wr": "Rahat ovat jo *tilillä*.",
+"en": "The money is already in the account.",
+"po": "O dinheiro já está na conta."
+}
+},
+{
+"lv": 5,
+"w": "laina",
+"en": "loan",
+"po": "empréstimo",
+"x": {
+"sp": "Me haettiin *lainaa* pankista.",
+"wr": "Haimme *lainaa* pankista.",
+"en": "We applied for a loan from the bank.",
+"po": "Pedimos um empréstimo ao banco."
+}
+},
+{
+"lv": 5,
+"w": "säästää",
+"en": "to save",
+"po": "poupar",
+"x": {
+"sp": "Mä yritän *säästää* rahaa.",
+"wr": "Yritän *säästää* rahaa.",
+"en": "I'm trying to save money.",
+"po": "Estou a tentar poupar dinheiro."
+}
+},
+{
+"lv": 5,
+"w": "vero",
+"en": "tax",
+"po": "imposto",
+"x": {
+"sp": "Suomessa *verot* on korkeet.",
+"wr": "Suomessa *verot* ovat korkeat.",
+"en": "Taxes are high in Finland.",
+"po": "Na Finlândia os impostos são altos."
+}
+},
+{
+"lv": 5,
+"w": "tarjous",
+"en": "offer",
+"po": "promoção, oferta",
+"x": {
+"sp": "Kahvi on *tarjouksessa*.",
+"wr": "Kahvi on *tarjouksessa*.",
+"en": "Coffee is on offer.",
+"po": "O café está em promoção."
+}
+},
+{
+"lv": 5,
+"w": "matka",
+"en": "trip, journey",
+"po": "viagem",
+"x": {
+"sp": "Hyvää *matkaa*!",
+"wr": "Hyvää *matkaa*!",
+"en": "Have a good trip!",
+"po": "Boa viagem!"
+}
+},
+{
+"lv": 5,
+"w": "lento",
+"en": "flight",
+"po": "voo",
+"x": {
+"sp": "Mun *lento* on peruttu.",
+"wr": "*Lentoni* on peruttu.",
+"en": "My flight has been cancelled.",
+"po": "O meu voo foi cancelado."
+}
+},
+{
+"lv": 5,
+"w": "lentokenttä",
+"en": "airport",
+"po": "aeroporto",
+"x": {
+"sp": "Juna menee *lentokentälle*.",
+"wr": "Juna menee *lentokentälle*.",
+"en": "The train goes to the airport.",
+"po": "O comboio vai para o aeroporto."
+}
+},
+{
+"lv": 5,
+"w": "matkalaukku",
+"en": "suitcase",
+"po": "mala de viagem",
+"x": {
+"sp": "Mun *matkalaukku* on hukassa.",
+"wr": "*Matkalaukkuni* on hukassa.",
+"en": "My suitcase is lost.",
+"po": "A minha mala perdeu-se."
+}
+},
+{
+"lv": 5,
+"w": "varata",
+"en": "to book",
+"po": "reservar, marcar",
+"x": {
+"sp": "Mä *varasin* hotellin.",
+"wr": "*Varasin* hotellin.",
+"en": "I booked a hotel.",
+"po": "Reservei um hotel."
+}
+},
+{
+"lv": 5,
+"w": "lähteä",
+"en": "to leave",
+"po": "partir, sair",
+"x": {
+"sp": "Meidän pitää *lähtee* nyt.",
+"wr": "Meidän pitää *lähteä* nyt.",
+"en": "We have to leave now.",
+"po": "Temos de sair agora."
+}
+},
+{
+"lv": 5,
+"w": "saapua",
+"en": "to arrive",
+"po": "chegar",
+"x": {
+"sp": "Juna *saapuu* raiteelle kolme.",
+"wr": "Juna *saapuu* raiteelle kolme.",
+"en": "The train arrives at platform three.",
+"po": "O comboio chega à linha três."
+}
+},
+{
+"lv": 5,
+"w": "raja",
+"en": "border, limit",
+"po": "fronteira, limite",
+"x": {
+"sp": "*Rajalla* pitää näyttää passi.",
+"wr": "*Rajalla* pitää näyttää passi.",
+"en": "You have to show your passport at the border.",
+"po": "Na fronteira é preciso mostrar o passaporte."
+}
+},
+{
+"lv": 5,
+"w": "ja",
+"en": "and",
+"po": "e",
+"x": {
+"sp": "Leipää *ja* juustoo.",
+"wr": "Leipää *ja* juustoa.",
+"en": "Bread and cheese.",
+"po": "Pão e queijo."
+}
+},
+{
+"lv": 5,
+"w": "mutta",
+"en": "but",
+"po": "mas",
+"x": {
+"sp": "Mä haluisin tulla, *mut* mä en ehdi.",
+"wr": "Haluaisin tulla, *mutta* en ehdi.",
+"en": "I'd like to come, but I don't have time.",
+"po": "Queria ir, mas não tenho tempo."
+}
+},
+{
+"lv": 5,
+"w": "tai",
+"en": "or",
+"po": "ou",
+"x": {
+"sp": "Tänään *tai* huomenna.",
+"wr": "Tänään *tai* huomenna.",
+"en": "Today or tomorrow.",
+"po": "Hoje ou amanhã."
+}
+},
+{
+"lv": 5,
+"w": "koska",
+"en": "because",
+"po": "porque",
+"x": {
+"sp": "Mä jään kotiin, *koska* mä oon kipee.",
+"wr": "Jään kotiin, *koska* olen kipeä.",
+"en": "I'm staying at home because I'm ill.",
+"po": "Fico em casa porque estou doente."
+}
+},
+{
+"lv": 5,
+"w": "kun",
+"en": "when (it happens)",
+"po": "quando",
+"x": {
+"sp": "Soita mulle, *kun* sä oot kotona.",
+"wr": "Soita minulle, *kun* olet kotona.",
+"en": "Call me when you're home.",
+"po": "Liga-me quando estiveres em casa."
+}
+},
+{
+"lv": 5,
+"w": "jos",
+"en": "if",
+"po": "se",
+"x": {
+"sp": "*Jos* sataa, me jäädään kotiin.",
+"wr": "*Jos* sataa, jäämme kotiin.",
+"en": "If it rains, we'll stay at home.",
+"po": "Se chover, ficamos em casa."
+}
+},
+{
+"lv": 5,
+"w": "että",
+"en": "that",
+"po": "que",
+"x": {
+"sp": "Mä tiiän, *et* se on totta.",
+"wr": "Tiedän, *että* se on totta.",
+"en": "I know that it's true.",
+"po": "Sei que é verdade."
+}
+},
+{
+"lv": 5,
+"w": "siksi",
+"en": "that's why",
+"po": "por isso",
+"x": {
+"sp": "*Siks* mä oon täällä.",
+"wr": "*Siksi* olen täällä.",
+"en": "That's why I'm here.",
+"po": "É por isso que estou aqui."
+}
+},
+{
+"lv": 5,
+"w": "vaikea",
+"en": "difficult",
+"po": "difícil",
+"x": {
+"sp": "Suomi on *vaikee* kieli.",
+"wr": "Suomi on *vaikea* kieli.",
+"en": "Finnish is a difficult language.",
+"po": "O finlandês é uma língua difícil."
+}
+},
+{
+"lv": 5,
+"w": "tärkeä",
+"en": "important",
+"po": "importante",
+"x": {
+"sp": "Tää on mulle *tärkeetä*.",
+"wr": "Tämä on minulle *tärkeää*.",
+"en": "This is important to me.",
+"po": "Isto é importante para mim."
+}
+},
+{
+"lv": 5,
+"w": "mahdollinen",
+"en": "possible",
+"po": "possível",
+"x": {
+"sp": "Onks se *mahdollista*?",
+"wr": "Onko se *mahdollista*?",
+"en": "Is it possible?",
+"po": "É possível?"
+}
+},
+{
+"lv": 5,
+"w": "samanlainen",
+"en": "similar, the same kind",
+"po": "igual, do mesmo tipo",
+"x": {
+"sp": "Mulla on *samanlainen* takki.",
+"wr": "Minulla on *samanlainen* takki.",
+"en": "I have the same kind of coat.",
+"po": "Tenho um casaco igual."
+}
+},
+{
+"lv": 5,
+"w": "erilainen",
+"en": "different",
+"po": "diferente",
+"x": {
+"sp": "Täällä kaikki on *erilaista*.",
+"wr": "Täällä kaikki on *erilaista*.",
+"en": "Everything is different here.",
+"po": "Aqui é tudo diferente."
+}
+},
+{
+"lv": 5,
+"w": "lomake",
+"en": "form",
+"po": "formulário",
+"x": {
+"sp": "Täytä tää *lomake*.",
+"wr": "Täytä tämä *lomake*.",
+"en": "Fill in this form.",
+"po": "Preencha este formulário."
+}
+},
+{
+"lv": 5,
+"w": "täyttää",
+"en": "to fill in",
+"po": "preencher",
+"x": {
+"sp": "Mun pitää *täyttää* hakemus.",
+"wr": "Minun pitää *täyttää* hakemus.",
+"en": "I have to fill in an application.",
+"po": "Tenho de preencher um requerimento."
+}
+},
+{
+"lv": 5,
+"w": "hakemus",
+"en": "application",
+"po": "requerimento, candidatura",
+"x": {
+"sp": "Mun *hakemus* hyväksyttiin.",
+"wr": "*Hakemukseni* hyväksyttiin.",
+"en": "My application was accepted.",
+"po": "O meu requerimento foi aceite."
+}
+},
+{
+"lv": 5,
+"w": "liite",
+"en": "attachment",
+"po": "anexo",
+"x": {
+"sp": "Unohditsä *liitteen*?",
+"wr": "Unohditko *liitteen*?",
+"en": "Did you forget the attachment?",
+"po": "Esqueceste-te do anexo?"
+}
+},
+{
+"lv": 5,
+"w": "osoite",
+"en": "address",
+"po": "morada",
+"x": {
+"sp": "Mikä sun *osote* on?",
+"wr": "Mikä sinun *osoitteesi* on?",
+"en": "What's your address?",
+"po": "Qual é a tua morada?"
+}
+},
+{
+"lv": 5,
+"w": "henkilötunnus",
+"en": "personal identity code",
+"po": "número de identificação pessoal",
+"x": {
+"sp": "Tarviin sun *henkilötunnuksen*.",
+"wr": "Tarvitsen *henkilötunnuksesi*.",
+"en": "I need your personal identity code.",
+"po": "Preciso do teu número de identificação."
+}
+},
+{
+"lv": 5,
+"w": "allekirjoittaa",
+"en": "to sign",
+"po": "assinar",
+"x": {
+"sp": "Voitteko *allekirjottaa* tähän?",
+"wr": "Voitteko *allekirjoittaa* tähän?",
+"en": "Could you sign here?",
+"po": "Pode assinar aqui?"
+}
+},
+{
+"lv": 5,
+"w": "passi",
+"en": "passport",
+"po": "passaporte",
+"x": {
+"sp": "Mun *passi* on vanhentunu.",
+"wr": "*Passini* on vanhentunut.",
+"en": "My passport has expired.",
+"po": "O meu passaporte caducou."
+}
+},
+{
+"lv": 5,
+"w": "jono",
+"en": "queue",
+"po": "fila",
+"x": {
+"sp": "Täällä on pitkä *jono*.",
+"wr": "Täällä on pitkä *jono*.",
+"en": "There's a long queue here.",
+"po": "Há aqui uma fila grande."
+}
+},
+{
+"lv": 5,
+"w": "perua",
+"en": "to cancel",
+"po": "cancelar",
+"x": {
+"sp": "Mun piti *peruu* aika.",
+"wr": "Minun piti *perua* aika.",
+"en": "I had to cancel the appointment.",
+"po": "Tive de cancelar a marcação."
+}
+},
+{
+"lv": 5,
+"w": "sopia",
+"en": "to agree, to suit",
+"po": "combinar, dar jeito",
+"x": {
+"sp": "*Sopiiks* sulle kello kaks?",
+"wr": "*Sopiiko* sinulle kello kaksi?",
+"en": "Does two o'clock suit you?",
+"po": "Às duas dá-te jeito?"
+}
+},
+{
+"lv": 5,
+"w": "aikataulu",
+"en": "timetable, schedule",
+"po": "horário, calendário",
+"x": {
+"sp": "Meidän *aikataulu* on tiukka.",
+"wr": "*Aikataulumme* on tiukka.",
+"en": "Our schedule is tight.",
+"po": "O nosso calendário está apertado."
+}
+},
+{
+"lv": 5,
+"w": "ehdottaa",
+"en": "to suggest",
+"po": "sugerir",
+"x": {
+"sp": "Mitä sä *ehdotat*?",
+"wr": "Mitä *ehdotat*?",
+"en": "What do you suggest?",
+"po": "O que sugeres?"
+}
+},
+{
+"lv": 5,
+"w": "päättää",
+"en": "to decide",
+"po": "decidir",
+"x": {
+"sp": "Me ei olla vielä *päätetty*.",
+"wr": "Emme ole vielä *päättäneet*.",
+"en": "We haven't decided yet.",
+"po": "Ainda não decidimos."
+}
+},
+{
+"lv": 5,
+"w": "osallistua",
+"en": "to take part",
+"po": "participar",
+"x": {
+"sp": "Mä en voi *osallistuu* kokoukseen.",
+"wr": "En voi *osallistua* kokoukseen.",
+"en": "I can't attend the meeting.",
+"po": "Não posso participar na reunião."
+}
+},
+{
+"lv": 5,
+"w": "aihe",
+"en": "topic",
+"po": "assunto, tema",
+"x": {
+"sp": "Vaihdetaaks *aihetta*?",
+"wr": "Vaihdetaanko *aihetta*?",
+"en": "Shall we change the subject?",
+"po": "Mudamos de assunto?"
+}
+},
+{
+"lv": 5,
+"w": "jatkaa",
+"en": "to continue",
+"po": "continuar",
+"x": {
+"sp": "*Jatketaan* huomenna.",
+"wr": "*Jatketaan* huomenna.",
+"en": "Let's continue tomorrow.",
+"po": "Continuamos amanhã."
+}
+},
+{
+"lv": 5,
+"w": "lopettaa",
+"en": "to stop, to quit",
+"po": "parar, deixar de",
+"x": {
+"sp": "Mä *lopetin* tupakoinnin.",
+"wr": "*Lopetin* tupakoinnin.",
+"en": "I quit smoking.",
+"po": "Deixei de fumar."
+}
+},
+{
+"lv": 5,
+"w": "vaihtaa",
+"en": "to change, to swap",
+"po": "mudar, trocar",
+"x": {
+"sp": "Voidaaks me *vaihtaa* paikkaa?",
+"wr": "Voimmeko *vaihtaa* paikkaa?",
+"en": "Can we swap places?",
+"po": "Podemos trocar de lugar?"
+}
+},
+{
+"lv": 5,
+"w": "kokeilla",
+"en": "to try out",
+"po": "experimentar",
+"x": {
+"sp": "Saanks mä *kokeilla* näitä?",
+"wr": "Saanko *kokeilla* näitä?",
+"en": "Can I try these on?",
+"po": "Posso experimentar estes?"
+}
+},
+{
+"lv": 5,
+"w": "palauttaa",
+"en": "to return (a thing)",
+"po": "devolver",
+"x": {
+"sp": "Mun pitää *palauttaa* kirja.",
+"wr": "Minun pitää *palauttaa* kirja.",
+"en": "I have to return a book.",
+"po": "Tenho de devolver um livro."
+}
+},
+{
+"lv": 5,
+"w": "oppia",
+"en": "to learn",
+"po": "aprender",
+"x": {
+"sp": "Mä *opin* joka päivä jotain uutta.",
+"wr": "*Opin* joka päivä jotain uutta.",
+"en": "I learn something new every day.",
+"po": "Aprendo todos os dias uma coisa nova."
+}
+},
+{
+"lv": 6,
+"w": "mielipide",
+"en": "opinion",
+"po": "opinião",
+"x": {
+"sp": "Mikä sun *mielipide* on?",
+"wr": "Mikä sinun *mielipiteesi* on?",
+"en": "What's your opinion?",
+"po": "Qual é a tua opinião?"
+}
+},
+{
+"lv": 6,
+"w": "samaa mieltä",
+"en": "of the same opinion",
+"po": "de acordo",
+"x": {
+"sp": "Mä oon *samaa mieltä*.",
+"wr": "Olen *samaa mieltä*.",
+"en": "I agree.",
+"po": "Estou de acordo."
+}
+},
+{
+"lv": 6,
+"w": "ehkä",
+"en": "maybe",
+"po": "talvez",
+"x": {
+"sp": "*Ehkä* sä oot oikeessa.",
+"wr": "*Ehkä* olet oikeassa.",
+"en": "Maybe you're right.",
+"po": "Talvez tenhas razão."
+}
+},
+{
+"lv": 6,
+"w": "varmasti",
+"en": "certainly",
+"po": "de certeza",
+"x": {
+"sp": "Se tulee *varmasti*.",
+"wr": "Hän tulee *varmasti*.",
+"en": "He'll certainly come.",
+"po": "Ele vem de certeza."
+}
+},
+{
+"lv": 6,
+"w": "itse asiassa",
+"en": "actually",
+"po": "na verdade",
+"x": {
+"sp": "*Itse asiassa* mä en tiiä.",
+"wr": "*Itse asiassa* en tiedä.",
+"en": "Actually, I don't know.",
+"po": "Na verdade, não sei."
+}
+},
+{
+"lv": 6,
+"w": "toisaalta",
+"en": "on the other hand",
+"po": "por outro lado",
+"x": {
+"sp": "*Toisaalta* se on aika kallis.",
+"wr": "*Toisaalta* se on melko kallis.",
+"en": "On the other hand, it's quite expensive.",
+"po": "Por outro lado, é bastante caro."
+}
+},
+{
+"lv": 6,
+"w": "uutinen",
+"en": "piece of news",
+"po": "notícia",
+"x": {
+"sp": "Kuulitsä *uutiset*?",
+"wr": "Kuulitko *uutiset*?",
+"en": "Did you hear the news?",
+"po": "Ouviste as notícias?"
+}
+},
+{
+"lv": 6,
+"w": "vaalit",
+"en": "elections",
+"po": "eleições",
+"x": {
+"sp": "*Vaalit* on ens keväänä.",
+"wr": "*Vaalit* ovat ensi keväänä.",
+"en": "The elections are next spring.",
+"po": "As eleições são na próxima primavera."
+}
+},
+{
+"lv": 6,
+"w": "laki",
+"en": "law",
+"po": "lei",
+"x": {
+"sp": "Uus *laki* tulee voimaan tammikuussa.",
+"wr": "Uusi *laki* tulee voimaan tammikuussa.",
+"en": "The new law comes into force in January.",
+"po": "A nova lei entra em vigor em janeiro."
+}
+},
+{
+"lv": 6,
+"w": "yhteiskunta",
+"en": "society",
+"po": "sociedade",
+"x": {
+"sp": "*Yhteiskunta* muuttuu nopeesti.",
+"wr": "*Yhteiskunta* muuttuu nopeasti.",
+"en": "Society is changing fast.",
+"po": "A sociedade está a mudar depressa."
+}
+},
+{
+"lv": 6,
+"w": "kansalaisuus",
+"en": "citizenship",
+"po": "cidadania",
+"x": {
+"sp": "Mä oon hakenu Suomen *kansalaisuutta*.",
+"wr": "Olen hakenut Suomen *kansalaisuutta*.",
+"en": "I've applied for Finnish citizenship.",
+"po": "Pedi a cidadania finlandesa."
+}
+},
+{
+"lv": 6,
+"w": "työtön",
+"en": "unemployed",
+"po": "desempregado",
+"x": {
+"sp": "Mun kaveri on *työtön*.",
+"wr": "Kaverini on *työtön*.",
+"en": "My friend is unemployed.",
+"po": "O meu amigo está desempregado."
+}
+},
+{
+"lv": 6,
+"w": "koulutus",
+"en": "education, training",
+"po": "formação",
+"x": {
+"sp": "Mikä *koulutus* sulla on?",
+"wr": "Mikä *koulutus* sinulla on?",
+"en": "What education do you have?",
+"po": "Que formação tens?"
+}
+},
+{
+"lv": 6,
+"w": "kokemus",
+"en": "experience",
+"po": "experiência",
+"x": {
+"sp": "Mulla on *kokemusta* asiakaspalvelusta.",
+"wr": "Minulla on *kokemusta* asiakaspalvelusta.",
+"en": "I have experience in customer service.",
+"po": "Tenho experiência em atendimento ao cliente."
+}
+},
+{
+"lv": 6,
+"w": "ympäristö",
+"en": "environment",
+"po": "ambiente",
+"x": {
+"sp": "Meidän pitää suojella *ympäristöö*.",
+"wr": "Meidän pitää suojella *ympäristöä*.",
+"en": "We have to protect the environment.",
+"po": "Temos de proteger o ambiente."
+}
+},
+{
+"lv": 6,
+"w": "vaikuttaa",
+"en": "to seem, to affect",
+"po": "parecer, influenciar",
+"x": {
+"sp": "Se *vaikuttaa* mukavalta.",
+"wr": "Hän *vaikuttaa* mukavalta.",
+"en": "She seems nice.",
+"po": "Ela parece simpática."
+}
+},
+{
+"lv": 6,
+"w": "kasvaa",
+"en": "to grow",
+"po": "crescer",
+"x": {
+"sp": "Lapset *kasvaa* nopeesti.",
+"wr": "Lapset *kasvavat* nopeasti.",
+"en": "Children grow fast.",
+"po": "As crianças crescem depressa."
+}
+},
+{
+"lv": 6,
+"w": "vertailla",
+"en": "to compare",
+"po": "comparar",
+"x": {
+"sp": "Kannattaa *vertailla* hintoja.",
+"wr": "Kannattaa *vertailla* hintoja.",
+"en": "It's worth comparing prices.",
+"po": "Vale a pena comparar preços."
+}
+},
+{
+"lv": 6,
+"w": "onnistua",
+"en": "to succeed",
+"po": "conseguir, correr bem",
+"x": {
+"sp": "Se *onnistu* ekalla kerralla.",
+"wr": "Se *onnistui* ensimmäisellä kerralla.",
+"en": "It worked the first time.",
+"po": "Correu bem à primeira."
+}
+},
+{
+"lv": 6,
+"w": "saavuttaa",
+"en": "to achieve, to reach",
+"po": "alcançar",
+"x": {
+"sp": "Mä *saavutin* mun tavotteen.",
+"wr": "*Saavutin* tavoitteeni.",
+"en": "I reached my goal.",
+"po": "Alcancei o meu objetivo."
+}
+},
+{
+"lv": 6,
+"w": "melu",
+"en": "noise",
+"po": "barulho",
+"x": {
+"sp": "Mä en saa unta *melun* takia.",
+"wr": "En saa unta *melun* takia.",
+"en": "I can't sleep because of the noise.",
+"po": "Não consigo dormir por causa do barulho."
+}
+},
+{
+"lv": 6,
+"w": "valittaa",
+"en": "to complain",
+"po": "queixar-se",
+"x": {
+"sp": "Se *valittaa* koko ajan.",
+"wr": "Hän *valittaa* koko ajan.",
+"en": "He complains all the time.",
+"po": "Ele está sempre a queixar-se."
+}
+},
+{
+"lv": 6,
+"w": "korjata",
+"en": "to repair",
+"po": "arranjar, reparar",
+"x": {
+"sp": "Kuka *korjaa* hissin?",
+"wr": "Kuka *korjaa* hissin?",
+"en": "Who's going to repair the lift?",
+"po": "Quem arranja o elevador?"
+}
+},
+{
+"lv": 6,
+"w": "rikki",
+"en": "broken",
+"po": "avariado, partido",
+"x": {
+"sp": "Pesukone meni *rikki*.",
+"wr": "Pesukone meni *rikki*.",
+"en": "The washing machine broke.",
+"po": "A máquina de lavar avariou."
+}
+},
+{
+"lv": 6,
+"w": "vuotaa",
+"en": "to leak",
+"po": "verter, pingar",
+"x": {
+"sp": "Hana *vuotaa*.",
+"wr": "Hana *vuotaa*.",
+"en": "The tap is leaking.",
+"po": "A torneira está a pingar."
+}
+},
+{
+"lv": 6,
+"w": "huoltoyhtiö",
+"en": "maintenance company",
+"po": "empresa de manutenção",
+"x": {
+"sp": "Soita *huoltoyhtiöön*.",
+"wr": "Soita *huoltoyhtiöön*.",
+"en": "Call the maintenance company.",
+"po": "Liga para a empresa de manutenção."
+}
+},
+{
+"lv": 6,
+"w": "häiritä",
+"en": "to disturb",
+"po": "incomodar",
+"x": {
+"sp": "Anteeks, *häiritsenks* mä?",
+"wr": "Anteeksi, *häiritsenkö*?",
+"en": "Sorry, am I disturbing you?",
+"po": "Desculpa, estou a incomodar?"
+}
+},
+{
+"lv": 6,
+"w": "myöhemmin",
+"en": "later",
+"po": "mais tarde",
+"x": {
+"sp": "Mä soitan *myöhemmin*.",
+"wr": "Soitan *myöhemmin*.",
+"en": "I'll call later.",
+"po": "Ligo mais tarde."
+}
+},
+{
+"lv": 6,
+"w": "vähemmän",
+"en": "less",
+"po": "menos",
+"x": {
+"sp": "Mun pitäis juoda *vähemmän* kahvii.",
+"wr": "Minun pitäisi juoda *vähemmän* kahvia.",
+"en": "I should drink less coffee.",
+"po": "Devia beber menos café."
+}
+},
+{
+"lv": 6,
+"w": "nykyään",
+"en": "nowadays",
+"po": "hoje em dia",
+"x": {
+"sp": "*Nykyään* mä teen etätöitä.",
+"wr": "*Nykyään* teen etätöitä.",
+"en": "Nowadays I work remotely.",
+"po": "Hoje em dia trabalho à distância."
+}
+},
+{
+"lv": 6,
+"w": "jo",
+"en": "already",
+"po": "já",
+"x": {
+"sp": "Ootsä *jo* syöny?",
+"wr": "Oletko *jo* syönyt?",
+"en": "Have you eaten already?",
+"po": "Já comeste?"
+}
+},
+{
+"lv": 6,
+"w": "vielä",
+"en": "still, yet",
+"po": "ainda",
+"x": {
+"sp": "Ootsä *vielä* töissä?",
+"wr": "Oletko *vielä* töissä?",
+"en": "Are you still at work?",
+"po": "Ainda estás no trabalho?"
+}
+},
+{
+"lv": 6,
+"w": "duuni",
+"en": "work (spoken)",
+"po": "trabalho (na fala)",
+"x": {
+"sp": "Mä lähen *duuniin*.",
+"wr": "Lähden *töihin*.",
+"en": "I'm off to work.",
+"po": "Vou para o trabalho."
+}
+},
+{
+"lv": 6,
+"w": "leffa",
+"en": "film (spoken)",
+"po": "filme (na fala)",
+"x": {
+"sp": "Mennääks *leffaan*?",
+"wr": "Mennäänkö *elokuviin*?",
+"en": "Shall we go to the cinema?",
+"po": "Vamos ao cinema?"
+}
+},
+{
+"lv": 6,
+"w": "kämppä",
+"en": "flat (spoken)",
+"po": "casa (na fala)",
+"x": {
+"sp": "Tuu mun *kämpille*.",
+"wr": "Tule minun *asunnolleni*.",
+"en": "Come to my place.",
+"po": "Vem a minha casa."
+}
+},
+{
+"lv": 6,
+"w": "kaveri",
+"en": "friend, mate",
+"po": "amigo, colega",
+"x": {
+"sp": "Mä nään *kavereita* illalla.",
+"wr": "Näen *kavereita* illalla.",
+"en": "I'm seeing friends tonight.",
+"po": "Vou ver uns amigos à noite."
+}
+},
+{
+"lv": 6,
+"w": "telkkari",
+"en": "TV (spoken)",
+"po": "televisão (na fala)",
+"x": {
+"sp": "Mitä *telkkarista* tulee?",
+"wr": "Mitä *televisiosta* tulee?",
+"en": "What's on TV?",
+"po": "O que está a dar na televisão?"
+}
+},
+{
+"lv": 6,
+"w": "siisti",
+"en": "cool, tidy",
+"po": "fixe, arrumado",
+"x": {
+"sp": "Tosi *siistii*!",
+"wr": "Todella *siistiä*!",
+"en": "Really cool!",
+"po": "Que fixe!"
+}
+},
+{
+"lv": 6,
+"w": "kiva",
+"en": "nice",
+"po": "giro, agradável",
+"x": {
+"sp": "Oli *kiva* nähdä!",
+"wr": "Oli *kiva* nähdä!",
+"en": "It was nice to see you!",
+"po": "Gostei de te ver!"
+}
+},
+{
+"lv": 6,
+"w": "hengailla",
+"en": "to hang out",
+"po": "passar tempo, conviver",
+"x": {
+"sp": "Me vaan *hengailtiin* kotona.",
+"wr": "Me vain *vietimme* aikaa kotona.",
+"en": "We just hung out at home.",
+"po": "Ficámos só por casa a conviver."
+}
+},
+{
+"lv": 6,
+"w": "ihan sama",
+"en": "it doesn't matter",
+"po": "tanto faz",
+"x": {
+"sp": "Mulle on *ihan sama*.",
+"wr": "Minulle on *aivan sama*.",
+"en": "I don't mind either way.",
+"po": "Para mim tanto faz."
+}
 }
 ]
 }

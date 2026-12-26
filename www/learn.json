@@ -1,0 +1,1666 @@
+{
+"v": [
+{
+"id": "hello",
+"lv": 1,
+"ch": 1,
+"t": "Greetings",
+"w": [
+0,
+1,
+2,
+90,
+91,
+92,
+93,
+94,
+95
+]
+},
+{
+"id": "people",
+"lv": 1,
+"ch": 1,
+"t": "Me, you and the others",
+"w": [
+3,
+96,
+97,
+98,
+99,
+100,
+101,
+102,
+4
+]
+},
+{
+"id": "morning",
+"lv": 1,
+"ch": 1,
+"t": "Breakfast",
+"w": [
+13,
+103,
+104,
+105,
+106,
+107,
+108,
+109,
+38
+]
+},
+{
+"id": "when",
+"lv": 1,
+"ch": 1,
+"t": "Now, today, tomorrow",
+"w": [
+110,
+31,
+14,
+30,
+111,
+61,
+32,
+112,
+29
+]
+},
+{
+"id": "verbs1",
+"lv": 1,
+"ch": 2,
+"t": "First verbs",
+"w": [
+9,
+10,
+11,
+16,
+113,
+22,
+114,
+115,
+116
+]
+},
+{
+"id": "ask",
+"lv": 1,
+"ch": 2,
+"t": "Question words",
+"w": [
+117,
+118,
+15,
+119,
+120,
+121,
+122,
+123
+]
+},
+{
+"id": "describe",
+"lv": 1,
+"ch": 2,
+"t": "Good, big, new",
+"w": [
+7,
+124,
+125,
+126,
+5,
+127,
+8,
+128,
+6
+]
+},
+{
+"id": "family",
+"lv": 1,
+"ch": 2,
+"t": "Family",
+"w": [
+129,
+130,
+131,
+132,
+133,
+134,
+135,
+136,
+18,
+137
+]
+},
+{
+"id": "town",
+"lv": 2,
+"ch": 3,
+"t": "In town",
+"w": [
+20,
+138,
+139,
+140,
+141,
+52,
+142,
+143,
+144
+]
+},
+{
+"id": "go",
+"lv": 2,
+"ch": 3,
+"t": "Getting around",
+"w": [
+24,
+76,
+145,
+146,
+147,
+148,
+149,
+150,
+28
+]
+},
+{
+"id": "shop",
+"lv": 2,
+"ch": 3,
+"t": "Shopping",
+"w": [
+17,
+151,
+152,
+153,
+154,
+155,
+156,
+54,
+23,
+157
+]
+},
+{
+"id": "week",
+"lv": 2,
+"ch": 3,
+"t": "Days of the week",
+"w": [
+158,
+159,
+160,
+161,
+162,
+65,
+163,
+164
+]
+},
+{
+"id": "food",
+"lv": 2,
+"ch": 3,
+"t": "Food",
+"w": [
+165,
+166,
+167,
+168,
+169,
+170,
+171,
+172,
+173
+]
+},
+{
+"id": "home",
+"lv": 2,
+"ch": 4,
+"t": "At home",
+"w": [
+174,
+175,
+176,
+177,
+178,
+179,
+180,
+181,
+44
+]
+},
+{
+"id": "verbs2",
+"lv": 2,
+"ch": 4,
+"t": "Everyday verbs",
+"w": [
+25,
+182,
+27,
+34,
+183,
+184,
+185,
+186,
+187,
+188
+]
+},
+{
+"id": "adj2",
+"lv": 2,
+"ch": 4,
+"t": "How it feels",
+"w": [
+43,
+189,
+190,
+191,
+192,
+193,
+194,
+195,
+26
+]
+},
+{
+"id": "weather",
+"lv": 3,
+"ch": 5,
+"t": "Weather and seasons",
+"w": [
+196,
+197,
+198,
+199,
+200,
+201,
+202,
+87,
+203,
+59
+]
+},
+{
+"id": "free",
+"lv": 3,
+"ch": 5,
+"t": "Free time",
+"w": [
+33,
+204,
+205,
+206,
+207,
+208,
+209,
+210,
+211
+]
+},
+{
+"id": "nature",
+"lv": 3,
+"ch": 5,
+"t": "Nature and the cottage",
+"w": [
+212,
+213,
+214,
+215,
+216,
+217,
+218,
+219,
+220
+]
+},
+{
+"id": "clothes",
+"lv": 3,
+"ch": 5,
+"t": "Clothes",
+"w": [
+221,
+222,
+223,
+224,
+225,
+226,
+227,
+228
+]
+},
+{
+"id": "verbs3",
+"lv": 3,
+"ch": 6,
+"t": "More verbs",
+"w": [
+35,
+36,
+37,
+229,
+40,
+41,
+230,
+231,
+232,
+233,
+234
+]
+},
+{
+"id": "body",
+"lv": 3,
+"ch": 6,
+"t": "The body",
+"w": [
+235,
+236,
+237,
+238,
+239,
+240,
+241,
+242,
+243
+]
+},
+{
+"id": "colours",
+"lv": 3,
+"ch": 6,
+"t": "Colours",
+"w": [
+244,
+245,
+246,
+247,
+248,
+249,
+250,
+251
+]
+},
+{
+"id": "months",
+"lv": 3,
+"ch": 6,
+"t": "The months",
+"w": [
+42,
+252,
+253,
+254,
+255,
+256,
+257,
+258,
+259,
+260,
+261,
+262,
+263
+]
+},
+{
+"id": "work",
+"lv": 4,
+"ch": 7,
+"t": "At work",
+"w": [
+264,
+265,
+49,
+266,
+267,
+268,
+269,
+270,
+271
+]
+},
+{
+"id": "office",
+"lv": 4,
+"ch": 7,
+"t": "Computer and phone",
+"w": [
+272,
+273,
+55,
+58,
+57,
+274,
+275,
+276,
+277
+]
+},
+{
+"id": "often",
+"lv": 4,
+"ch": 7,
+"t": "How often",
+"w": [
+278,
+279,
+280,
+281,
+282,
+45,
+283,
+284
+]
+},
+{
+"id": "feel",
+"lv": 4,
+"ch": 7,
+"t": "Feelings",
+"w": [
+285,
+286,
+287,
+288,
+72,
+289,
+290,
+291
+]
+},
+{
+"id": "flat",
+"lv": 4,
+"ch": 8,
+"t": "Finding a flat",
+"w": [
+53,
+66,
+292,
+293,
+294,
+295,
+296,
+297,
+298
+]
+},
+{
+"id": "health",
+"lv": 4,
+"ch": 8,
+"t": "At the doctor's",
+"w": [
+299,
+300,
+301,
+302,
+303,
+304,
+305,
+306,
+307
+]
+},
+{
+"id": "verbs4",
+"lv": 4,
+"ch": 8,
+"t": "Getting things done",
+"w": [
+50,
+308,
+46,
+48,
+56,
+309,
+310,
+311,
+312
+]
+},
+{
+"id": "language",
+"lv": 4,
+"ch": 8,
+"t": "Languages",
+"w": [
+313,
+314,
+315,
+316,
+317,
+318,
+319,
+320,
+321
+]
+},
+{
+"id": "money",
+"lv": 5,
+"ch": 9,
+"t": "Money and bills",
+"w": [
+322,
+67,
+323,
+324,
+325,
+326,
+327,
+68
+]
+},
+{
+"id": "travel",
+"lv": 5,
+"ch": 9,
+"t": "Travelling",
+"w": [
+328,
+329,
+330,
+331,
+332,
+333,
+334,
+77,
+335
+]
+},
+{
+"id": "link",
+"lv": 5,
+"ch": 9,
+"t": "Linking words",
+"w": [
+336,
+337,
+338,
+339,
+340,
+341,
+342,
+343,
+73,
+64,
+39
+]
+},
+{
+"id": "adj5",
+"lv": 5,
+"ch": 9,
+"t": "Easy, hard, important",
+"w": [
+71,
+344,
+69,
+345,
+346,
+74,
+347,
+348,
+63
+]
+},
+{
+"id": "admin",
+"lv": 5,
+"ch": 10,
+"t": "Forms and offices",
+"w": [
+349,
+350,
+351,
+352,
+353,
+354,
+355,
+356,
+357
+]
+},
+{
+"id": "meetings",
+"lv": 5,
+"ch": 10,
+"t": "Arranging things",
+"w": [
+70,
+358,
+359,
+360,
+361,
+362,
+363,
+364,
+21
+]
+},
+{
+"id": "verbs5",
+"lv": 5,
+"ch": 10,
+"t": "Trying, changing, learning",
+"w": [
+62,
+79,
+81,
+365,
+366,
+367,
+368,
+369,
+370
+]
+},
+{
+"id": "opinion",
+"lv": 6,
+"ch": 11,
+"t": "Opinions",
+"w": [
+371,
+372,
+83,
+86,
+80,
+373,
+374,
+375,
+376
+]
+},
+{
+"id": "society",
+"lv": 6,
+"ch": 11,
+"t": "News and society",
+"w": [
+377,
+378,
+379,
+380,
+381,
+382,
+383,
+384,
+385
+]
+},
+{
+"id": "verbs6",
+"lv": 6,
+"ch": 11,
+"t": "Noticing and succeeding",
+"w": [
+85,
+89,
+84,
+386,
+88,
+387,
+388,
+389,
+390
+]
+},
+{
+"id": "neighbours",
+"lv": 6,
+"ch": 12,
+"t": "House and neighbours",
+"w": [
+82,
+391,
+78,
+392,
+393,
+394,
+395,
+396,
+397
+]
+},
+{
+"id": "time6",
+"lv": 6,
+"ch": 12,
+"t": "Earlier, later, still",
+"w": [
+75,
+398,
+60,
+399,
+400,
+401,
+402,
+51,
+47
+]
+},
+{
+"id": "slang",
+"lv": 6,
+"ch": 12,
+"t": "Everyday spoken words",
+"w": [
+403,
+404,
+405,
+406,
+407,
+408,
+409,
+410,
+411
+]
+}
+],
+"n": [
+{
+"id": "ten",
+"lv": 1,
+"ch": 1,
+"t": "Zero to ten",
+"x": "Na fala, os números perdem o fim: *yksi* → *yks*, *kaksi* → *kaks*, *viisi* → *viis*, *kuusi* → *kuus*. *Kolme*, *neljä* e *kymmenen* ficam iguais.",
+"i": [
+{
+"d": "0",
+"sp": "nolla",
+"wr": "nolla"
+},
+{
+"d": "1",
+"sp": "yks",
+"wr": "yksi"
+},
+{
+"d": "2",
+"sp": "kaks",
+"wr": "kaksi"
+},
+{
+"d": "3",
+"sp": "kolme",
+"wr": "kolme"
+},
+{
+"d": "4",
+"sp": "neljä",
+"wr": "neljä"
+},
+{
+"d": "5",
+"sp": "viis",
+"wr": "viisi"
+},
+{
+"d": "6",
+"sp": "kuus",
+"wr": "kuusi"
+},
+{
+"d": "7",
+"sp": "seittemän",
+"wr": "seitsemän"
+},
+{
+"d": "8",
+"sp": "kaheksan",
+"wr": "kahdeksan"
+},
+{
+"d": "9",
+"sp": "yheksän",
+"wr": "yhdeksän"
+},
+{
+"d": "10",
+"sp": "kymmenen",
+"wr": "kymmenen"
+}
+]
+},
+{
+"id": "teens",
+"lv": 1,
+"ch": 1,
+"t": "Eleven to nineteen",
+"x": "É o número mais *-toista*: *kaks* + *toista* = 12. *Toista* quer dizer \"da segunda (dezena)\".",
+"i": [
+{
+"d": "11",
+"sp": "ykstoista",
+"wr": "yksitoista"
+},
+{
+"d": "12",
+"sp": "kakstoista",
+"wr": "kaksitoista"
+},
+{
+"d": "13",
+"sp": "kolmetoista",
+"wr": "kolmetoista"
+},
+{
+"d": "14",
+"sp": "neljätoista",
+"wr": "neljätoista"
+},
+{
+"d": "15",
+"sp": "viistoista",
+"wr": "viisitoista"
+},
+{
+"d": "16",
+"sp": "kuustoista",
+"wr": "kuusitoista"
+},
+{
+"d": "17",
+"sp": "seittemäntoista",
+"wr": "seitsemäntoista"
+},
+{
+"d": "18",
+"sp": "kaheksantoista",
+"wr": "kahdeksantoista"
+},
+{
+"d": "19",
+"sp": "yheksäntoista",
+"wr": "yhdeksäntoista"
+}
+]
+},
+{
+"id": "tens",
+"lv": 1,
+"ch": 2,
+"t": "The tens",
+"x": "Na escrita, junta-se *-kymmentä*. Na fala, isso encolhe para *-kyt*: *kaksikymmentä* → *kakskyt*.",
+"i": [
+{
+"d": "20",
+"sp": "kakskyt",
+"wr": "kaksikymmentä"
+},
+{
+"d": "30",
+"sp": "kolkyt",
+"wr": "kolmekymmentä"
+},
+{
+"d": "40",
+"sp": "nelkyt",
+"wr": "neljäkymmentä"
+},
+{
+"d": "50",
+"sp": "viiskyt",
+"wr": "viisikymmentä"
+},
+{
+"d": "60",
+"sp": "kuuskyt",
+"wr": "kuusikymmentä"
+},
+{
+"d": "70",
+"sp": "seitkyt",
+"wr": "seitsemänkymmentä"
+},
+{
+"d": "80",
+"sp": "kaheksankyt",
+"wr": "kahdeksankymmentä"
+},
+{
+"d": "90",
+"sp": "yheksänkyt",
+"wr": "yhdeksänkymmentä"
+},
+{
+"d": "100",
+"sp": "sata",
+"wr": "sata"
+}
+]
+},
+{
+"id": "between",
+"lv": 1,
+"ch": 2,
+"t": "Twenty-one to ninety-nine",
+"x": "Dezena e unidade ficam juntas, sem \"e\" no meio: 25 = *kakskyt* + *viis* = *kakskytviis*.",
+"i": [
+{
+"d": "21",
+"sp": "kakskytyks",
+"wr": "kaksikymmentäyksi"
+},
+{
+"d": "25",
+"sp": "kakskytviis",
+"wr": "kaksikymmentäviisi"
+},
+{
+"d": "32",
+"sp": "kolkytkaks",
+"wr": "kolmekymmentäkaksi"
+},
+{
+"d": "38",
+"sp": "kolkytkaheksan",
+"wr": "kolmekymmentäkahdeksan"
+},
+{
+"d": "44",
+"sp": "nelkytneljä",
+"wr": "neljäkymmentäneljä"
+},
+{
+"d": "47",
+"sp": "nelkytseittemän",
+"wr": "neljäkymmentäseitsemän"
+},
+{
+"d": "56",
+"sp": "viiskytkuus",
+"wr": "viisikymmentäkuusi"
+},
+{
+"d": "63",
+"sp": "kuuskytkolme",
+"wr": "kuusikymmentäkolme"
+},
+{
+"d": "74",
+"sp": "seitkytneljä",
+"wr": "seitsemänkymmentäneljä"
+},
+{
+"d": "89",
+"sp": "kaheksankytyheksän",
+"wr": "kahdeksankymmentäyhdeksän"
+},
+{
+"d": "99",
+"sp": "yheksänkytyheksän",
+"wr": "yhdeksänkymmentäyhdeksän"
+}
+]
+},
+{
+"id": "clock",
+"lv": 2,
+"ch": 3,
+"t": "Telling the time",
+"x": "Atenção à meia hora: *puol kolme* é meia para as três, ou seja, 2:30. *Yli* = passados, *vaille* = faltam.",
+"i": [
+{
+"d": "3:00",
+"sp": "kello kolme",
+"wr": "kello kolme",
+"en": "three o'clock",
+"po": "três horas"
+},
+{
+"d": "2:30",
+"sp": "puol kolme",
+"wr": "puoli kolme",
+"en": "half past two",
+"po": "duas e meia"
+},
+{
+"d": "3:15",
+"sp": "varttia yli kolme",
+"wr": "varttia yli kolme",
+"en": "quarter past three",
+"po": "três e um quarto"
+},
+{
+"d": "2:45",
+"sp": "varttia vaille kolme",
+"wr": "varttia vaille kolme",
+"en": "quarter to three",
+"po": "um quarto para as três"
+},
+{
+"d": "3:10",
+"sp": "kymmenen yli kolme",
+"wr": "kymmenen yli kolme",
+"en": "ten past three",
+"po": "três e dez"
+},
+{
+"d": "2:50",
+"sp": "kymmentä vaille kolme",
+"wr": "kymmentä vaille kolme",
+"en": "ten to three",
+"po": "dez para as três"
+},
+{
+"d": "7:05",
+"sp": "viis yli seittemän",
+"wr": "viisi yli seitsemän",
+"en": "five past seven",
+"po": "sete e cinco"
+},
+{
+"d": "6:55",
+"sp": "viittä vaille seittemän",
+"wr": "viittä vaille seitsemän",
+"en": "five to seven",
+"po": "cinco para as sete"
+},
+{
+"d": "8:30",
+"sp": "puol yheksän",
+"wr": "puoli yhdeksän",
+"en": "half past eight",
+"po": "oito e meia"
+},
+{
+"d": "12:00",
+"sp": "kello kakstoista",
+"wr": "kello kaksitoista",
+"en": "twelve o'clock",
+"po": "meio-dia"
+}
+]
+},
+{
+"id": "prices",
+"lv": 2,
+"ch": 3,
+"t": "Prices",
+"x": "Depois de um número, *euro* vai para o partitivo: *kaks euroo*. Só com *yks* fica *yks euro*. Na loja, os cêntimos dizem-se sem mais nada: *kolme viiskyt*.",
+"i": [
+{
+"d": "1 €",
+"sp": "yks euro",
+"wr": "yksi euro"
+},
+{
+"d": "2 €",
+"sp": "kaks euroo",
+"wr": "kaksi euroa"
+},
+{
+"d": "3,50 €",
+"sp": "kolme viiskyt",
+"wr": "kolme euroa viisikymmentä senttiä"
+},
+{
+"d": "4,90 €",
+"sp": "neljä yheksänkyt",
+"wr": "neljä euroa yhdeksänkymmentä senttiä"
+},
+{
+"d": "10 €",
+"sp": "kymppi",
+"wr": "kymmenen euroa"
+},
+{
+"d": "12,95 €",
+"sp": "kakstoista yheksänkytviis",
+"wr": "kaksitoista euroa yhdeksänkymmentäviisi senttiä"
+},
+{
+"d": "20 €",
+"sp": "kakskyt euroo",
+"wr": "kaksikymmentä euroa"
+},
+{
+"d": "35 €",
+"sp": "kolkytviis euroo",
+"wr": "kolmekymmentäviisi euroa"
+},
+{
+"d": "50 €",
+"sp": "viiskyt euroo",
+"wr": "viisikymmentä euroa"
+},
+{
+"d": "100 €",
+"sp": "satanen",
+"wr": "sata euroa"
+}
+]
+},
+{
+"id": "ordinals",
+"lv": 2,
+"ch": 4,
+"t": "First to tenth",
+"x": "Os ordinais escrevem-se com um ponto: 1., 2., 3. Na fala, *ensimmäinen* é quase sempre *eka* e *toinen* é *toka*.",
+"i": [
+{
+"d": "1.",
+"sp": "eka",
+"wr": "ensimmäinen",
+"en": "first",
+"po": "primeiro"
+},
+{
+"d": "2.",
+"sp": "toka",
+"wr": "toinen",
+"en": "second",
+"po": "segundo"
+},
+{
+"d": "3.",
+"sp": "kolmas",
+"wr": "kolmas",
+"en": "third",
+"po": "terceiro"
+},
+{
+"d": "4.",
+"sp": "neljäs",
+"wr": "neljäs",
+"en": "fourth",
+"po": "quarto"
+},
+{
+"d": "5.",
+"sp": "viides",
+"wr": "viides",
+"en": "fifth",
+"po": "quinto"
+},
+{
+"d": "6.",
+"sp": "kuudes",
+"wr": "kuudes",
+"en": "sixth",
+"po": "sexto"
+},
+{
+"d": "7.",
+"sp": "seittemäs",
+"wr": "seitsemäs",
+"en": "seventh",
+"po": "sétimo"
+},
+{
+"d": "8.",
+"sp": "kaheksas",
+"wr": "kahdeksas",
+"en": "eighth",
+"po": "oitavo"
+},
+{
+"d": "9.",
+"sp": "yheksäs",
+"wr": "yhdeksäs",
+"en": "ninth",
+"po": "nono"
+},
+{
+"d": "10.",
+"sp": "kymmenes",
+"wr": "kymmenes",
+"en": "tenth",
+"po": "décimo"
+}
+]
+},
+{
+"id": "hundreds",
+"lv": 3,
+"ch": 5,
+"t": "Hundreds",
+"x": "100 é *sata*, mas a partir de 200 é *-sataa*: *kakssataa*, *kolmesataa*. O resto cola-se a seguir.",
+"i": [
+{
+"d": "101",
+"sp": "satayks",
+"wr": "satayksi"
+},
+{
+"d": "150",
+"sp": "sataviiskyt",
+"wr": "sataviisikymmentä"
+},
+{
+"d": "200",
+"sp": "kakssataa",
+"wr": "kaksisataa"
+},
+{
+"d": "300",
+"sp": "kolmesataa",
+"wr": "kolmesataa"
+},
+{
+"d": "450",
+"sp": "neljäsataaviiskyt",
+"wr": "neljäsataaviisikymmentä"
+},
+{
+"d": "500",
+"sp": "viissataa",
+"wr": "viisisataa"
+},
+{
+"d": "650",
+"sp": "kuussataaviiskyt",
+"wr": "kuusisataaviisikymmentä"
+},
+{
+"d": "800",
+"sp": "kaheksansataa",
+"wr": "kahdeksansataa"
+},
+{
+"d": "999",
+"sp": "yheksänsataayheksänkytyheksän",
+"wr": "yhdeksänsataayhdeksänkymmentäyhdeksän"
+}
+]
+},
+{
+"id": "names",
+"lv": 3,
+"ch": 5,
+"t": "The seven, the ten",
+"x": "Números com nome próprio: para autocarros, elétricos, notas e canais. *Kutosen ratikka* = o elétrico 6.",
+"i": [
+{
+"d": "1",
+"sp": "ykkönen",
+"wr": "ykkönen",
+"en": "the number one",
+"po": "o um"
+},
+{
+"d": "2",
+"sp": "kakkonen",
+"wr": "kakkonen",
+"en": "the number two",
+"po": "o dois"
+},
+{
+"d": "3",
+"sp": "kolmonen",
+"wr": "kolmonen",
+"en": "the number three",
+"po": "o três"
+},
+{
+"d": "4",
+"sp": "nelonen",
+"wr": "nelonen",
+"en": "the number four",
+"po": "o quatro"
+},
+{
+"d": "5",
+"sp": "vitonen",
+"wr": "viitonen",
+"en": "the number five",
+"po": "o cinco"
+},
+{
+"d": "6",
+"sp": "kutonen",
+"wr": "kuutonen",
+"en": "the number six",
+"po": "o seis"
+},
+{
+"d": "7",
+"sp": "seiska",
+"wr": "seiska",
+"en": "the number seven",
+"po": "o sete"
+},
+{
+"d": "8",
+"sp": "kasi",
+"wr": "kahdeksikko",
+"en": "the number eight",
+"po": "o oito"
+},
+{
+"d": "9",
+"sp": "ysi",
+"wr": "yhdeksikkö",
+"en": "the number nine",
+"po": "o nove"
+},
+{
+"d": "10",
+"sp": "kymppi",
+"wr": "kymppi",
+"en": "the number ten",
+"po": "o dez"
+}
+]
+},
+{
+"id": "dates",
+"lv": 3,
+"ch": 6,
+"t": "Dates and years",
+"x": "O dia é um ordinal e o mês também, no partitivo: 6.12. = *kuudes kahdettatoista*. Os anos leem-se como números normais.",
+"i": [
+{
+"d": "1.1.",
+"sp": "ensimmäinen ensimmäistä",
+"wr": "ensimmäinen ensimmäistä",
+"en": "the first of January",
+"po": "um de janeiro"
+},
+{
+"d": "14.2.",
+"sp": "neljästoista toista",
+"wr": "neljästoista toista",
+"en": "the fourteenth of February",
+"po": "catorze de fevereiro"
+},
+{
+"d": "1.5.",
+"sp": "ensimmäinen viidettä",
+"wr": "ensimmäinen viidettä",
+"en": "the first of May",
+"po": "um de maio"
+},
+{
+"d": "6.12.",
+"sp": "kuudes kahdettatoista",
+"wr": "kuudes kahdettatoista",
+"en": "the sixth of December",
+"po": "seis de dezembro"
+},
+{
+"d": "24.12.",
+"sp": "kakskytneljäs kahdettatoista",
+"wr": "kahdeskymmenesneljäs kahdettatoista",
+"en": "the twenty-fourth of December",
+"po": "vinte e quatro de dezembro"
+},
+{
+"d": "2000",
+"sp": "vuonna kakstuhatta",
+"wr": "vuonna kaksituhatta",
+"en": "in the year 2000",
+"po": "em 2000"
+},
+{
+"d": "2026",
+"sp": "vuonna kakstuhatta kakskytkuus",
+"wr": "vuonna kaksituhattakaksikymmentäkuusi",
+"en": "in 2026",
+"po": "em 2026"
+},
+{
+"d": "1999",
+"sp": "vuonna tuhat yheksänsataa yheksänkytyheksän",
+"wr": "vuonna tuhatyhdeksänsataayhdeksänkymmentäyhdeksän",
+"en": "in 1999",
+"po": "em 1999"
+}
+]
+},
+{
+"id": "thousands",
+"lv": 4,
+"ch": 7,
+"t": "Thousands",
+"x": "1000 é *tuhat* e, a partir de 2000, *-tuhatta*. 10 000 é literalmente \"dez mil\": *kymmenentuhatta*.",
+"i": [
+{
+"d": "1 000",
+"sp": "tuhat",
+"wr": "tuhat"
+},
+{
+"d": "1 200",
+"sp": "tuhat kakssataa",
+"wr": "tuhat kaksisataa"
+},
+{
+"d": "2 000",
+"sp": "kakstuhatta",
+"wr": "kaksituhatta"
+},
+{
+"d": "3 500",
+"sp": "kolmetuhatta viissataa",
+"wr": "kolmetuhatta viisisataa"
+},
+{
+"d": "5 000",
+"sp": "viistuhatta",
+"wr": "viisituhatta"
+},
+{
+"d": "10 000",
+"sp": "kymmenentuhatta",
+"wr": "kymmenentuhatta"
+},
+{
+"d": "25 000",
+"sp": "kakskytviistuhatta",
+"wr": "kaksikymmentäviisituhatta"
+},
+{
+"d": "100 000",
+"sp": "satatuhatta",
+"wr": "satatuhatta"
+},
+{
+"d": "350 000",
+"sp": "kolmesataaviiskyttuhatta",
+"wr": "kolmesataaviisikymmentätuhatta"
+}
+]
+},
+{
+"id": "ordinals2",
+"lv": 4,
+"ch": 8,
+"t": "Eleventh and up",
+"x": "De 11.º a 19.º muda só a primeira parte: *kolmastoista*. Nas dezenas, as duas partes: *kahdeskymmenes*.",
+"i": [
+{
+"d": "11.",
+"sp": "yhdestoista",
+"wr": "yhdestoista",
+"en": "eleventh",
+"po": "décimo primeiro"
+},
+{
+"d": "12.",
+"sp": "kahdestoista",
+"wr": "kahdestoista",
+"en": "twelfth",
+"po": "décimo segundo"
+},
+{
+"d": "13.",
+"sp": "kolmastoista",
+"wr": "kolmastoista",
+"en": "thirteenth",
+"po": "décimo terceiro"
+},
+{
+"d": "15.",
+"sp": "viidestoista",
+"wr": "viidestoista",
+"en": "fifteenth",
+"po": "décimo quinto"
+},
+{
+"d": "20.",
+"sp": "kahdeskymmenes",
+"wr": "kahdeskymmenes",
+"en": "twentieth",
+"po": "vigésimo"
+},
+{
+"d": "21.",
+"sp": "kahdeskymmenesensimmäinen",
+"wr": "kahdeskymmenesensimmäinen",
+"en": "twenty-first",
+"po": "vigésimo primeiro"
+},
+{
+"d": "30.",
+"sp": "kolmaskymmenes",
+"wr": "kolmaskymmenes",
+"en": "thirtieth",
+"po": "trigésimo"
+},
+{
+"d": "100.",
+"sp": "sadas",
+"wr": "sadas",
+"en": "hundredth",
+"po": "centésimo"
+},
+{
+"d": "1 000.",
+"sp": "tuhannes",
+"wr": "tuhannes",
+"en": "thousandth",
+"po": "milésimo"
+}
+]
+},
+{
+"id": "parts",
+"lv": 5,
+"ch": 9,
+"t": "Halves, decimals and percent",
+"x": "1,5 tem palavra própria: *puoltoista*. A vírgula lê-se *pilkku*. Com percentagens, *prosentti* vai para o partitivo.",
+"i": [
+{
+"d": "1/2",
+"sp": "puolet",
+"wr": "puolet",
+"en": "half (of something)",
+"po": "metade"
+},
+{
+"d": "1/3",
+"sp": "kolmasosa",
+"wr": "kolmasosa",
+"en": "a third",
+"po": "um terço"
+},
+{
+"d": "1/4",
+"sp": "neljäsosa",
+"wr": "neljäsosa",
+"en": "a quarter",
+"po": "um quarto"
+},
+{
+"d": "0,5",
+"sp": "nolla pilkku viis",
+"wr": "nolla pilkku viisi"
+},
+{
+"d": "1,5",
+"sp": "puoltoista",
+"wr": "puolitoista",
+"en": "one and a half",
+"po": "um e meio"
+},
+{
+"d": "2,5",
+"sp": "kaks ja puol",
+"wr": "kaksi ja puoli",
+"en": "two and a half",
+"po": "dois e meio"
+},
+{
+"d": "3,7",
+"sp": "kolme pilkku seittemän",
+"wr": "kolme pilkku seitsemän"
+},
+{
+"d": "20 %",
+"sp": "kakskyt prosenttii",
+"wr": "kaksikymmentä prosenttia"
+},
+{
+"d": "100 %",
+"sp": "sata prosenttii",
+"wr": "sata prosenttia"
+}
+]
+},
+{
+"id": "millions",
+"lv": 5,
+"ch": 10,
+"t": "Millions and more",
+"x": "*Miljoona* e *miljardi* são palavras à parte. Atenção: *miljardi* são mil milhões.",
+"i": [
+{
+"d": "1 000 000",
+"sp": "miljoona",
+"wr": "miljoona"
+},
+{
+"d": "2 000 000",
+"sp": "kaks miljoonaa",
+"wr": "kaksi miljoonaa"
+},
+{
+"d": "2 500 000",
+"sp": "kaks ja puol miljoonaa",
+"wr": "kaksi ja puoli miljoonaa"
+},
+{
+"d": "5 600 000",
+"sp": "viis pilkku kuus miljoonaa",
+"wr": "viisi pilkku kuusi miljoonaa"
+},
+{
+"d": "10 000 000",
+"sp": "kymmenen miljoonaa",
+"wr": "kymmenen miljoonaa"
+},
+{
+"d": "100 000 000",
+"sp": "sata miljoonaa",
+"wr": "sata miljoonaa"
+},
+{
+"d": "1 000 000 000",
+"sp": "miljardi",
+"wr": "miljardi"
+},
+{
+"d": "3 000 000 000",
+"sp": "kolme miljardii",
+"wr": "kolme miljardia"
+}
+]
+}
+]
+}

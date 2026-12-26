@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 // Deployed to ~/public_html/pohjoiseen-api/; private code lives in ~/pohjoiseen-private/ (not web-reachable).
 $private = getenv('POHJOISEEN_PRIVATE') ?: dirname(__DIR__, 2) . '/pohjoiseen-private';
-foreach (['bootstrap', 'auth', 'account', 'admin', 'app_release', 'sync'] as $f) {
+foreach (['bootstrap', 'auth', 'account', 'admin', 'app_release', 'sync', 'reports'] as $f) {
     require "$private/$f.php";
 }
 
@@ -46,6 +46,9 @@ $routes = [
     'POST /me/signout-others' => 'me_signout_others',
     'POST /me/delete' => 'me_delete',
     'POST /sync' => 'sync',
+    'POST /reports' => 'report_create',
+    'GET /reports' => 'report_list',
+    'POST /reports/clear' => 'report_clear',
     'GET /app/latest' => 'app_latest',
     'GET /app/apk-link' => 'app_apk_link',
     'GET /app/apk' => 'app_apk',

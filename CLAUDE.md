@@ -14,17 +14,19 @@ A Finnish course app made for Henrique. Private use, never published; other peop
 
 ## Layout
 
-- `www/`: the whole app. `index.html` (plain JS, no build step), `data.json` (sentences and words), `audio-1..6.json` and `audio-w.json` (base64 MP3 by clip name), `library.json` (8,000 Tatoeba examples, English only), `course.json` (12 chapters). Audio packs `d`, `g` and `p` hold the conversations, drills and sound pairs.
+- `www/`: the whole app. `index.html` (plain JS, no build step), `data.json` (sentences and words), `audio-1..6.json` and `audio-w.json` (base64 MP3 by clip name), `library.json` (8,000 Tatoeba examples, English only), `course.json` (12 chapters), `learn.json` (word and number sets). Audio packs `d`, `g` and `p` hold the conversations, drills and sound pairs, `e` the words' example sentences and `n` the numbers.
 - `app/`: a small Android WebView shell. `MainActivity.java` serves `www/` from the APK; `Native.java` (`window.Native`) does the API calls and updates and keeps the login token away from the page. `Speech.java` is the phone's own Finnish voice and speech recognition.
 - `api/`: PHP 8.1+ and MySQL on cPanel, modelled on gm-tracker. `api/migrations/NNN_name.sql` apply themselves after a deploy.
-- `tools/make_audio.py`: records the audio with a free local voice (Supertonic 3), listens back with a recogniser and retries clips that come out wrong. It can use Azure or Google instead. Run it after adding or changing any Finnish text.
+- `tools/make_audio.py`: records the audio with a free local voice (Supertonic 3), listens back with a recogniser and retries clips that come out wrong. It can use Azure or Google instead. Run it after adding or changing any Finnish text. Its cache (`audio-cache/`) isn't in git: without it everything is recorded again.
 - `docs/SETUP.md`: accounts, secrets and the first release.
 
 ## Data
 
 Each sentence in `data.json`: `id` (never change it: progress is stored under it), `lv` 1 to 6, `tp` topic, `sp` spoken, `wr` written, `en`, `po` Portuguese translation, `pt` Portuguese note with its Finnish words between `*…*` (shown in mint; `x` in `course.json` works the same), `gl` one gloss per word of `sp` split on spaces, `ctx` situation (may be empty), `alt` three look-alike wrong answers for the placement check, `src` Tatoeba id (CC BY, credited on the card), `n` word count, `score` difficulty for ordering. A new or changed sentence needs new audio.
 
-Each word in `data.json`: `lv`, `w`, `en`, `po` Portuguese, `rank`. Its clip is named by its position, so add at the end.
+Each word in `data.json`: `lv`, `w`, `en`, `po` Portuguese, and `x`, an example (`sp`, `wr`, `en`, `po`) with the word between `*…*` in `sp` and `wr`; the learner fills in that form. Its clips and progress id (`v-<position>`) follow its position, so add at the end.
+
+`learn.json`: `v` word sets (`id`, `lv`, `ch` chapter that opens it, `t` title, `w` word positions) and `n` number sets (the same, `x` Portuguese note, `i` items: `d` digits, `sp`, `wr`, and `en`/`po` when digits aren't enough). Progress ids are `n-<set>-<position>`, so add at the end here too.
 
 `course.json`: `gl` word meanings for the conversations; `ch` chapters, each with `i` number, `lv` stop, `t` title, `ctx` scene, `s` sentence ids, `lines` (`w` A is Veera, B is Tiago, whom the learner plays), `q` question (first option is right), `g` grammar (`t`, `x` and rows of spoken, written, Portuguese), `drills` (`q` with `___`, `h` hint, `a` accepted answers, spoken first), `p` sound pairs (word, meaning, word, meaning). Chapter and item numbers are progress ids, so add at the end and never reorder.
 
@@ -46,11 +48,18 @@ Progress lives in localStorage and works offline. When signed in, `sync()` sends
 - `play` marks its own button as Loading… or Stop through `paint`, so a new sound button only needs `data-play`. `fit` lets the footer scroll away when it takes over a third of the screen.
 - Keyboard: Enter presses the main button but never a rating, Space plays or stops, 1 to 3 choose or rate. Audio errors show in `#oops` with Try again.
 - `curly` turns straight apostrophes in the data into ’ when it loads, so the JSON files keep straight ones.
+- Words and numbers (`study`): meet, recognise (`vpick`, changes no record), produce (`vtype`, `nsay`), use (`vuse`, `nhear`). `revKind` picks the exercise for a review from the box.
+- `dueNow` lists everything due (sentences, words, numbers, drills) for the Review button.
+- `st.days` counts answers per day and skill (`SKILL`) and `k`, how much was learned. It syncs; the larger count wins.
 - Tricky ones are records that were missed and are due. They are offered, never pushed.
 
 ## Accounts
 
 Anyone with the app can create an account, up to 20 new ones a day in all; Henrique dropped invitation codes on 2026-12-26. App updates are only offered when signed in. Everything else is in `api/private/account.php`.
+
+## Reports
+
+The triangle at the top of an exercise reports a mistake (`report`, `api/private/reports.php`). Reports wait in localStorage until they can be sent. The oldest account is the owner and sees everyone's in Settings, with a button that copies them for Claude.
 
 ## Learning path
 
@@ -61,7 +70,7 @@ Anyone with the app can create an account, up to 20 new ones a day in all; Henri
 
 ## Building and testing
 
-- `node tools/test_path.js` checks the learning path rules. Run it after changing `session`, `rate` or `answer`.
+- `node tools/test_path.js` checks the learning path rules and the word and number data. Run it after changing `session`, `rate` or `answer`.
 - The APK is built by the `build-apk` workflow. `app/build.sh` runs on Ubuntu only (24.04 packages, listed at its top), not on Windows. It compiles against API 23, so newer Android APIs aren't available at compile time; moving to Gradle is fine if one is needed. Don't use lambdas in the Java code.
 - API tests: `api/tests/smoke.sh` with `DB_DSN`, `DB_USER` and `DB_PASS` for an empty database. The `check` workflow runs them.
 - `www/` can be served with `python -m http.server -d www` and opened in a browser; recording works on localhost.

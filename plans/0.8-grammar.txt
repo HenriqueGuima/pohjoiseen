@@ -1,0 +1,371 @@
+# 13|1|1|verbs|O presente: quem faz?
+x A terminação diz quem faz: *-n* (eu), *-t* (tu), *-mme* (nós, na escrita). Na fala, "nós" usa a forma passiva: *me puhutaan*. E "eles" usa a forma de "ele": *ne puhuu*.
+? *Mä puhun, sä puhut.* O que diz a terminação *-t*? | tu | eu | nós
+r mä puhun | minä puhun | eu falo
+r sä puhut | sinä puhut | tu falas
+r se puhuu | hän puhuu | ele ou ela fala
+r me puhutaan | me puhumme | nós falamos
+r te puhutte | te puhutte | vocês falam
+r ne puhuu | he puhuvat | eles falam
+d Mä ___ suomee. | puhua | I speak Finnish. | puhun
+d Missä sä ___? | asua | Where do you live? | asut
+d Se ___ Helsingissä. | asua | She lives in Helsinki. | asuu
+d Mitä te ___? | sanoa | What are you saying? | sanotte
+d Me ___ kahvii. | juoda | We drink coffee. | juodaan / juomme
+d Ne ___ paljon. | puhua | They talk a lot. | puhuu / puhuvat
+# 14|1|2|verbs|Quatro famílias de verbos
+x O infinitivo mostra o radical. *Puhua* tira o *-a*: *puhu-n*. *Syödä* tira *-dä*: *syö-n*. *Tulla* tira *-la* e ganha *e*: *tule-n*. *Haluta* tira *-ta* e ganha *a*: *halua-n*.
+? *Tulla* → *mä tulen*. Como fica *mennä*? | mä menen | mä mennän | mä mennen
+r puhua → puhun | puhua → puhun | falar
+r syödä → syön | syödä → syön | comer
+r tuun | tulla → tulen | vir
+r meen | mennä → menen | ir
+r haluun | haluta → haluan | querer
+d Mä ___ leipää. | syödä | I eat bread. | syön
+d Mä ___ teetä. | juoda | I drink tea. | juon
+d Mä ___ huomenna. | tulla | I'll come tomorrow. | tuun / tulen
+d Mä ___ nyt kotiin. | mennä | I'm going home now. | meen / menen
+d Mitä sä ___? | haluta | What do you want? | haluut / haluat
+d Mä ___ tän työn tänään. | tehdä | I'll do this job today. | teen
+# 15|2|3|verbs|Pedir e dar ordens
+x Tira o *-n* da forma do "eu" e tens a ordem para uma pessoa: *mä tuun* → *tuu!* Para negar, *älä*: *älä tuu!* Para várias pessoas ou para ser formal, *-kaa/-kää*: *tulkaa!*
+? *Mä otan* = eu tomo. Como se diz "Toma!"? | Ota! | Otan! | Ottaa!
+r tuu! | tule! | vem!
+r ota! | ota! | toma!
+r älä mee! | älä mene! | não vás!
+r tulkaa! | tulkaa! | venham!
+d ___ hetki! | odottaa | Wait a moment! | odota
+d ___ tänne! | tulla | Come here! | tuu / tule
+d ___ mulle vesi. | antaa | Give me the water. | anna
+d ___ huoli! | não | Don't worry! | älä
+d ___ ovi kiinni. | laittaa | Close the door. | laita
+d ___ sisään! | tulla, várias pessoas | Come in, all of you! | tulkaa
+# 16|3|5|verbs|O passado negativo
+x Para negar no passado, usa-se *en*, *et*, *ei* e o particípio: *mä en puhunut*. Na fala, o *-t* final cai: *mä en puhunu*. Não se usa a terminação do passado.
+? *Mä puhuin* = falei. Como se diz "não falei"? | Mä en puhunu. | Mä en puhuin. | Mä ei puhuin.
+r mä en nukkunu | en nukkunut | não dormi
+r sä et tullu | et tullut | não vieste
+r se ei ollu | hän ei ollut | ele não estava
+r me ei menty | emme menneet | não fomos
+d Mä en ___ hyvin. | nukkua | I didn't sleep well. | nukkunu / nukkunut
+d Se ei ___ eilen. | tulla | He didn't come yesterday. | tullu / tullut
+d Mä en ___ kotona. | olla | I wasn't at home. | ollu / ollut
+d Et sä ___ mitään. | sanoa | You didn't say anything. | sanonu / sanonut
+d Mä en ___ sitä. | nähdä | I didn't see it. | nähny / nähnyt
+d Bussi ei ___. | pysähtyä | The bus didn't stop. | pysähtyny / pysähtynyt
+# 17|2|4|verbs|Poder, saber, ter licença
+x O finlandês separa o que nós juntamos: *voida* = ser possível, *osata* = saber fazer, *saada* = ter licença. O segundo verbo fica no infinitivo: *mä osaan uida*.
+? "Sei nadar." Qual é o verbo? | Mä osaan uida. | Mä voin uida. | Mä tiiän uida.
+r mä voin auttaa | voin auttaa | posso ajudar
+r mä osaan uida | osaan uida | sei nadar
+r saanks mä tulla? | saanko tulla? | posso (deixam-me) vir?
+r mä haluun nukkuu | haluan nukkua | quero dormir
+d Mä ___ puhuu vähän suomee. | osata | I can speak a little Finnish. | osaan
+d ___ sä auttaa mua? | voida, pergunta | Can you help me? | voitko / voiks
+d ___ mä istuu tähän? | saada, pergunta | May I sit here? | saanks / saanko
+d Mä en ___ uida. | osata | I can't swim. | osaa
+d Mä haluun ___ kotiin. | mennä | I want to go home. | mennä
+d Täällä ei ___ tupakoida. | saada | You're not allowed to smoke here. | saa
+# 18|4|7|verbs|Estar a fazer e ir fazer
+x Com *olla* e *-massa/-mässä* dizes que estás a fazer: *mä oon syömässä*. Com um verbo de movimento, *-maan/-mään*: *mä meen syömään* = vou comer. A origem é *-masta*: *tulin syömästä*.
+? *Mä oon nukkumassa.* O que quer dizer? | Estou a dormir. | Vou dormir. | Dormi.
+r mä oon syömässä | olen syömässä | estou a comer
+r mä meen nukkumaan | menen nukkumaan | vou dormir
+r mä tulin uimasta | tulin uimasta | vim de nadar
+d Mä oon ___. | syödä | I'm eating. | syömässä
+d Mä meen ___. | nukkua | I'm going to bed. | nukkumaan
+d Tuutsä ___? | syödä | Are you coming to eat? | syömään
+d Ne on ___. | uida | They're swimming. | uimassa
+d Mennään ___! | kävellä | Let's go for a walk! | kävelemään
+d Se on ___ kahvii. | juoda | She's drinking coffee. | juomassa
+# 19|5|9|verbs|A passiva no passado
+x Quando não interessa quem fez, usa-se *-ttiin* ou *-tiin*: *tehtiin* = foi feito, fizeram. Na fala, é também o "nós" do passado: *me syötiin* = nós comemos.
+? *Me syötiin pizzaa.* O que quer dizer? | Comemos piza. | Comemos piza agora. | Vamos comer piza.
+r me mentiin | menimme | fomos
+r me syötiin | söimme | comemos
+r talo rakennettiin | talo rakennettiin | a casa foi construída
+r mut kutsuttiin | minut kutsuttiin | fui convidado
+d Me ___ leffaan. | mennä | We went to the cinema. | mentiin / menimme
+d Me ___ kotona. | olla | We were at home. | oltiin / olimme
+d Tää talo ___ viime vuonna. | rakentaa | This house was built last year. | rakennettiin
+d Mitä sulle ___? | sanoa | What were you told? | sanottiin
+d Me ___ siitä eilen. | puhua | We talked about it yesterday. | puhuttiin / puhuimme
+d Kokous ___. | perua | The meeting was cancelled. | peruttiin
+# 20|6|11|verbs|Se tivesse sabido…
+x O condicional passado é *oisin* (escrito *olisin*) mais o particípio: *mä oisin tullu* = teria vindo. Usa-se nas duas partes da frase com *jos*.
+? *Mä oisin tullu, jos…* O que quer dizer? | Teria vindo, se… | Venho, se… | Vim, porque…
+r mä oisin tullu | olisin tullut | teria vindo
+r sä oisit voinu | olisit voinut | terias podido
+r se ei ois auttanu | se ei olisi auttanut | não teria ajudado
+d Mä ___ tullu, jos mä oisin ehtiny. | olla, condicional | I would have come if I'd had time. | oisin / olisin
+d Sä oisit ___ soittaa. | voida | You could have called. | voinu / voinut
+d Jos mä oisin ___, mä oisin auttanu. | tietää | If I had known, I would have helped. | tienny / tiennyt
+d Se ei ois ___ mitään. | muuttaa | It wouldn't have changed anything. | muuttanu / muuttanut
+d Me ___ odotettu sua. | olla, condicional | We would have waited for you. | oltais / olisimme
+d Mitä sä oisit ___? | tehdä | What would you have done? | tehny / tehnyt
+# 21|2|3|nouns|As consoantes que mudam
+x Quando a sílaba fecha, *kk*, *pp* e *tt* ficam simples: *kauppa* → *kaupassa*. As simples enfraquecem: *katu* → *kadulla*, *leipä* → *leivän*, *jalka* → *jalan*.
+? *Kauppa* → *kaupassa*. Como fica *lakki* com *-ssa*? | lakissa | lakkissa | laissa
+r kaupassa | kauppa → kaupassa | na loja
+r kadulla | katu → kadulla | na rua
+r pöydällä | pöytä → pöydällä | em cima da mesa
+r leivän | leipä → leivän | o pão (objeto)
+d Mä oon ___. | kauppa, em | I'm in the shop. | kaupassa
+d Avaimet on ___. | pöytä, em cima | The keys are on the table. | pöydällä
+d Mä asun tällä ___. | katu, em | I live on this street. | kadulla
+d Mä maksan ___. | kortti, com | I'll pay by card. | kortilla
+d Mä ostin ___. | takki, objeto | I bought a coat. | takin
+d Se on ___ töissä. | pankki, em | She works at a bank. | pankissa
+# 22|2|4|nouns|O plural
+x O plural do sujeito é *-t*, com a mesma mudança de consoantes: *kenkä* → *kengät*. Coisas em par ou conjunto estão sempre no plural: *housut*, *silmälasit*.
+? *Talo* → *talot*. Como fica *kauppa* no plural? | kaupat | kauppat | kauppa
+r talot | talot | as casas
+r avaimet | avaimet | as chaves
+r lapset | lapset | as crianças
+r kengät | kengät | os sapatos
+d Missä mun ___ on? | avain | Where are my keys? | avaimet
+d ___ nukkuu jo. | lapsi | The children are already asleep. | lapset
+d Ota ___ pois. | kenkä | Take your shoes off. | kengät
+d ___ on kiinni sunnuntaina. | kauppa | The shops are closed on Sunday. | kaupat
+d Nää ___ on kalliita. | talo | These houses are expensive. | talot
+d Pese ___! | käsi | Wash your hands! | kädet
+# 23|4|8|nouns|O partitivo no plural
+x "Alguns", "muitos" e a negativa com várias coisas pedem *-ja/-jä*, *-ia/-iä* ou *-ita/-itä*: *paljon ystäviä*. Na fala, *-ia* soa muitas vezes *-ii*: *kavereita*, *kirjoja*, *lapsii*.
+? *Kirja* → *paljon kirjoja*. O que é *kirjoja*? | livros (vários, sem dizer quais) | os livros | do livro
+r kirjoja | kirjoja | (alguns) livros
+r ystäviä | ystäviä | (alguns) amigos
+r lapsii | lapsia | (algumas) crianças
+r omenoita | omenoita | (algumas) maçãs
+d Mulla on paljon ___. | ystävä | I have a lot of friends. | ystäviä
+d Mä luen paljon ___. | kirja | I read a lot of books. | kirjoja
+d Onks teillä ___? | lapsi | Do you have children? | lapsii / lapsia
+d Ostatko ___? | omena | Will you buy some apples? | omenoita
+d Mulla ei oo ___. | kysymys | I don't have any questions. | kysymyksiä
+d Mä tein paljon ___. | virhe | I made a lot of mistakes. | virheitä
+# 24|3|6|nouns|O verbo escolhe a terminação
+x Em vez de "de", "com" ou "a", o verbo pede uma terminação: *tykätä* + *-sta*, *puhua* + *-sta*, *rakastaa* + partitivo, *kysyä* + *-lta*, *luottaa* + *-hen/-Vn*.
+? "Gosto de café." Como se diz? | Mä tykkään kahvista. | Mä tykkään kahvi. | Mä tykkään kahviin.
+r tykkään susta | pidän sinusta | gosto de ti
+r puhun työstä | puhun työstä | falo do trabalho
+r kysy multa | kysy minulta | pergunta-me
+r pelkään koiria | pelkään koiria | tenho medo de cães
+d Mä tykkään ___. | sauna | I like the sauna. | saunasta
+d Mistä te puhutte? Me puhutaan ___. | työ | What are you talking about? We're talking about work. | työstä
+d Mä rakastan ___. | sinä | I love you. | sua / sinua
+d Kysy ___. | hän ou se | Ask her. | siltä / häneltä
+d Mä odotan ___. | bussi | I'm waiting for the bus. | bussii / bussia
+d Mä soitan ___. | äiti | I'm calling Mum. | äidille
+# 25|2|3|nouns|Depois de um número
+x A partir de dois, o nome fica no partitivo singular, não no plural: *kaks kahvii*, *viis euroo*. O verbo também fica no singular: *täällä on kolme miestä*.
+? "Três gatos." Como se diz? | kolme kissaa | kolme kissat | kolme kissa
+r yks kahvi | yksi kahvi | um café
+r kaks kahvii | kaksi kahvia | dois cafés
+r viis euroo | viisi euroa | cinco euros
+r kolme lasta | kolme lasta | três filhos
+d Kaks ___, kiitos. | kahvi | Two coffees, please. | kahvii / kahvia
+d Mulla on kolme ___. | kissa | I have three cats. | kissaa
+d Se maksaa kymmenen ___. | euro | It costs ten euros. | euroo / euroa
+d Me ollaan täällä viis ___. | päivä | We're here for five days. | päivää
+d Niillä on kaks ___. | lapsi | They have two children. | lasta
+d Yks ___ enää. | minuutti | Just one more minute. | minuutti
+# 26|1|2|nouns|Meu, teu, dele
+x Na fala, basta pôr *mun*, *sun*, *sen* antes do nome, que não muda: *mun talo*. Na escrita, o nome ganha um sufixo: *taloni*, *talosi*, *hänen talonsa*.
+? *Mun auto* na escrita é *autoni*. O que é *autosi*? | o teu carro | o meu carro | o carro dele
+r mun nimi | nimeni | o meu nome
+r sun nimi | nimesi | o teu nome
+r sen nimi | hänen nimensä | o nome dele
+r meidän talo | talomme | a nossa casa
+d ___ nimi on Tiago. | minä | My name is Tiago. | mun / minun
+d Mikä ___ puhelinnumero on? | sinä | What's your phone number? | sun / sinun
+d Tää on ___ auto. | me | This is our car. | meidän
+d Onks tää ___ takki? | te | Is this your coat (several people)? | teidän
+d ___ äiti on opettaja. | hän ou se | His mother is a teacher. | sen / hänen
+d Missä ___ avaimet on? | minä | Where are my keys? | mun / minun
+# 27|5|10|nouns|Em casas, de lojas: o plural com casos
+x No plural, entra um *-i-* antes da terminação: *talossa* → *taloissa*, *kaupasta* → *kaupoista*. Um *-a* no fim da palavra passa muitas vezes a *-o-*: *kaupoissa*.
+? *Talossa* = na casa. O que é *taloissa*? | nas casas | da casa | para as casas
+r kaupoissa | kaupoissa | nas lojas
+r lapsille | lapsille | para as crianças
+r ystävien kanssa | ystävien kanssa | com os amigos
+r häissä | häissä | num casamento
+d Suomalaisissa ___ on sauna. | talo, em | There's a sauna in Finnish houses. | taloissa
+d Tää on ___. | lapsi, para | This is for children. | lapsille
+d Mä puhuin ___ kanssa. | naapuri, com | I talked with the neighbours. | naapureiden / naapurien
+d Se on kaikissa ___. | kauppa, em | It's in all the shops. | kaupoissa
+d Mä sain kirjeen ___. | ystävä, de | I got a letter from friends. | ystäviltä
+d Me käytiin monissa ___. | maa, em | We visited many countries. | maissa
+# 28|3|5|adjectives|O adjetivo acompanha o nome
+x O adjetivo leva a mesma terminação do nome: *isossa talossa*, *isosta talosta*. É como "casa grande / casas grandes", mas em todos os casos.
+? *Iso talo* → "na casa grande". Como se diz? | isossa talossa | iso talossa | isossa talo
+r iso talo | iso talo | uma casa grande
+r isossa talossa | isossa talossa | na casa grande
+r isoon taloon | isoon taloon | para a casa grande
+r uudet kengät | uudet kengät | sapatos novos
+d Me asutaan ___ talossa. | iso | We live in a big house. | isossa
+d Mä ostin ___ auton. | uusi | I bought a new car. | uuden
+d ___ vuotta! | hyvä | Happy New Year! | hyvää
+d Mulla on ___ kengät. | uusi | I have new shoes. | uudet
+d Se asuu ___ kaupungissa. | pieni | She lives in a small town. | pienessä
+d Mä juon ___ kahvii. | musta | I drink black coffee. | mustaa
+# 29|3|6|adjectives|Mais do que: o comparativo
+x Junta *-mpi*: *iso* → *isompi*. "Do que" é *ku* (escrito *kuin*). Um *-a* final em palavras de duas sílabas passa a *-e*: *vanha* → *vanhempi*. Irregular: *hyvä* → *parempi*.
+? *Iso* → *isompi*. O que quer dizer *halvempi*? | mais barato | barato | o mais barato
+r isompi | isompi | maior
+r halvempi | halvempi | mais barato
+r parempi | parempi | melhor
+r kylmempi ku eilen | kylmempi kuin eilen | mais frio do que ontem
+d Tää on ___ ku toi. | iso | This is bigger than that. | isompi
+d Bussi on ___ ku juna. | halpa | The bus is cheaper than the train. | halvempi
+d Tänään on ___ ku eilen. | kylmä | It's colder today than yesterday. | kylmempi
+d Tää on ___. | hyvä | This is better. | parempi
+d Mun veli on ___ ku mä. | vanha | My brother is older than me. | vanhempi
+d Juna on ___. | nopea | The train is faster. | nopeempi / nopeampi
+# 30|4|7|adjectives|O mais de todos: o superlativo
+x Junta *-in*: *iso* → *isoin*, *halpa* → *halvin*. Irregular: *hyvä* → *paras*. "Dos meus" ou "de todos" vem antes, no genitivo: *kaikkien paras*.
+? *Parempi* = melhor. O que é *paras*? | o melhor | bom | pior
+r isoin | isoin | o maior
+r halvin | halvin | o mais barato
+r paras | paras | o melhor
+r tärkein | tärkein | o mais importante
+d Tää on ___ lippu. | halpa | This is the cheapest ticket. | halvin
+d Sä oot ___! | hyvä | You're the best! | paras
+d Mikä on Suomen ___ kaupunki? | iso | What's the biggest city in Finland? | isoin / suurin
+d Mikä on ___ reitti? | nopea | What's the fastest route? | nopein
+d Se on mun ___ ystävä. | vanha | He's my oldest friend. | vanhin
+d Tammikuu on ___ kuukausi. | kylmä | January is the coldest month. | kylmin
+# 31|3|5|adverbs|Depressa, bem: advérbios de modo
+x O nosso "-mente" é *-sti*: *nopea* → *nopeasti* (na fala *nopeesti*). Irregular: *hyvä* → *hyvin*. No comparativo, *-mmin*: *nopeammin*, *paremmin*.
+? *Helppo* → *helposti*. O que quer dizer? | facilmente | fácil | mais fácil
+r nopeesti | nopeasti | depressa
+r hitaasti | hitaasti | devagar
+r hyvin | hyvin | bem
+r paremmin | paremmin | melhor (modo)
+d Sä puhut ___. | hyvä | You speak well. | hyvin
+d Puhu ___, kiitos. | hidas | Speak slowly, please. | hitaasti
+d Se juoksee ___. | nopea | He runs fast. | nopeesti / nopeasti
+d Mä ymmärrän ___. | huono | I understand badly. | huonosti
+d Mä nukuin ___ ku eilen. | hyvä, mais | I slept better than yesterday. | paremmin
+d Se löytyi ___. | helppo | It was easy to find. | helposti
+# 32|4|7|adverbs|Quando? As terminações do tempo
+x Cada tempo tem a sua terminação: dias com *-na* (*maanantaina*), partes do dia e estações com *-lla* (*aamulla*, *kesällä*), meses com *-ssa* (*toukokuussa*). Sempre à segunda: *maanantaisin*.
+? *Maanantaina* = na segunda. O que é *maanantaisin*? | todas as segundas | na próxima segunda | na segunda passada
+r perjantaina | perjantaina | na sexta
+r perjantaisin | perjantaisin | às sextas
+r aamulla | aamulla | de manhã
+r toukokuussa | toukokuussa | em maio
+r viime viikolla | viime viikolla | na semana passada
+d Nähdään ___! | perjantai | See you on Friday! | perjantaina
+d Mä herään aikasin ___. | aamu | I wake up early in the morning. | aamulla
+d Me mennään mökille ___. | kesä | We go to the cottage in summer. | kesällä
+d Mun synttärit on ___. | toukokuu | My birthday is in May. | toukokuussa
+d Mä käyn salilla ___. | tiistai, sempre | I go to the gym on Tuesdays. | tiistaisin
+d Mä muutin tänne viime ___. | vuosi | I moved here last year. | vuonna
+# 33|2|4|adverbs|Aqui, aí, ali
+x Três distâncias, e cada uma muda com o movimento. Aqui: *täällä* (estar), *tänne* (para), *täältä* (de). Ali à vista: *tuolla*, *tonne*. Lá, de que se falou: *siellä*, *sinne*, *sieltä*.
+? *Mä oon täällä.* Como se diz "Vem cá"? | Tuu tänne! | Tuu täällä! | Tuu täältä!
+r täällä | täällä | aqui
+r tänne | tänne | para cá
+r siellä | siellä | lá
+r sinne | sinne | para lá
+r tuolla | tuolla | ali (à vista)
+d Mä oon ___. | aqui | I'm here. | täällä
+d Tuu ___! | para cá | Come here! | tänne
+d Mä meen ___ huomenna. | para lá | I'm going there tomorrow. | sinne
+d Millasta ___ on? | lá | What's it like there? | siellä
+d Mä tuun just ___. | de lá | I've just come from there. | sieltä
+d Vessa on ___. | ali, à vista | The toilet is over there. | tuolla
+# 34|1|1|pronouns|Este, aquele, esse
+x *Tää* é o que está perto, *toi* o que está à vista, e *se* aquilo de que já se falou. Na fala, *se* serve também para pessoas. No plural: *nää*, *noi*, *ne*.
+? Apontas para uma casa ao longe. Que palavra usas? | toi | tää | se
+r tää | tämä | este, isto
+r toi | tuo | aquele, aquilo
+r se | se | esse, isso
+r nää | nämä | estes
+r noi | nuo | aqueles
+r ne | ne | esses, eles
+d Mikä ___ on? | este | What is this? | tää / tämä
+d Kuka ___ on? | aquele | Who is that over there? | toi / tuo
+d Onks ___ kallis? | isso, já falado | Is it expensive? | se
+d ___ on mun avaimet. | estes | These are my keys. | nää / nämä
+d Kenen ___ on? | aqueles | Whose are those over there? | noi / nuo
+d ___ on hyvä idea. | isso, já falado | That's a good idea. | se
+# 35|4|8|pronouns|Alguém, ninguém, tudo
+x Na afirmativa, *joku* (alguém) e *jotain* (alguma coisa). Com negativa, *kukaan* (ninguém) e *mitään* (nada): há sempre um *ei* na frase. *Kaikki* = tudo ou todos.
+? "Não vi nada." Como se diz? | Mä en nähny mitään. | Mä näin mitään. | Mä en nähny jotain.
+r joku | joku | alguém
+r jotain | jotain | alguma coisa
+r ei kukaan | ei kukaan | ninguém
+r ei mitään | ei mitään | nada
+r kaikki | kaikki | tudo, todos
+d ___ soitti sulle. | alguém | Somebody called you. | joku
+d Haluutsä ___ juotavaa? | alguma coisa | Would you like something to drink? | jotain
+d Mä en nähny ___. | nada | I didn't see anything. | mitään
+d Siellä ei ollu ___. | ninguém | There was nobody there. | ketään
+d Kiitos, siinä ___. | tudo | Thanks, that's all. | kaikki
+d ___ ei tiedä. | ninguém | Nobody knows. | kukaan
+# 36|5|9|pronouns|O que, a quem: joka e mikä
+x *Joka* liga a uma pessoa ou coisa e muda de caso: *talo, jossa mä asun*. *Mikä* refere-se a *se*, *kaikki* ou à frase inteira: *se, mitä mä sanoin*.
+? *Talo, jossa mä asun.* O que quer dizer *jossa*? | em que | que | de que
+r mies, joka soitti | mies, joka soitti | o homem que ligou
+r talo, jossa asun | talo, jossa asun | a casa em que moro
+r kirja, jonka ostin | kirja, jonka ostin | o livro que comprei
+r se, mitä sanoin | se, mitä sanoin | aquilo que disse
+d Kuka on toi nainen, ___ puhuu? | joka | Who's that woman who's talking? | joka
+d Tää on talo, ___ mä asun. | joka, em | This is the house I live in. | jossa
+d Missä on se kirja, ___ mä ostin? | joka, objeto | Where's the book I bought? | jonka
+d Muistatsä, ___ mä sanoin? | mikä | Do you remember what I said? | mitä
+d Tos on se kaveri, ___ mä kerroin. | joka, de | There's the friend I told you about. | josta
+d Nää on ihmisii, ___ asuu täällä. | joka, plural | These are people who live here. | jotka
+# 37|5|10|linking|Ligar frases
+x *Koska* dá a razão, *jos* a condição, *ku* (escrito *kun*) o momento, *vaikka* o contraste e *et* (escrito *että*) introduz o que se diz ou pensa. Antes delas há sempre vírgula.
+? "Vou, embora esteja cansado." Que palavra liga as frases? | vaikka | koska | jos
+r koska | koska | porque
+r jos | jos | se
+r ku | kun | quando
+r vaikka | vaikka | embora
+r et | että | que
+d Mä jään kotiin, ___ mä oon kipee. | porque | I'm staying at home because I'm ill. | koska / ku
+d ___ sataa, me jäädään sisälle. | se | If it rains, we'll stay inside. | jos
+d Soita, ___ sä oot perillä. | quando | Call when you've arrived. | ku / kun
+d Mä tulin, ___ mä olin väsyny. | embora | I came although I was tired. | vaikka
+d Mä luulen, ___ se on kotona. | que | I think that he's at home. | et / että
+d Tuutko sä ___ jäätkö sä tänne? | ou, numa escolha | Are you coming or staying here? | vai
+# 38|6|12|linking|Também, nem sequer: -kin e -kaan
+x *-kin* cola-se à palavra e quer dizer "também" ou "até": *mäkin* = eu também. Na negativa usa-se *-kaan/-kään*: *en mäkään* = nem eu. Muda-se de sítio conforme o que se quer destacar.
+? "Eu também!" Como se diz? | Mäkin! | Mäkään! | Mä kin!
+r mäkin | minäkin | eu também
+r en mäkään | en minäkään | nem eu
+r tänäänkin | tänäänkin | hoje também
+r ei sekään auta | ei sekään auta | isso também não ajuda
+d ___ haluun kahvii. | minä, também | I want coffee too. | mäkin / minäkin
+d En ___ tiedä. | minä, também não | I don't know either. | mäkään / minäkään
+d Tuutko ___? | sinä, também | Are you coming too? | säkin / sinäkin
+d ___ sataa. | tänään, também | It's raining today too. | tänäänkin
+d ___ tiesi sen. | lapsi, até | Even a child knew that. | lapsikin
+d Se ei tullu ___. | eilen, também não | He didn't come yesterday either. | eilenkään
+# 39|6|11|linking|Não sei se…: perguntas dentro da frase
+x O nosso "se" das perguntas indiretas é *-ko/-kö* no verbo: *en tiiä, tuleeks se* (escrito *tuleeko hän*). Com *missä*, *mitä* ou *kuka*, só se muda a ordem: *tiiätsä, missä se on?*
+? "Não sei se ele vem." Como se diz? | En tiiä, tuleeks se. | En tiiä, jos se tulee. | En tiiä, et se tulee.
+r en tiiä, tuleeks se | en tiedä, tuleeko hän | não sei se ele vem
+r kysy, onks se auki | kysy, onko se auki | pergunta se está aberto
+r tiiätsä, missä se on? | tiedätkö, missä se on? | sabes onde está?
+d En tiiä, ___ se kotona. | olla, pergunta | I don't know if she's at home. | onks / onko
+d Kysy, ___ se huomenna. | tulla, pergunta | Ask if he's coming tomorrow. | tuleeks / tuleeko
+d Tiiätsä, ___ tää maksaa? | quanto | Do you know how much this costs? | paljonko / paljon
+d En muista, ___ mä laitoin avaimet. | onde (para) | I don't remember where I put the keys. | mihin / minne
+d Mietin, ___ mä lähtee. | pitää, condicional, pergunta | I'm wondering whether I should leave. | pitäiskö / pitäisikö
+d Kerro, ___ se sanoi. | o que | Tell me what he said. | mitä
+# 40|4|8|linking|Com, depois, ao lado: posposições
+x As nossas preposições vêm muitas vezes depois do nome, que fica no genitivo: *sun kanssa*, *töiden jälkeen*, *talon vieressä*. Duas que vêm antes: *ennen* e *ilman*, com partitivo.
+? "Depois do trabalho." Como se diz? | töiden jälkeen | jälkeen töiden | ennen töitä
+r mun kanssa | minun kanssani | comigo
+r töiden jälkeen | töiden jälkeen | depois do trabalho
+r pöydän alla | pöydän alla | debaixo da mesa
+r kaupan vieressä | kaupan vieressä | ao lado da loja
+r ilman maitoo | ilman maitoa | sem leite
+d Tuutsä mun ___? | com | Are you coming with me? | kanssa / kaa
+d Nähdään töiden ___. | depois | See you after work. | jälkeen
+d Kissa on pöydän ___. | debaixo | The cat is under the table. | alla
+d Kahvi ___ maitoo, kiitos. | sem | Coffee without milk, please. | ilman
+d Pankki on kaupan ___. | ao lado | The bank is next to the shop. | vieressä
+d Syö jotain ___ kokousta. | antes | Eat something before the meeting. | ennen

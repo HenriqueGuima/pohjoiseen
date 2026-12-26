@@ -22,7 +22,10 @@ ok 'wrong password' "$(code -d '{"username":"test","password":"nope"}' $A/auth/l
 ok login "$(code -d '{"username":"test","password":"correct horse battery"}' $A/auth/login)" 200
 H="Authorization: Bearer $(jq -r .token "$T/out")"
 s() { curl -s -H "$H" -d "$1" $A/sync; }
-ok 'first sync' "$(s '{"cards":{"1-a":{"b":1,"t":100,"due":900}},"settings":{"level":3,"placed":true,"t":50}}' | jq -c .)" '{"cards":{"1-a":{"b":1,"t":100,"due":900}},"settings":{"level":3,"placed":true,"t":50}}'
+ok 'first sync' "$(s '{"cards":{"1-a":{"b":1,"t":100,"due":900}},"settings":{"level":3,"placed":true,"t":50}}' | jq -c .)" '{"cards":{"1-a":{"b":1,"t":100,"due":900}},"days":{},"settings":{"level":3,"placed":true,"t":50}}'
+ok 'practice days' "$(s '{"days":{"2026-12-26":{"v":[5,4],"k":[9,0]}}}' | jq -c .days)" '{"2026-12-26":{"k":[9,0],"v":[5,4]}}'
+ok 'larger count wins' "$(s '{"days":{"2026-12-26":{"v":[3,9]}}}' | jq -c '.days["2026-12-26"].v')" '[5,9]'
+ok 'bad day' "$(s '{"days":{"2026-02-31":{"v":[1,1]}}}' | jq -r .error)" invalid_days
 ok 'older loses' "$(s '{"cards":{"1-a":{"b":0,"t":99,"due":1}}}' | jq -c .cards)" '{"1-a":{"b":1,"t":100,"due":900}}'
 ok 'newer wins' "$(s '{"cards":{"1-a":{"b":2,"t":101,"due":950}}}' | jq -c .cards)" '{"1-a":{"b":2,"t":101,"due":950}}'
 ok 'undone rating' "$(s '{"cards":{"1-a":{"b":0,"t":102,"due":0}}}' | jq -c .cards)" '{"1-a":{"b":0,"t":102,"due":0}}'
@@ -43,6 +46,15 @@ ok 'signup short password' "$(su kaveri short)" 400
 ok 'signup name taken' "$(su test 'another long password')" 409
 ok signup "$(su kaveri 'another long password')" 200
 K="Authorization: Bearer $(jq -r .token "$T/out")"
+rp() { code -H "$1" -d "{\"item\":\"v-12\",\"kind\":\"vtype\",\"what\":\"$2\",\"note\":\"Väärin\",\"text\":\"x\",\"version\":\"0.7.0\"}" $A/reports; }
+ok 'report needs login' "$(code -X POST $A/reports)" 401
+ok 'report' "$(rp "$K" pt)" 201
+ok 'report: bad reason' "$(rp "$K" zz)" 400
+ok 'own report' "$(rp "$H" fi)" 201
+ok 'owner sees all' "$(curl -s -H "$H" $A/reports | jq -c '[.items[]|.who+":"+.what+":"+.note]')" '["Test:fi:Väärin","Kaveri:pt:Väärin"]'
+ok 'others see their own' "$(curl -s -H "$K" $A/reports | jq '.items|length')" 1
+ok 'others clear their own' "$(curl -s -H "$K" -d '{"upto":99}' $A/reports/clear | jq .cleared)" 1
+ok 'owner clears' "$(curl -s -H "$H" -d '{"upto":99}' $A/reports/clear | jq .cleared)" 1
 ok 'progress is separate' "$(curl -s -H "$K" -d '{}' $A/sync | jq -c .cards)" '{}'
 ok 'new name' "$(curl -s -H "$K" -d '{"display_name":"Uusi"}' $A/me/name | jq -r .display_name)" Uusi
 ok 'password: wrong one' "$(code -H "$K" -d '{"password":"no","new_password":"a third long password"}' $A/me/password)" 403

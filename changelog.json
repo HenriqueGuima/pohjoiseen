@@ -1,5 +1,14 @@
 [
   {
+    "version": "0.7.0",
+    "notes": [
+      "New Learn tab: about 400 words in small sets, each with a sentence, and numbers from zero to billions, with prices, the clock and dates.",
+      "Words and numbers go through the same steps: meet, recognise, say or write from memory, then use.",
+      "One Review button for everything that is due, now with grammar too.",
+      "Report a mistake with the triangle at the top of any exercise."
+    ]
+  },
+  {
     "version": "0.6.3",
     "notes": [
       "Settings says when it last checked for updates."

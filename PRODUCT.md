@@ -42,7 +42,7 @@ Spoken Finnish (puhekieli) comes first, with the written form beside it. Notes e
 
 ## Evidence on Hand
 
-- 211 sentences and 90 words in `www/data.json`, with audio made by a synthetic voice. The course is in `www/course.json`. Some sentences are adapted from Tatoeba (CC BY), credited on the card.
+- 211 sentences and 412 words in `www/data.json`, and 132 numbers in `www/learn.json`, with audio made by a synthetic voice. The course is in `www/course.json`. Some sentences are adapted from Tatoeba (CC BY), credited on the card.
 - The Finnish was written or adapted by an AI and hasn't been checked by a native speaker. Don't present it as verified.
 
 ## Product Principles

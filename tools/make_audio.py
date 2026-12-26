@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Records every sentence, word, conversation, drill and sound pair, and writes www/audio-*.json.
+"""Records every sentence, word, example, number, conversation, drill and sound pair, and writes www/audio-*.json.
 
 The default is a free voice that runs on your computer (no account, no key):
     pip install sherpa-onnx lameenc numpy
@@ -33,7 +33,7 @@ HARD = ["Illallinen on valmis.", "Tää asunto on liian kallis.", "Mä en tiiä.
 
 
 def clips():
-    """{pack: [(clip name, text, other spelling that also counts as right, 1 or 2 for the speaker)]}"""
+    """{pack: [(clip name, text, other spelling (or spellings) that also counts as right, 1 or 2 for the speaker)]}"""
     d = json.loads((WWW / "data.json").read_text(encoding="utf-8"))
     course = json.loads((WWW / "course.json").read_text(encoding="utf-8"))["ch"]
     p = {}
@@ -43,6 +43,15 @@ def clips():
         if s["wr"] != s["sp"]:
             x.append((s["id"] + "-w", s["wr"], s["wr"], 1))
     p["w"] = [(f"w{i}", w["w"], w["w"], 1) for i, w in enumerate(d["w"])]
+    plain = lambda t: t.replace("*", "")
+    p["e"] = [(f"e{i}", plain(w["x"]["sp"]), plain(w["x"]["wr"]), 1) for i, w in enumerate(d["w"]) if "x" in w]
+    p["n"] = []
+    for s in json.loads((WWW / "learn.json").read_text(encoding="utf-8"))["n"]:
+        for i, x in enumerate(s["i"]):
+            num = "#" + re.sub(r"\D", "", x["d"])
+            p["n"].append((f"n-{s['id']}-{i}-s", x["sp"], (x["wr"], num), 1))
+            if x["wr"] != x["sp"]:
+                p["n"].append((f"n-{s['id']}-{i}-w", x["wr"], (x["wr"], num), 1))
     p["d"], p["g"], p["p"] = [], [], []
     for c in course:
         for n, l in enumerate(c["lines"]):
@@ -119,24 +128,26 @@ class Local:
         s = self.asr.create_stream()
         s.accept_waveform(rate, np.concatenate([quiet, x, quiet]))
         self.asr.decode_stream(s)
-        return norm(s.result.text)
+        return norm(s.result.text).translate(str.maketrans("екаотмнрсуив", "ekaotmnrsuiv"))  # it writes some short words in Cyrillic
 
     def record(self, text, others, who):
         """(mp3, what the recogniser heard, share of letters wrong): the best of several takes."""
         import lameenc
         import numpy as np
         read = text if re.search(r"[.!?]$", text) else text + "."
-        want = [norm(t) for t in others]
+        digits = {t[1:] for t in others if t.startswith("#")}  # "#20": hearing 20 is right too
+        want = [norm(t) for t in others if not t.startswith("#")]
         best = None
         first, second = ((0, 8), (9, 0))[who - 1] if len(want[0].split()) > 1 or who == 2 else (0, 9)
         other = second if who == 1 else first
         takes = [(first, 10, 0.92), (first, 16, 0.86), (first, 10, 0.98), (first, 20, 0.92), (other, 12, 0.9), (other, 20, 0.82)]
-        if len(want[0].split()) == 1:  # single words are the hardest, and the sound pairs must be exact
+        if len(want[0].split()) == 1 and len(want[0]) < 16:  # single words are the hardest, and the sound pairs must be exact
             takes += [(s, n, v) for v, n in ((0.9, 12), (0.8, 16), (1.0, 16)) for s in (0, 9, 3, 5, 8, 4)]
         for sid, steps, speed in takes:
             x, rate = self.take(read, sid, steps, speed)
             got = self.hear(x, rate)
-            bad = min(distance(w, got) / max(1, len(w)) for w in want)
+            solid = got.replace(" ", "")  # the recogniser splits long numbers into words
+            bad = 0 if digits and re.sub(r"\D", "", got) in digits else min(distance(w.replace(" ", ""), solid) / max(1, len(w)) for w in want)
             if best is None or bad < best[2]:
                 best = (x, got, bad, rate)
             if bad == 0:
@@ -179,6 +190,7 @@ def main():
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     a.add_argument("--sample", action="store_true")
     a.add_argument("--voice", default=LOCAL)
+    a.add_argument("--only", help="record just these packs (say, wn) into audio-cache/ and write nothing, to run several at once")
     a.add_argument("--voice2", help="second speaker in conversations (cloud voices)")
     a = a.parse_args()
     table = {k.lower(): v for k, v in json.loads((ROOT / "tools/pronounce.json").read_text(encoding="utf-8")).items()}
@@ -208,17 +220,19 @@ def main():
         (SAMPLES / "index.html").write_text(f'<!DOCTYPE html><meta charset="utf-8"><title>Finnish voices</title>{rows}', encoding="utf-8")
         print("Open samples/index.html")
         return
-    packs = clips()
+    packs = {k: v for k, v in clips().items() if not a.only or k in a.only}
     total, n, out, check = sum(map(len, packs.values())), 0, {}, []
     for k, items in packs.items():
         out[k] = {}
         for name, text, other, who in items:
-            out[k][name], heard, bad = get(a.voice2 if who == 2 and a.voice2 else a.voice, text, [text, other], who)
+            out[k][name], heard, bad = get(a.voice2 if who == 2 and a.voice2 else a.voice, text, [text, *([other] if isinstance(other, str) else other)], who)
             n += 1
             if bad:
                 check.append((bad, name, text, heard))
             if n % 20 == 0 or n == total:
                 print(f"{n} of {total}", flush=True)
+    if a.only:
+        return
     for k, v in out.items():  # written only once everything worked, so the app never mixes voices
         (WWW / f"audio-{k}.json").write_text(json.dumps(v, indent=0), encoding="utf-8", newline="\n")
     CACHE.mkdir(exist_ok=True)
