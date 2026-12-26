@@ -68,6 +68,22 @@ final class Native {
         prefs.edit().remove("token").apply();
     }
 
+    /** Keeps the reminder plan (see Reminder) and sets the next alarm. */
+    @JavascriptInterface
+    public void remind(String plan) {
+        Reminder.save(activity, plan);
+    }
+
+    @JavascriptInterface
+    public void askNotify() {
+        activity.runOnUiThread(new Runnable() {
+            @Override
+            public void run() {
+                activity.askNotify();
+            }
+        });
+    }
+
     /** Colours of Android's own bars, as #rrggbb, so they match the screen. */
     @JavascriptInterface
     public void bars(final String top, final String bottom) {

@@ -5,7 +5,8 @@ A Finnish course app made for Henrique. Private use, never published; other peop
 ## Rules from Henrique
 
 - Achievements and a goal of his own are welcome (2026-12-26), but nothing resets and they can be switched off.
-- No streaks, reminders, pressure to practise daily, or ads.
+- One optional reminder is allowed (2026-12-26): off by default, silent, at his chosen time and days, and only when something is due.
+- No streaks, other reminders, pressure to practise daily, or ads.
 - Spoken Finnish (puhekieli) comes first, with the written form beside it.
 - English translations and Portuguese grammar notes. Portuguese is **European only** (autocarro, telemóvel, pequeno-almoço, "estou a fazer"), never Brazilian or any other variant.
 - The roadmap shows his level, and sentences get steadily harder from Helsinki (A1) to Inari (B1+).
@@ -54,6 +55,7 @@ Progress lives in localStorage and works offline. When signed in, `sync()` sends
 - `st.days` counts answers per day and skill (`SKILL`) and `k`, how much was learned. It syncs; the larger count wins.
 - `achievements` works badges out from the cards and `st.days`; `fresh` gives the ones to celebrate at the end of a round. What was celebrated, the goal and the off switch are in `localStorage.pohjoiseenAch` and aren't synced.
 - `www/vendor.js` holds confetti and rolling numbers (see `tools/vendor.md`). Everything must work without it.
+- `sfx` plays the short sounds and `play` waits for them; `move` animates cards and results and respects reduced motion. `plan` hands the reminder (`Reminder.java`) what is due on the next 30 days.
 - Tricky ones are records that were missed and are due. They are offered, never pushed.
 
 ## Accounts

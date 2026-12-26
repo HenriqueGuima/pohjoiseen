@@ -25,6 +25,7 @@ public class MainActivity extends Activity {
     private static final String HOME = "https://" + HOST + "/index.html";
     private static final int MIC = 1;
     private static final int LISTEN = 2;
+    private static final int NOTIFY = 3;
     private WebView web;
     private PermissionRequest waiting;
     private Native bridge;
@@ -122,8 +123,22 @@ public class MainActivity extends Activity {
         else requestPermissions(new String[] {Manifest.permission.RECORD_AUDIO}, LISTEN);
     }
 
+    /** Asks to show notifications (Android 13 and later need it), then tells the page the answer. */
+    void askNotify() {
+        if (android.os.Build.VERSION.SDK_INT >= 33 && !Reminder.allowed(this)) requestPermissions(new String[] {"android.permission.POST_NOTIFICATIONS"}, NOTIFY);
+        else notifyAnswer();
+    }
+
+    private void notifyAnswer() {
+        web.evaluateJavascript("window.nativeNotify&&nativeNotify(" + Reminder.allowed(this) + ")", null);
+    }
+
     @Override
     public void onRequestPermissionsResult(int code, String[] names, int[] results) {
+        if (code == NOTIFY) {
+            notifyAnswer();
+            return;
+        }
         if (code == LISTEN) {
             if (results.length > 0 && results[0] == PackageManager.PERMISSION_GRANTED) speech.listen();
             else speech.heard("denied", new org.json.JSONArray());
@@ -157,6 +172,7 @@ public class MainActivity extends Activity {
     protected void onResume() {
         super.onResume();
         web.onResume();
+        Reminder.clear(this);
     }
 
     @Override
