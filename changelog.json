@@ -2,7 +2,8 @@
   {
     "version": "0.6.2",
     "notes": [
-      "Creating an account no longer needs an invitation code."
+      "Creating an account no longer needs an invitation code.",
+      "Forms now say what’s missing instead of doing nothing."
     ]
   },
   {
