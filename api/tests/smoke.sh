@@ -5,7 +5,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 T=$(mktemp -d); P=${PORT:-8199}; A="http://127.0.0.1:$P"; TOKEN=$(printf 'a%.0s' {1..64})
 mkdir -p "$T/pohjoiseen-private" "$T/pohjoiseen-data/app"; cp private/*.php "$T/pohjoiseen-private/"; cp -r migrations "$T/pohjoiseen-private/"
-echo 001_init > "$T/pohjoiseen-private/migrations/.deployed"
+ls migrations/*.sql | sort | tail -1 | xargs basename -s .sql > "$T/pohjoiseen-private/migrations/.deployed"
 cat > "$T/pohjoiseen-private/config.php" <<P
 <?php return ['db_dsn'=>'$DB_DSN','db_user'=>'$DB_USER','db_pass'=>'$DB_PASS','admin_token'=>'$TOKEN'];
 P
@@ -36,6 +36,26 @@ ok 'apk intact' "$(cmp "$T/apk" "$T/got" && echo same)" same
 ok 'link is signed' "$(code "$A${L}0")" 403
 echo '{"version":"0.3.0","sha256":"00","notes":[]}' > "$D/pending.json"; echo x > "$D/upload.apk"
 ok 'cut-short upload refused' "$(curl -s -H "$H" $A/app/latest | jq -r .latest.version)" 0.2.0
+CODE=$(curl -s -X POST -H "$H" $A/me/invites | jq -r .code); ok 'invite code' "${#CODE}" 14
+su() { code -d "{\"code\":\"$1\",\"username\":\"$2\",\"display_name\":\"Kaveri\",\"password\":\"$3\"}" $A/auth/signup; }
+ok 'signup needs a code' "$(su WRONG kaveri 'another long password')" 403
+ok 'signup short password' "$(su "$CODE" kaveri short)" 400
+ok 'signup name taken' "$(su "$CODE" test 'another long password')" 409
+ok signup "$(su "$(tr A-Z- 'a-z ' <<<"$CODE")" kaveri 'another long password')" 200
+K="Authorization: Bearer $(jq -r .token "$T/out")"
+ok 'code works once' "$(su "$CODE" kolmas 'another long password')" 403
+ok 'progress is separate' "$(curl -s -H "$K" -d '{}' $A/sync | jq -c .cards)" '{}'
+ok 'new name' "$(curl -s -H "$K" -d '{"display_name":"Uusi"}' $A/me/name | jq -r .display_name)" Uusi
+ok 'password: wrong one' "$(code -H "$K" -d '{"password":"no","new_password":"a third long password"}' $A/me/password)" 403
+code -d '{"username":"kaveri","password":"another long password"}' $A/auth/login >/dev/null; K2="Authorization: Bearer $(jq -r .token "$T/out")"
+ok 'password changed' "$(code -H "$K" -d '{"password":"another long password","new_password":"a third long password"}' $A/me/password)" 200
+ok 'other device out' "$(code -H "$K2" $A/me)" 401
+ok 'this device stays' "$(code -H "$K" $A/me)" 200
+ok 'sign out others' "$(curl -s -X POST -H "$K" $A/me/signout-others | jq .ended)" 0
+ok 'delete needs password' "$(code -H "$K" -d '{}' $A/me/delete)" 403
+ok 'account deleted' "$(code -H "$K" -d '{"password":"a third long password"}' $A/me/delete)" 200
+ok 'and signed out' "$(code -H "$K" $A/me)" 401
+ok 'first user untouched' "$(code -H "$H" $A/me)" 200
 for i in 1 2 3 4 5; do code -d '{"username":"other","password":"x"}' $A/auth/login >/dev/null; done
 ok throttled "$(code -d '{"username":"other","password":"x"}' $A/auth/login)" 429
 [ -n "${KEEP:-}" ] || { ok logout "$(code -X POST -H "$H" $A/auth/logout)" 200; ok 'signed out' "$(code -H "$H" $A/me)" 401; }

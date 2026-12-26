@@ -1,36 +1,158 @@
 #!/usr/bin/env python3
-"""Records every sentence and word again with a cloud voice, and writes www/audio-*.json.
+"""Records every sentence, word, conversation, drill and sound pair, and writes www/audio-*.json.
 
-Compare voices first:   python tools/make_audio.py --sample      then open samples/index.html
-Record everything:      python tools/make_audio.py --voice fi-FI-NooraNeural
-Only what changed:      run it again; finished clips are kept in audio-cache/.
+The default is a free voice that runs on your computer (no account, no key):
+    pip install sherpa-onnx lameenc numpy
+    python tools/make_audio.py                 records what's new or changed; the rest comes from audio-cache/
 
-Keys, as environment variables (never in a file here):
-  Azure:   AZURE_SPEECH_KEY and AZURE_SPEECH_REGION (e.g. northeurope)
-  Google:  GOOGLE_TTS_KEY (an API key limited to the Cloud Text-to-Speech API)
+It listens to each clip with a speech recogniser, records it again when the words don't come out right, and lists the
+clips to check by ear in audio-cache/check.txt. The first run downloads about 620 MB of models to audio-cache/.
 
-If a voice says one word wrong, add a respelling to tools/pronounce.json, e.g. {"dokkarin": "dok karin"}, with the word as it
-appears in the app on the left and what the voice should read on the right. Only the clips with that word are redone.
+A cloud voice instead (keys as environment variables, never in a file here):
+    AZURE_SPEECH_KEY and AZURE_SPEECH_REGION, or GOOGLE_TTS_KEY
+    python tools/make_audio.py --sample                         compare voices in samples/index.html
+    python tools/make_audio.py --voice fi-FI-NooraNeural --voice2 fi-FI-HarriNeural
+
+If a word still comes out wrong, add a respelling to tools/pronounce.json, e.g. {"dokkarin": "dok karin"}: the word as
+the app shows it, then what the voice should read. Only the clips with that word are recorded again.
 """
-import argparse, base64, hashlib, html, json, os, re, sys, time, urllib.error, urllib.request
+import argparse, base64, hashlib, html, json, os, re, sys, tarfile, time, urllib.error, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 WWW, CACHE, SAMPLES = ROOT / "www", ROOT / "audio-cache", ROOT / "samples"
+LOCAL = "supertonic"
+MODELS = "https://github.com/k2-fsa/sherpa-onnx/releases/download/"
+TTS, ASR = "sherpa-onnx-supertonic-3-tts-int8-2026-05-11", "sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8"
 VOICES = {
     "azure": ["fi-FI-NooraNeural", "fi-FI-SelmaNeural", "fi-FI-HarriNeural"],
     "google": ["fi-FI-Chirp3-HD-Kore", "fi-FI-Chirp3-HD-Charon"],
 }
-# Length contrasts, spoken forms and long compounds: where voices tend to slip.
-HARD = ["Mä en tiiä.", "Ootsä nähny ton leffan?", "Tykkäätsä sun uudesta työstä?", "Mä näin eilen tosi mielenkiintosen dokkarin.",
-        "Saanks mä käyttää sun puhelinta?", "Tuli, tuuli, tulli.", "Kuinka iso vuokravakuus on?", "Voitaisko me siirtää palaveri ens viikolle?"]
+HARD = ["Illallinen on valmis.", "Tää asunto on liian kallis.", "Mä en tiiä.", "Ootsä nähny ton leffan?", "Tuli, tuuli, tulli.",
+        "Kuinka iso vuokravakuus on?", "Hyvää yötä!", "Voitaisko me siirtää palaveri ens viikolle?"]
+
+
+def clips():
+    """{pack: [(clip name, text, other spelling that also counts as right, 1 or 2 for the speaker)]}"""
+    d = json.loads((WWW / "data.json").read_text(encoding="utf-8"))
+    course = json.loads((WWW / "course.json").read_text(encoding="utf-8"))["ch"]
+    p = {}
+    for s in d["s"]:
+        x = p.setdefault(str(s["lv"]), [])
+        x.append((s["id"] + "-s", s["sp"], s["wr"], 1))
+        if s["wr"] != s["sp"]:
+            x.append((s["id"] + "-w", s["wr"], s["wr"], 1))
+    p["w"] = [(f"w{i}", w["w"], w["w"], 1) for i, w in enumerate(d["w"])]
+    p["d"], p["g"], p["p"] = [], [], []
+    for c in course:
+        for n, l in enumerate(c["lines"]):
+            who = 1 if l["w"] == "A" else 2
+            p["d"].append((f"d{c['i']}-{n}-s", l["sp"], l["wr"], who))
+            if l["wr"] != l["sp"]:
+                p["d"].append((f"d{c['i']}-{n}-w", l["wr"], l["wr"], who))
+        for n, g in enumerate(c["drills"]):
+            full = lambda a: (lambda t: t[0].upper() + t[1:])(g["q"].replace("___", a))
+            p["g"].append((f"g{c['i']}-{n}", full(g["a"][0]), full(g["a"][-1]), 1))
+        for n, r in enumerate(c["p"]["r"]):
+            p["p"] += [(f"p{c['i']}-{n}-a", r[0], r[0], 1), (f"p{c['i']}-{n}-b", r[2], r[2], 1)]
+    return p
 
 
 def respell(text, table):
     return re.sub(r"[\wäöåÄÖÅ]+", lambda m: table.get(m[0].lower(), m[0]), text)
 
 
-def fetch(voice, text):
+def norm(t):
+    return re.sub(r"\s+", " ", re.sub(r"[^\wäöå ]", "", t.lower())).strip()
+
+
+def distance(a, b):
+    row = list(range(len(b) + 1))
+    for i, x in enumerate(a, 1):
+        prev, row[0] = row[0], i
+        for j, y in enumerate(b, 1):
+            prev, row[j] = row[j], min(row[j] + 1, row[j - 1] + 1, prev + (x != y))
+    return row[-1]
+
+
+class Local:
+    """Supertonic 3 (MIT) through sherpa-onnx, checked with NVIDIA Parakeet v3 (CC BY 4.0)."""
+
+    def __init__(self):
+        import sherpa_onnx as so
+        self.so = so
+        a, b = self.model("tts-models/", TTS), self.model("asr-models/", ASR)
+        f = lambda n: str(a / n)
+        self.tts = so.OfflineTts(so.OfflineTtsConfig(model=so.OfflineTtsModelConfig(num_threads=max(1, (os.cpu_count() or 2) // 2), supertonic=so.OfflineTtsSupertonicModelConfig(
+            f("duration_predictor.int8.onnx"), f("text_encoder.int8.onnx"), f("vector_estimator.int8.onnx"), f("vocoder.int8.onnx"), f("tts.json"), f("unicode_indexer.bin"), f("voice.bin")))))
+        g = lambda n: str(b / n)
+        self.asr = so.OfflineRecognizer.from_transducer(g("encoder.int8.onnx"), g("decoder.int8.onnx"), g("joiner.int8.onnx"), g("tokens.txt"),
+                                                        num_threads=max(1, (os.cpu_count() or 2) // 2), model_type="nemo_transducer")
+
+    def model(self, kind, name):
+        d = CACHE / name
+        if not d.exists():
+            print("Downloading", name)
+            CACHE.mkdir(exist_ok=True)
+            t = CACHE / (name + ".part")
+            urllib.request.urlretrieve(MODELS + kind + name + ".tar.bz2", t)
+            with tarfile.open(t) as z:
+                z.extractall(CACHE, filter="data")
+            t.unlink()
+        return d
+
+    def take(self, text, sid, steps, speed):
+        import numpy as np
+        c = self.so.GenerationConfig()
+        c.sid, c.num_steps, c.speed, c.extra = sid, steps, speed, {"lang": "fi"}
+        a = self.tts.generate(text, c)
+        x = np.array(a.samples, dtype=np.float32)
+        loud = np.flatnonzero(np.abs(x) > 0.012)
+        pad = int(a.sample_rate * 0.08)
+        if len(loud):
+            x = x[max(0, loud[0] - pad):loud[-1] + pad * 2]
+        return x / max(1e-4, float(np.abs(x).max())) * 0.85, a.sample_rate
+
+    def hear(self, x, rate):
+        import numpy as np
+        quiet = np.zeros(int(rate * 0.4), dtype=np.float32)
+        s = self.asr.create_stream()
+        s.accept_waveform(rate, np.concatenate([quiet, x, quiet]))
+        self.asr.decode_stream(s)
+        return norm(s.result.text)
+
+    def record(self, text, others, who):
+        """(mp3, what the recogniser heard, share of letters wrong): the best of several takes."""
+        import lameenc
+        import numpy as np
+        read = text if re.search(r"[.!?]$", text) else text + "."
+        want = [norm(t) for t in others]
+        best = None
+        first, second = ((0, 8), (9, 0))[who - 1] if len(want[0].split()) > 1 or who == 2 else (0, 9)
+        other = second if who == 1 else first
+        takes = [(first, 10, 0.92), (first, 16, 0.86), (first, 10, 0.98), (first, 20, 0.92), (other, 12, 0.9), (other, 20, 0.82)]
+        if len(want[0].split()) == 1:  # single words are the hardest, and the sound pairs must be exact
+            takes += [(s, n, v) for v, n in ((0.9, 12), (0.8, 16), (1.0, 16)) for s in (0, 9, 3, 5, 8, 4)]
+        for sid, steps, speed in takes:
+            x, rate = self.take(read, sid, steps, speed)
+            got = self.hear(x, rate)
+            bad = min(distance(w, got) / max(1, len(w)) for w in want)
+            if best is None or bad < best[2]:
+                best = (x, got, bad, rate)
+            if bad == 0:
+                break
+        x, got, bad, rate = best
+        e = lameenc.Encoder()
+        e.set_bit_rate(48)
+        e.set_in_sample_rate(rate)
+        e.set_out_sample_rate(24000)
+        e.set_channels(1)
+        e.set_quality(2)
+        e.silence()
+        return bytes(e.encode((x * 32767).astype(np.int16).tobytes()) + e.flush()), got, bad
+
+
+def cloud(voice, text):
     if "Chirp" in voice:
         body = {"input": {"text": text}, "voice": {"languageCode": "fi-FI", "name": voice}, "audioConfig": {"audioEncoding": "MP3"}}
         req = urllib.request.Request("https://texttospeech.googleapis.com/v1/text:synthesize", json.dumps(body).encode(),
@@ -43,60 +165,65 @@ def fetch(voice, text):
     return urllib.request.urlopen(req, timeout=60).read()
 
 
-def clip(voice, text):
-    """The clip, from the cache when this voice already said exactly this."""
-    f = CACHE / (hashlib.sha256(f"{voice}|{text}".encode()).hexdigest()[:32] + ".mp3")
-    if not f.exists():
-        for wait in (5, 15, 30, 60, None):
-            try:
-                data = fetch(voice, text)
-                break
-            except urllib.error.HTTPError as e:
-                if e.code != 429 and e.code < 500 or wait is None:
-                    sys.exit(f"{voice}: HTTP {e.code} {e.read()[:300].decode(errors='replace')}")
-                time.sleep(wait)  # free plans allow only a few clips a minute
-        CACHE.mkdir(exist_ok=True)
-        f.with_suffix(".part").write_bytes(data)
-        f.with_suffix(".part").replace(f)
-    return f.read_bytes()
+def cloud_retry(voice, text):
+    for wait in (5, 15, 30, 60, None):
+        try:
+            return cloud(voice, text)
+        except urllib.error.HTTPError as e:
+            if e.code != 429 and e.code < 500 or wait is None:
+                sys.exit(f"{voice}: HTTP {e.code} {e.read()[:300].decode(errors='replace')}")
+            time.sleep(wait)  # free plans allow only a few clips a minute
 
 
 def main():
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     a.add_argument("--sample", action="store_true")
-    a.add_argument("--voice")
+    a.add_argument("--voice", default=LOCAL)
+    a.add_argument("--voice2", help="second speaker in conversations (cloud voices)")
     a = a.parse_args()
     table = {k.lower(): v for k, v in json.loads((ROOT / "tools/pronounce.json").read_text(encoding="utf-8")).items()}
+    local = None
+
+    def get(voice, text, others, who):
+        """(mp3, heard, share wrong), from the cache when this voice already said exactly this."""
+        nonlocal local
+        read = respell(text, table)
+        f = CACHE / "clips" / (hashlib.sha256(f"{voice}|{who if voice == LOCAL else ''}|{read}".encode()).hexdigest()[:32] + ".json")
+        if not f.exists():
+            if voice == LOCAL:
+                local = local or Local()
+                mp3, heard, bad = local.record(read, others, who)
+            else:
+                mp3, heard, bad = cloud_retry(voice, read), "", 0
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.with_suffix(".part").write_text(json.dumps([base64.b64encode(mp3).decode(), heard, bad]), encoding="utf-8")
+            f.with_suffix(".part").replace(f)
+        return json.loads(f.read_text(encoding="utf-8"))
+
     if a.sample:
-        voices = [v for p, k in (("azure", "AZURE_SPEECH_KEY"), ("google", "GOOGLE_TTS_KEY")) if k in os.environ for v in VOICES[p]]
-        if not voices:
-            sys.exit("Set AZURE_SPEECH_KEY and AZURE_SPEECH_REGION, or GOOGLE_TTS_KEY, first.")
+        voices = [LOCAL] + [v for p, k in (("azure", "AZURE_SPEECH_KEY"), ("google", "GOOGLE_TTS_KEY")) if k in os.environ for v in VOICES[p]]
         rows = "".join(f"<h2>{html.escape(t)}</h2>" + "".join(
-            f'<p>{v}<br><audio controls src="data:audio/mpeg;base64,{base64.b64encode(clip(v, respell(t, table))).decode()}"></audio></p>' for v in voices) for t in HARD)
+            f'<p>{v}<br><audio controls src="data:audio/mpeg;base64,{get(v, t, [t], 1)[0]}"></audio></p>' for v in voices) for t in HARD)
         SAMPLES.mkdir(exist_ok=True)
         (SAMPLES / "index.html").write_text(f'<!DOCTYPE html><meta charset="utf-8"><title>Finnish voices</title>{rows}', encoding="utf-8")
         print("Open samples/index.html")
         return
-    if not a.voice:
-        sys.exit("Choose a --voice, or use --sample to compare them.")
-    d = json.loads((WWW / "data.json").read_text(encoding="utf-8"))
-    packs = {}
-    for s in d["s"]:
-        p = packs.setdefault(str(s["lv"]), [])
-        p.append((s["id"] + "-s", s["sp"]))
-        if s["wr"] != s["sp"]:
-            p.append((s["id"] + "-w", s["wr"]))
-    packs["w"] = [(f"w{i}", w["w"]) for i, w in enumerate(d["w"])]
-    total, n, out = sum(map(len, packs.values())), 0, {}
+    packs = clips()
+    total, n, out, check = sum(map(len, packs.values())), 0, {}, []
     for k, items in packs.items():
         out[k] = {}
-        for name, text in items:
-            out[k][name] = base64.b64encode(clip(a.voice, respell(text, table))).decode()
+        for name, text, other, who in items:
+            out[k][name], heard, bad = get(a.voice2 if who == 2 and a.voice2 else a.voice, text, [text, other], who)
             n += 1
-            print(f"\r{n} of {total}", end="", flush=True)
+            if bad:
+                check.append((bad, name, text, heard))
+            if n % 20 == 0 or n == total:
+                print(f"{n} of {total}", flush=True)
     for k, v in out.items():  # written only once everything worked, so the app never mixes voices
         (WWW / f"audio-{k}.json").write_text(json.dumps(v, indent=0), encoding="utf-8", newline="\n")
-    print("\nDone. Build a new version to get it on the phone.")
+    CACHE.mkdir(exist_ok=True)
+    (CACHE / "check.txt").write_text("".join(f"{b:.0%}\t{i}\t{t}\t{h}\n" for b, i, t, h in sorted(check, reverse=True)), encoding="utf-8")
+    print(f"Done. {total - len(check)} of {total} were understood letter for letter; the rest are in audio-cache/check.txt.")
 
 
 if __name__ == "__main__":

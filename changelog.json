@@ -1,6 +1,26 @@
 [
   {
+    "version": "0.3.0",
+    "notes": [
+      "New voice: every clip recorded again and checked by a speech recogniser. You can also use your phone's own Finnish voice.",
+      "A course of 12 illustrated chapters with conversations, grammar in Portuguese, sound pairs and writing.",
+      "Type your answers: missing words, dictation and whole sentences, marked word by word.",
+      "Check my speech: see what your phone understood.",
+      "Create and manage accounts in Settings.",
+      "Leave a round and carry on later. At the end you see your sentences and can start another round.",
+      "Speaking comes first under Practise. Double taps and your recordings no longer go wrong.",
+      "Undo a rating, and see when each sentence comes back before you choose."
+    ]
+  },
+  {
     "version": "0.2.0",
-    "notes": ["Sign in to save your progress online.", "The app now tells you when there is a new version.", "New look, and a Progress page.", "A sentence counts once you remember it on a later day.", "Some reviews are now listening practice.", "The level check forgives one slip per level."]
+    "notes": [
+      "Sign in to save your progress online.",
+      "The app now tells you when there is a new version.",
+      "New look, and a Progress page.",
+      "A sentence counts once you remember it on a later day.",
+      "Some reviews are now listening practice.",
+      "The level check forgives one slip per level."
+    ]
   }
 ]

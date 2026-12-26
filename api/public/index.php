@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 // Deployed to ~/public_html/pohjoiseen-api/; private code lives in ~/pohjoiseen-private/ (not web-reachable).
 $private = getenv('POHJOISEEN_PRIVATE') ?: dirname(__DIR__, 2) . '/pohjoiseen-private';
-foreach (['bootstrap', 'auth', 'admin', 'app_release', 'sync'] as $f) {
+foreach (['bootstrap', 'auth', 'account', 'admin', 'app_release', 'sync'] as $f) {
     require "$private/$f.php";
 }
 
@@ -28,13 +28,19 @@ try {
     error_log('[pohjoiseen] after-deploy check: ' . $e->getMessage());
 }
 
-// Handlers authenticate themselves (login is public, admin needs the admin token).
+// Handlers authenticate themselves (login and signup are public, admin needs the admin token).
 $routes = [
     'POST /admin/migrate' => 'admin_migrate',
     'POST /admin/set-user' => 'admin_set_user',
     'POST /auth/login' => 'auth_login',
+    'POST /auth/signup' => 'auth_signup',
     'POST /auth/logout' => 'auth_logout',
     'GET /me' => 'me',
+    'POST /me/name' => 'me_name',
+    'POST /me/password' => 'me_password',
+    'POST /me/signout-others' => 'me_signout_others',
+    'POST /me/invites' => 'invite_create',
+    'POST /me/delete' => 'me_delete',
     'POST /sync' => 'sync',
     'GET /app/latest' => 'app_latest',
     'GET /app/apk-link' => 'app_apk_link',

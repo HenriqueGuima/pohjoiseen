@@ -1,6 +1,6 @@
 # Pohjoiseen
 
-A Finnish speaking-practice app for one person, Henrique. Private use, never published. He practises mostly on an Android phone.
+A Finnish course app made for Henrique. Private use, never published; people he invites can have their own account. He practises mostly on an Android phone.
 
 ## Rules from Henrique
 
@@ -9,25 +9,44 @@ A Finnish speaking-practice app for one person, Henrique. Private use, never pub
 - English translations and Portuguese grammar notes. Portuguese is **European only** (autocarro, telemóvel, pequeno-almoço, "estou a fazer"), never Brazilian or any other variant.
 - The roadmap shows his level, and sentences get steadily harder from Helsinki (A1) to Inari (B1+).
 - Topics: work (`w`), flats and bureaucracy (`h`), shops and getting around (`s`), friends (`f`).
-- The look follows a reference he supplied: dark only, navy cards, blue and amber. The colours are the variables at the top of `www/index.html`; `app/res/values/app.xml` repeats two of them.
+- The look follows a reference he supplied on 2026-12-26: near-black background, navy header, mint buttons, illustrated chapters with wavy edges and round lesson buttons, one main button at the bottom of a lesson. The colours are the variables at the top of `www/index.html`; `app/res/values/app.xml` and the `bars` call in `draw` repeat a few. The people and scenes are our own SVG drawings (`SCENE`, `person`): never copy art or characters from other apps.
+- Variety matters: speaking, listening, writing, grammar and sounds. Typed answers are checked.
 
 ## Layout
 
-- `www/`: the whole app. `index.html` (plain JS, no build step), `data.json` (sentences and words), `audio-1..6.json` and `audio-w.json` (base64 MP3 by clip name), `library.json` (8,000 Tatoeba examples, English only).
-- `app/`: a small Android WebView shell. `MainActivity.java` serves `www/` from the APK; `Native.java` (`window.Native`) does the API calls and updates and keeps the login token away from the page.
+- `www/`: the whole app. `index.html` (plain JS, no build step), `data.json` (sentences and words), `audio-1..6.json` and `audio-w.json` (base64 MP3 by clip name), `library.json` (8,000 Tatoeba examples, English only), `course.json` (12 chapters). Audio packs `d`, `g` and `p` hold the conversations, drills and sound pairs.
+- `app/`: a small Android WebView shell. `MainActivity.java` serves `www/` from the APK; `Native.java` (`window.Native`) does the API calls and updates and keeps the login token away from the page. `Speech.java` is the phone's own Finnish voice and speech recognition.
 - `api/`: PHP 8.1+ and MySQL on cPanel, modelled on gm-tracker. `api/migrations/NNN_name.sql` apply themselves after a deploy.
-- `tools/make_audio.py`: records the audio with an Azure or Google voice.
+- `tools/make_audio.py`: records the audio with a free local voice (Supertonic 3), listens back with a recogniser and retries clips that come out wrong. It can use Azure or Google instead. Run it after adding or changing any Finnish text.
 - `docs/SETUP.md`: accounts, secrets and the first release.
 
 ## Data
 
 Each sentence in `data.json`: `id` (never change it: progress is stored under it), `lv` 1 to 6, `tp` topic, `sp` spoken, `wr` written, `en`, `po` Portuguese translation, `pt` Portuguese note, `gl` one gloss per word of `sp` split on spaces, `ctx` situation (may be empty), `alt` three look-alike wrong answers for the placement check, `src` Tatoeba id (CC BY, credited on the card), `n` word count, `score` difficulty for ordering. A new or changed sentence needs new audio.
 
-The sentences were written or adapted by an AI and haven't been checked by a native speaker.
+`course.json`: `gl` word meanings for the conversations; `ch` chapters, each with `i` number, `lv` stop, `t` title, `ctx` scene, `s` sentence ids, `lines` (`w` A is Veera, B is Tiago, whom the learner plays), `q` question (first option is right), `g` grammar (`t`, `x` and rows of spoken, written, Portuguese), `drills` (`q` with `___`, `h` hint, `a` accepted answers, spoken first), `p` sound pairs (word, meaning, word, meaning). Chapter and item numbers are progress ids, so add at the end and never reorder.
+
+The Finnish was written or adapted by an AI and hasn't been checked by a native speaker.
 
 ## Progress and sync
 
 Progress lives in localStorage and works offline. When signed in, `sync()` sends cards changed since the last sync to `POST /sync` and merges the reply; the newest `t` wins per card. The same page also runs as a claude.ai artifact, where `window.claude`'s `db` stores progress instead and `window.Native` doesn't exist. Keep both working.
+
+## Lessons and exercises
+
+- A round is a queue in `ui.q` of `[id, kind]`. `meet`, `say` and `hear` are drawn by `V.practise`; every other kind is a function in `STEP` that returns the body and the footer. To add a kind: a `STEP` entry, `goal` if it is typed, `cue` if it plays by itself, and a place in `lesson`, `mixed` or the Practise menu.
+- `judge` marks typed Finnish: spoken and written forms mix freely, a missing "I" or "you" is fine, and wrong dots or length count as nearly right. `node tools/test_answers.js` checks it.
+- Exercise records share `st.cards` with the sentences: `g3-2`, `p3-1`, `les-3-talk`, `x-dict-<sentence>`, `x-gap-…`, `x-write-…`. Writing a whole sentence also counts as saying it.
+- `ui.out` keeps the worst result per item for the list at the end of a round, and `ui.re` says what Another round repeats (lessons have none).
+- A round he leaves is kept in `localStorage.pohjoiseenRound` (`hold`) and offered on Path and Practise (`carry`). It stays on that phone and isn't synced.
+- Taps within 400 ms of a redraw are ignored during a round, and `play` stops his recording first. Keep the main rating button above the other two: a double tap on Show the answer must not land on it.
+- `after(id, kind, rating)` decides a card's box and due date; both `rate` and the labels under the rating buttons use it. `ui.undo` holds the last rating for one step.
+- `play` marks its own button as Loading… or Stop through `paint`, so a new sound button only needs `data-play`. `fit` lets the footer scroll away when it takes over a third of the screen.
+- Tricky ones are records that were missed and are due. They are offered, never pushed.
+
+## Accounts
+
+New accounts need a one-time invitation code from someone signed in (Settings, Invite someone). `admin/set-user` makes the first one. Everything else is in `api/private/account.php`.
 
 ## Learning path
 

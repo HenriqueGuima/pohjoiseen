@@ -25,6 +25,37 @@ function require_user(): array
     return $user;
 }
 
+function client_ip(): string
+{
+    return substr($_SERVER['REMOTE_ADDR'] ?? '', 0, 45);
+}
+
+/** 429 when this user name or address has too many recent failures. */
+function throttle_check(string $username): void
+{
+    $f = q('SELECT COALESCE(SUM(username = ?), 0) AS by_user, COALESCE(SUM(ip = ?), 0) AS by_ip FROM login_failures
+        WHERE failed_at > NOW() - INTERVAL 15 MINUTE', [$username, client_ip()])->fetch();
+    if (($username !== '*signup' && $f['by_user'] >= MAX_FAILS_PER_USER) || $f['by_ip'] >= MAX_FAILS_PER_IP) {
+        throw new ApiError(429, 'too_many_attempts');
+    }
+}
+
+function throttle_fail(string $username): void
+{
+    q('INSERT INTO login_failures (username, ip) VALUES (?, ?)', [$username, client_ip()]);
+    q('DELETE FROM login_failures WHERE failed_at < NOW() - INTERVAL 1 DAY');
+}
+
+/** A new session's token. Only its hash is stored. */
+function session_create(int $userId): string
+{
+    q('DELETE FROM sessions WHERE expires_at < NOW()');
+    $token = bin2hex(random_bytes(32));
+    q('INSERT INTO sessions (token_hash, user_id, expires_at) VALUES (?, ?, NOW() + INTERVAL ' . SESSION_DAYS . ' DAY)',
+        [hash('sha256', $token, true), $userId]);
+    return $token;
+}
+
 function auth_login(): never
 {
     $b = body();
@@ -33,26 +64,16 @@ function auth_login(): never
     if (!is_string($password) || $password === '' || strlen($password) > 1024) {
         throw new ApiError(400, 'invalid_password');
     }
-    $ip = substr($_SERVER['REMOTE_ADDR'] ?? '', 0, 45);
-    $fails = q('SELECT COALESCE(SUM(username = ?), 0) AS by_user, COALESCE(SUM(ip = ?), 0) AS by_ip FROM login_failures
-        WHERE failed_at > NOW() - INTERVAL 15 MINUTE', [$username, $ip])->fetch();
-    if ($fails['by_user'] >= MAX_FAILS_PER_USER || $fails['by_ip'] >= MAX_FAILS_PER_IP) {
-        throw new ApiError(429, 'too_many_attempts');
-    }
+    throttle_check($username);
     $user = q('SELECT id, username, display_name, password_hash FROM users WHERE username = ?', [$username])->fetch();
     // Verify against a dummy hash when the user doesn't exist, so timing doesn't reveal usernames.
     $hash = $user['password_hash'] ?? '$argon2id$v=19$m=65536,t=4,p=1$ZXFVcFBZLjhWQlo4c2pIQw$z3XvnuXcLk9L1cVu2TEnl0l9s3iZdUK7buO3OLwTPRA';
     if (!password_verify($password, $hash) || !$user) {
-        q('INSERT INTO login_failures (username, ip) VALUES (?, ?)', [$username, $ip]);
-        q('DELETE FROM login_failures WHERE failed_at < NOW() - INTERVAL 1 DAY');
+        throttle_fail($username);
         throw new ApiError(401, 'invalid_credentials');
     }
     q('DELETE FROM login_failures WHERE username = ?', [$username]);
-    q('DELETE FROM sessions WHERE expires_at < NOW()');
-    $token = bin2hex(random_bytes(32));
-    q('INSERT INTO sessions (token_hash, user_id, expires_at) VALUES (?, ?, NOW() + INTERVAL ' . SESSION_DAYS . ' DAY)',
-        [hash('sha256', $token, true), $user['id']]);
-    json_out(200, ['token' => $token, 'user' => ['username' => $user['username'], 'display_name' => $user['display_name']]]);
+    json_out(200, ['token' => session_create((int) $user['id']), 'user' => ['username' => $user['username'], 'display_name' => $user['display_name']]]);
 }
 
 function auth_logout(): never

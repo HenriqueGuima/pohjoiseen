@@ -1,6 +1,5 @@
 package app.pohjoiseen.finnish;
 
-import android.app.Activity;
 import android.app.DownloadManager;
 import android.content.ActivityNotFoundException;
 import android.content.Context;
@@ -8,6 +7,7 @@ import android.content.Intent;
 import android.content.SharedPreferences;
 import android.content.pm.PackageManager;
 import android.database.Cursor;
+import android.graphics.Color;
 import android.net.Uri;
 import android.os.Environment;
 import android.webkit.JavascriptInterface;
@@ -32,12 +32,14 @@ final class Native {
     private static final String API = "https://henriqueguimaraes.eu/pohjoiseen-api";
     private static final String APK = "application/vnd.android.package-archive";
     private static final int MAX_REPLY = 4 * 1024 * 1024;
-    private final Activity activity;
+    private final MainActivity activity;
     private final WebView web;
     private final SharedPreferences prefs;
+    private final Speech speech;
     private final ExecutorService worker = Executors.newSingleThreadExecutor();
 
-    Native(Activity activity, WebView web) {
+    Native(MainActivity activity, WebView web, Speech speech) {
+        this.speech = speech;
         this.activity = activity;
         this.web = web;
         prefs = activity.getSharedPreferences("account", Context.MODE_PRIVATE);
@@ -64,6 +66,61 @@ final class Native {
     @JavascriptInterface
     public void signOut() {
         prefs.edit().remove("token").apply();
+    }
+
+    /** Colours of Android's own bars, as #rrggbb, so they match the screen. */
+    @JavascriptInterface
+    public void bars(final String top, final String bottom) {
+        activity.runOnUiThread(new Runnable() {
+            @Override
+            public void run() {
+                activity.getWindow().setStatusBarColor(Color.parseColor(top));
+                activity.getWindow().setNavigationBarColor(Color.parseColor(bottom));
+            }
+        });
+    }
+
+    /** The phone's Finnish voice: "yes", "download" or "no". */
+    @JavascriptInterface
+    public String voice() {
+        return speech.voice();
+    }
+
+    /** Answers with nativeSpoke(id, ok) when it has finished. */
+    @JavascriptInterface
+    public boolean speak(String id, String text, float rate) {
+        return speech.speak(id, text, rate);
+    }
+
+    @JavascriptInterface
+    public void quiet() {
+        speech.quiet();
+    }
+
+    /** Android's own screen for voices and downloads. */
+    @JavascriptInterface
+    public void voiceSettings() {
+        try {
+            activity.startActivity(new Intent("com.android.settings.TTS_SETTINGS"));
+        } catch (ActivityNotFoundException none) {
+            // this phone has no such screen
+        }
+    }
+
+    @JavascriptInterface
+    public boolean canListen() {
+        return speech.canListen();
+    }
+
+    /** Answers with nativeHearing(true or false) and then nativeHeard(error, [options]). */
+    @JavascriptInterface
+    public void listen() {
+        activity.runOnUiThread(new Runnable() {
+            @Override
+            public void run() {
+                activity.listen();
+            }
+        });
     }
 
     /** Answers with window.nativeReply(id, status, text); status 0 means no connection. */
@@ -97,7 +154,7 @@ final class Native {
                         int got = c.getResponseCode();
                         text = read(got < 400 ? c.getInputStream() : c.getErrorStream());
                         status = got;
-                        if (status == 200 && path.equals("/auth/login")) text = keepToken(text);
+                        if (status == 200 && (path.equals("/auth/login") || path.equals("/auth/signup"))) text = keepToken(text);
                         if (status == 401 && !path.equals("/auth/login")) signOut();
                     } finally {
                         c.disconnect();

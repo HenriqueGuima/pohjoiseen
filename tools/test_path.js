@@ -4,12 +4,13 @@ const www = path.join(__dirname, '..', 'www');
 const html = fs.readFileSync(path.join(www, 'index.html'), 'utf8');
 const code = html.slice(html.indexOf('<script>{') + 8, html.lastIndexOf('}</script>'));
 
-const el = () => ({ setAttribute() {}, removeAttribute() {}, dataset: {} });
+const el = () => ({ setAttribute() {}, removeAttribute() {}, dataset: {}, style: { setProperty() {} }, classList: { toggle() {}, contains() {} }, contains() {}, querySelector() {}, getBoundingClientRect: () => ({}) });
 globalThis.window = {};
 globalThis.document = { querySelector: el, querySelectorAll: () => [], addEventListener() {} };
 globalThis.localStorage = {};
 globalThis.addEventListener = () => {};
-globalThis.scrollTo = () => {};
+globalThis.scrollTo = globalThis.scrollBy = () => {};
+globalThis.innerHeight = 800;
 globalThis.Audio = class { pause() {} play() { return Promise.resolve(); } };
 globalThis.fetch = async f => ({ ok: true, json: async () => JSON.parse(fs.readFileSync(path.join(www, f), 'utf8')) });
 let now = new Date(2026, 0, 5, 20, 0).getTime();
@@ -65,7 +66,37 @@ globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.lengt
   assert.equal(st.cards[b.id].b, 1);
   assert.deepEqual(T.ui.q[n], [b.id, 'hear', 1]);
   T.ui.i = T.ui.q.findIndex(q => q[0] === c.id); T.rate(2);
-  assert.deepEqual([st.cards[c.id].b, T.ui.heard, T.ui.ok], [5, 1, 0]);
+  assert.equal(st.cards[c.id].b, 5);
+
+  // The list at the end keeps the first miss, even when the second try goes well.
+  T.ui.i = n; T.rate(2);
+  assert.deepEqual([T.ui.out[b.id], T.ui.out[c.id]], [0, 2]);
+  T.ui.i = T.ui.q.length;
+  const end = T.V.practise();
+  assert(end.indexOf(c.sp) < end.indexOf('Worth another go') && end.indexOf('Worth another go') < end.indexOf(b.sp));
+  assert(end.includes('data-do="again"'));
+
+  // Leaving a round keeps it; finishing it clears it.
+  st.cards = {}; T.act.begin(); T.act.next();
+  const left = T.ui.q.length;
+  T.act.stop();
+  assert.equal(T.ui.v, 'practise');
+  assert(T.V.practise().includes(`${left - 1} to go`));
+  assert.equal(JSON.parse(localStorage.pohjoiseenRound).i, 1, 'kept for after a restart');
+  T.act.carry();
+  assert.deepEqual([T.ui.i, T.ui.q.length], [1, left]);
+  run(2);
+  assert.equal(localStorage.pohjoiseenRound, undefined);
+
+  // Undo puts the card, the queue and the results back.
+  st.cards = { [b.id]: { b: 1, t: 1, due: 1 } }; T.act.start();
+  T.ui.i = T.ui.q.findIndex(q => q[0] === b.id); T.ui.open = true;
+  const at = T.ui.i, size = T.ui.q.length;
+  assert(T.V.practise().includes('In 3 days'), 'the rating says when it comes back');
+  T.rate(0);
+  assert.deepEqual([st.cards[b.id].b, T.ui.q.length], [0, size + 1]);
+  T.act.undo();
+  assert.deepEqual([st.cards[b.id].b, st.cards[b.id].due, T.ui.i, T.ui.q.length, T.ui.open, T.ui.out[b.id]], [1, 1, at, size, true, undefined]);
 
   // Level check: one slip in a level is forgiven, two are not.
   const ans = ok => { const [id, o] = T.ui.q[T.ui.i]; T.answer(o ? (ok ? o.indexOf(T.D.s.find(s => s.id === id).en) : 'no') : ok ? 'yes' : 'no'); };

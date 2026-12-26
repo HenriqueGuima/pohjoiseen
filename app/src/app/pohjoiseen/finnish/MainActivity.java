@@ -24,9 +24,11 @@ public class MainActivity extends Activity {
     private static final String HOST = "appassets.androidplatform.net";
     private static final String HOME = "https://" + HOST + "/index.html";
     private static final int MIC = 1;
+    private static final int LISTEN = 2;
     private WebView web;
     private PermissionRequest waiting;
     private Native bridge;
+    private Speech speech;
 
     @Override
     protected void onCreate(Bundle state) {
@@ -41,7 +43,8 @@ public class MainActivity extends Activity {
         s.setAllowContentAccess(false);
         web.setWebViewClient(new Client());
         web.setWebChromeClient(new Chrome());
-        bridge = new Native(this, web);
+        speech = new Speech(this, web);
+        bridge = new Native(this, web, speech);
         web.addJavascriptInterface(bridge, "Native");
         setContentView(web);
         web.loadUrl(HOME);
@@ -112,8 +115,19 @@ public class MainActivity extends Activity {
         request.grant(new String[] {PermissionRequest.RESOURCE_AUDIO_CAPTURE});
     }
 
+    /** Asks for the microphone if needed, then checks what is said. */
+    void listen() {
+        if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED) speech.listen();
+        else requestPermissions(new String[] {Manifest.permission.RECORD_AUDIO}, LISTEN);
+    }
+
     @Override
     public void onRequestPermissionsResult(int code, String[] names, int[] results) {
+        if (code == LISTEN) {
+            if (results.length > 0 && results[0] == PackageManager.PERMISSION_GRANTED) speech.listen();
+            else speech.heard("denied", new org.json.JSONArray());
+            return;
+        }
         if (code != MIC || waiting == null) return;
         PermissionRequest request = waiting;
         waiting = null;
@@ -133,6 +147,7 @@ public class MainActivity extends Activity {
 
     @Override
     protected void onPause() {
+        speech.quiet();
         web.onPause();
         super.onPause();
     }
@@ -145,6 +160,7 @@ public class MainActivity extends Activity {
 
     @Override
     protected void onDestroy() {
+        speech.close();
         bridge.close();
         web.destroy();
         super.onDestroy();
