@@ -1,5 +1,11 @@
 [
   {
+    "version": "0.6.3",
+    "notes": [
+      "Settings says when it last checked for updates."
+    ]
+  },
+  {
     "version": "0.6.2",
     "notes": [
       "Creating an account no longer needs an invitation code.",

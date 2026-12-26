@@ -184,13 +184,13 @@ async function sync(){if(!N||!N.signedIn())return;if(syncing){again=true;return}
  syncing=false;if(ui.v==='account')status();if(again)sync()}
 const newer=(a,b)=>{const x=a.split('.'),y=b.split('.');for(let i=0;i<3;i++){const d=(+x[i]||0)-(+y[i]||0);if(d)return d>0}return false};
 // The result of the last update check, shown in Settings. Redraws only when the offer changes, so a half-typed form survives.
-let chk='';
-const verLine=()=>!N.signedIn()?'Sign in to get updates.':chk||(rel?`Version ${rel.version} is ready. The Update button is at the top of this page.`:'You have the newest version.');
+let chk='',seen=0;
+const verLine=()=>!N.signedIn()?'Sign in to get updates.':chk||(rel?`Version ${rel.version} is ready. The Update button is at the top of this page.`:seen?`You have the newest version. Checked at ${new Date(seen).toLocaleTimeString([],{timeStyle:'short'})}.`:'Not checked yet.');
 const setChk=x=>{chk=x;const b=$('#ver');if(b)b.textContent=verLine()};
 // A failed check tries again three times, 10 seconds apart: the phone may still be connecting when the app opens.
 let wait;
 async function look(n=0){clearTimeout(wait);if(!N||!N.signedIn())return;const was=rel?.version;setChk('Checking for updates…');
- try{rel=(await api('GET','/app/latest')).latest;if(rel&&!newer(rel.version,N.version()))rel=null;setChk('');if(rel?.version!==was&&(ui.v==='route'||ui.v==='account'))draw(false)}
+ try{rel=(await api('GET','/app/latest')).latest;if(rel&&!newer(rel.version,N.version()))rel=null;seen=Date.now();setChk('');if(rel?.version!==was&&(ui.v==='route'||ui.v==='account'))draw(false)}
  catch(e){setChk(`Couldn’t check for updates. ${say(e)}`);if(!N.signedIn()){if(ui.v==='account')draw(false)}else if(n<3)wait=setTimeout(()=>look(n+1),10000)}}
 async function update(){if(upd)return;const note=x=>{upd=x;const b=$('#upd');if(b)b.textContent=x};note('Starting the download…');
  try{const l=await api('GET','/app/apk-link'),id=N.download(l.path,l.version);if(!id)throw{e:''};
