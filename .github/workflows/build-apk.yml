@@ -56,9 +56,12 @@ jobs:
           jq -c --arg v "$VERSION" --arg sha "$(sha256sum "$F" | cut -c1-64)" '{version: $v, sha256: $sha, notes: ([.[] | select(.version == $v) | .notes[]] // [])}' changelog.json > pending.json
           up pending.json pending.json # after the APK: the API publishes it on its next request
           # /health publishes it and says which version phones are offered.
+          H=https://henriqueguimaraes.eu/pohjoiseen-api/health
           for i in 1 2 3 4 5 6; do
-            got=$(curl -sS --max-time 20 https://henriqueguimaraes.eu/pohjoiseen-api/health | jq -r '.app // empty' 2>/dev/null || true)
+            out=$(curl -sS -A pohjoiseen-ci --max-time 20 -w ' HTTP %{http_code}' "$H" 2>&1 || true)
+            got=$(grep -oP '"app":"\K[0-9.]+' <<<"$out" || true)
             [ "$got" = "$VERSION" ] && { echo "Phones are offered v$VERSION."; exit 0; }
-            sleep 10
+            sleep "${WAIT:-10}"
           done
-          echo "::warning::The server offers v${got:-?}, not v$VERSION"
+          if [ -n "$got" ]; then echo "::warning::The server offers v$got, not v$VERSION"
+          else echo "::warning::GitHub couldn't read the health page (the host's bot protection?). Open $H to see which version phones are offered."; tail -c 200 <<<"$out"; fi
