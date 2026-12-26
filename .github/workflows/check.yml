@@ -12,13 +12,13 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: node tools/test_path.js
   api:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: sudo systemctl start mysql && mysql -uroot -proot -e 'CREATE DATABASE t'
       - run: bash api/tests/smoke.sh
         env:

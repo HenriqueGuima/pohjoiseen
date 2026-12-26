@@ -1,5 +1,11 @@
 [
   {
+    "version": "0.6.1",
+    "notes": [
+      "The app keeps trying to check for updates if your phone is still connecting when you open it."
+    ]
+  },
+  {
     "version": "0.6.0",
     "notes": [
       "18 new sentences for shops, tickets and trains, from Oulu level up.",
