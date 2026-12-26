@@ -25,6 +25,7 @@ s() { curl -s -H "$H" -d "$1" $A/sync; }
 ok 'first sync' "$(s '{"cards":{"1-a":{"b":1,"t":100,"due":900}},"settings":{"level":3,"placed":true,"t":50}}' | jq -c .)" '{"cards":{"1-a":{"b":1,"t":100,"due":900}},"settings":{"level":3,"placed":true,"t":50}}'
 ok 'older loses' "$(s '{"cards":{"1-a":{"b":0,"t":99,"due":1}}}' | jq -c .cards)" '{"1-a":{"b":1,"t":100,"due":900}}'
 ok 'newer wins' "$(s '{"cards":{"1-a":{"b":2,"t":101,"due":950}}}' | jq -c .cards)" '{"1-a":{"b":2,"t":101,"due":950}}'
+ok 'undone rating' "$(s '{"cards":{"1-a":{"b":0,"t":102,"due":0}}}' | jq -c .cards)" '{"1-a":{"b":0,"t":102,"due":0}}'
 ok 'settings kept' "$(s '{"settings":{"level":1,"placed":false,"t":0}}' | jq -c .settings.level)" 3
 ok 'bad card' "$(s '{"cards":{"1-a":{"b":9,"t":1,"due":1}}}' | jq -r .error)" invalid_card
 ok 'no release yet' "$(curl -s -H "$H" $A/app/latest | jq -c .)" '{"latest":null}'

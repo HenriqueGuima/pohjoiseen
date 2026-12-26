@@ -2035,6 +2035,30 @@
 },
 {
 "lv": 4,
+"ctx": "At the till.",
+"sp": "Voiks tän maksaa kortilla?",
+"wr": "Voiko tämän maksaa kortilla?",
+"en": "Can I pay for this by card?",
+"gl": [
+"can one",
+"this (object)",
+"pay",
+"by card"
+],
+"tp": "s",
+"pt": "*-lla* indica o meio: *kortilla* = com cartão. A frase não tem sujeito: é um \"pode-se\" geral.",
+"n": 4,
+"score": 9.2,
+"id": "4-canipaybycard",
+"alt": [
+"Can I pay for this in cash?",
+"Did you pay for this by card?",
+"Where can I pay for this?"
+],
+"po": "Posso pagar isto com cartão?"
+},
+{
+"lv": 4,
 "ctx": "",
 "sp": "Mä oon täysin eri mieltä sun kanssa.",
 "wr": "Olen täysin eri mieltä kanssasi.",
@@ -2098,6 +2122,26 @@
 "id": "4-t7072221",
 "po": "Pensei que tinhas percebido isso.",
 "src": 7072221
+},
+{
+"lv": 4,
+"ctx": "You're trying on a shirt.",
+"sp": "Onks teillä tätä isommassa koossa?",
+"wr": "Onko teillä tätä isommassa koossa?",
+"en": "Do you have this in a bigger size?",
+"gl": [
+"is there",
+"at you, you have",
+"this (partitive)",
+"in a bigger",
+"in size"
+],
+"tp": "s",
+"pt": "*Iso* → *isompi* (maior). O adjetivo leva a mesma terminação do nome: *isommassa koossa*.",
+"n": 5,
+"score": 9.7,
+"id": "4-doyouhavethisbigger",
+"po": "Têm isto num tamanho maior?"
 },
 {
 "lv": 4,
@@ -2189,6 +2233,26 @@
 },
 {
 "lv": 4,
+"ctx": "A shop assistant asks if you need help.",
+"sp": "Mä etin lahjaa mun äidille.",
+"wr": "Etsin lahjaa äidilleni.",
+"en": "I'm looking for a present for my mum.",
+"gl": [
+"I",
+"look for",
+"present (partitive)",
+"my",
+"for mum"
+],
+"tp": "s",
+"pt": "*Etsiä* pede partitivo: *lahjaa*. Na fala, *etsin* → *etin*. *-lle* = para alguém.",
+"n": 5,
+"score": 9.9,
+"id": "4-lookingforapresent",
+"po": "Estou à procura de uma prenda para a minha mãe."
+},
+{
+"lv": 4,
 "ctx": "Ask for a document.",
 "sp": "Voitsä lähettää sen mulle sähköpostilla?",
 "wr": "Voitko lähettää sen minulle sähköpostilla?",
@@ -2228,6 +2292,26 @@
 "id": "4-t5531105",
 "po": "Esqueci-me do que ia dizer.",
 "src": 5531105
+},
+{
+"lv": 4,
+"ctx": "You're at the returns desk.",
+"sp": "Mä haluisin palauttaa nää kengät.",
+"wr": "Haluaisin palauttaa nämä kengät.",
+"en": "I'd like to return these shoes.",
+"gl": [
+"I",
+"would like",
+"return",
+"these",
+"shoes"
+],
+"tp": "s",
+"pt": "*Palauttaa* = devolver. Na fala, *nämä* → *nää*.",
+"n": 5,
+"score": 10.3,
+"id": "4-returntheseshoes",
+"po": "Queria devolver estes sapatos."
 },
 {
 "lv": 4,
@@ -2296,6 +2380,26 @@
 "id": "4-t3106829",
 "po": "Já não me dou bem com os vizinhos.",
 "src": 3106829
+},
+{
+"lv": 4,
+"ctx": "Explain how you get home.",
+"sp": "Mun pitää vaihtaa bussii keskustassa.",
+"wr": "Minun pitää vaihtaa bussia keskustassa.",
+"en": "I have to change buses in the centre.",
+"gl": [
+"my: needs genitive",
+"must",
+"change",
+"bus (partitive)",
+"in the centre"
+],
+"tp": "s",
+"pt": "*Vaihtaa bussia* = mudar de autocarro, com partitivo. Na fala, *bussia* → *bussii*.",
+"n": 5,
+"score": 10.8,
+"id": "4-changebusesinthecen",
+"po": "Tenho de mudar de autocarro no centro."
 },
 {
 "lv": 4,
@@ -2454,6 +2558,31 @@
 "score": 11.4,
 "id": "4-doyouknowwherethen",
 "po": "Sabes onde fica a farmácia mais próxima?"
+},
+{
+"lv": 4,
+"ctx": "At the railway station.",
+"sp": "Miltä laiturilta Tampereen juna lähtee?",
+"wr": "Miltä laiturilta Tampereen juna lähtee?",
+"en": "Which platform does the Tampere train leave from?",
+"gl": [
+"from which",
+"from platform",
+"Tampere (genitive)",
+"train",
+"leaves"
+],
+"tp": "s",
+"pt": "*Miltä* e *laiturilta* têm a mesma terminação: *-lta* = de. *Tampereen juna* = o comboio de Tampere.",
+"n": 5,
+"score": 11.6,
+"id": "4-whichplatformtamper",
+"alt": [
+"When does the Tampere train leave?",
+"Which platform does the Tampere train arrive at?",
+"Is this the train to Tampere?"
+],
+"po": "De que linha parte o comboio de Tampere?"
 },
 {
 "lv": 4,
@@ -2827,6 +2956,32 @@
 },
 {
 "lv": 5,
+"ctx": "Ask a colleague who takes the same bus.",
+"sp": "Kannattaaks mun ostaa kuukausilippu vai kertalippuja?",
+"wr": "Kannattaako minun ostaa kuukausilippu vai kertalippuja?",
+"en": "Should I buy a monthly ticket or single tickets?",
+"gl": [
+"is it worth",
+"my, for me",
+"buy",
+"monthly ticket",
+"or",
+"single tickets (partitive)"
+],
+"tp": "s",
+"pt": "*Kannattaa* = valer a pena, com a pessoa no genitivo: *mun*. *Vai* = ou, em perguntas de escolha.",
+"n": 6,
+"score": 12.0,
+"id": "5-monthlyorsingletick",
+"alt": [
+"Where can I buy a monthly ticket?",
+"Did you buy a monthly ticket or a single ticket?",
+"Is a monthly ticket cheaper than single tickets?"
+],
+"po": "Compensa-me comprar um passe mensal ou bilhetes simples?"
+},
+{
+"lv": 5,
 "ctx": "You walk past a café you once mentioned.",
 "sp": "Se on se kahvila, josta mä kerroin sulle.",
 "wr": "Se on se kahvila, josta kerroin sinulle.",
@@ -2871,6 +3026,28 @@
 "id": "5-t6909571",
 "po": "Gostava de jogar ténis contigo um dia.",
 "src": 6909571
+},
+{
+"lv": 5,
+"ctx": "At a market stall.",
+"sp": "Jos mä ostan kaks, saanks mä alennusta?",
+"wr": "Jos ostan kaksi, saanko alennusta?",
+"en": "If I buy two, do I get a discount?",
+"gl": [
+"if",
+"I",
+"buy",
+"two",
+"do I get",
+"I",
+"discount (partitive)"
+],
+"tp": "s",
+"pt": "*Alennusta* está no partitivo: \"algum desconto\". Na fala, *saanko* → *saanks mä*.",
+"n": 7,
+"score": 12.4,
+"id": "5-ifibuytwodiscount",
+"po": "Se comprar dois, tenho desconto?"
 },
 {
 "lv": 5,
@@ -2964,6 +3141,29 @@
 "id": "5-t7947204",
 "po": "Não sabia que havia um banco perto da tua casa.",
 "src": 7947204
+},
+{
+"lv": 5,
+"ctx": "You're late. Say why.",
+"sp": "Bussi jäi tulematta, joten mun piti ottaa taksi.",
+"wr": "Bussi jäi tulematta, joten minun piti ottaa taksi.",
+"en": "The bus never came, so I had to take a taxi.",
+"gl": [
+"bus",
+"was left",
+"without coming",
+"so",
+"my: needs genitive",
+"had to",
+"take",
+"taxi"
+],
+"tp": "s",
+"pt": "*Jäädä* + *-matta* = ficar por fazer: *jäi tulematta* = não chegou a vir.",
+"n": 8,
+"score": 12.9,
+"id": "5-thebusnevercame",
+"po": "O autocarro não apareceu, por isso tive de apanhar um táxi."
 },
 {
 "lv": 5,
@@ -3095,6 +3295,30 @@
 },
 {
 "lv": 5,
+"ctx": "Comparing two jackets.",
+"sp": "Tää on halvempi ku se, jonka mä näin eilen.",
+"wr": "Tämä on halvempi kuin se, jonka näin eilen.",
+"en": "This is cheaper than the one I saw yesterday.",
+"gl": [
+"this",
+"is",
+"cheaper",
+"than",
+"the one",
+"which (object)",
+"I",
+"saw",
+"yesterday"
+],
+"tp": "s",
+"pt": "*Halpa* → *halvempi* (mais barato) + *kuin*, na fala *ku*. *Jonka* = que, quando é o objeto.",
+"n": 9,
+"score": 13.4,
+"id": "5-cheaperthantheone",
+"po": "Este é mais barato do que aquele que vi ontem."
+},
+{
+"lv": 5,
 "ctx": "",
 "sp": "Musta tuntuu, ettei kukaan täällä ymmärrä suomee.",
 "wr": "Minusta tuntuu, ettei kukaan täällä ymmärrä suomea.",
@@ -3168,6 +3392,36 @@
 "id": "5-t5648575",
 "po": "Não me estava a divertir, por isso fui para casa cedo.",
 "src": 5648575
+},
+{
+"lv": 5,
+"ctx": "Take something back to the shop.",
+"sp": "Mä ostin tän viime viikolla, mut se meni jo rikki.",
+"wr": "Ostin tämän viime viikolla, mutta se meni jo rikki.",
+"en": "I bought this last week, but it's already broken.",
+"gl": [
+"I",
+"bought",
+"this (object)",
+"last",
+"in the week",
+"but",
+"it",
+"went",
+"already",
+"broken"
+],
+"tp": "s",
+"pt": "*Mennä rikki* = avariar, estragar-se. *Viime viikolla* = na semana passada.",
+"n": 10,
+"score": 13.9,
+"id": "5-boughtlastweekbroke",
+"alt": [
+"I bought this last week and it still works.",
+"I'm buying a new one next week because this is broken.",
+"I broke this last week, but it's already fixed."
+],
+"po": "Comprei isto na semana passada, mas já se estragou."
 },
 {
 "lv": 5,
@@ -3370,6 +3624,31 @@
 },
 {
 "lv": 5,
+"ctx": "You come home without the milk.",
+"sp": "Kauppa oli ehtiny mennä kiinni, ennen ku mä pääsin sinne.",
+"wr": "Kauppa oli ehtinyt mennä kiinni, ennen kuin pääsin sinne.",
+"en": "The shop had already closed before I got there.",
+"gl": [
+"shop",
+"had",
+"had time to",
+"go",
+"closed",
+"before",
+"than (ennen kuin = before)",
+"I",
+"got",
+"there"
+],
+"tp": "s",
+"pt": "*Mennä kiinni* = fechar. *Oli ehtiny* = já tinha tido tempo de. *Pääsin* = consegui chegar.",
+"n": 10,
+"score": 14.6,
+"id": "5-shophadalreadyclose",
+"po": "A loja já tinha fechado antes de eu lá chegar."
+},
+{
+"lv": 5,
 "ctx": "",
 "sp": "Pitkästä aikaa! Mä kuulin, et sä oot vaihtanu taas työpaikkaa.",
 "wr": "Pitkästä aikaa! Kuulin, että olet vaihtanut taas työpaikkaa.",
@@ -3548,6 +3827,28 @@
 },
 {
 "lv": 6,
+"ctx": "Your phone broke and the shop won't fix it.",
+"sp": "Myyjä väitti, et vika ei kuulu takuuseen.",
+"wr": "Myyjä väitti, että vika ei kuulu takuuseen.",
+"en": "The shop assistant claimed the fault isn't covered by the guarantee.",
+"gl": [
+"shop assistant",
+"claimed",
+"that",
+"fault",
+"doesn't",
+"belong",
+"in the guarantee"
+],
+"tp": "s",
+"pt": "*Kuulua takuuseen* = estar abrangido pela garantia. *Väittää* = afirmar, alegar.",
+"n": 7,
+"score": 13.7,
+"id": "6-faultnotcovered",
+"po": "O vendedor alegou que a avaria não está abrangida pela garantia."
+},
+{
+"lv": 6,
 "ctx": "Someone asks when you'll settle in.",
 "sp": "Se riippuu siitä, saadaanks me asunto ennen kesää.",
 "wr": "Se riippuu siitä, saammeko asunnon ennen kesää.",
@@ -3622,6 +3923,35 @@
 },
 {
 "lv": 6,
+"ctx": "Your trip home went wrong.",
+"sp": "Lento peruttiin, joten meidän piti etsiä uus reitti kotiin.",
+"wr": "Lento peruttiin, joten meidän piti etsiä uusi reitti kotiin.",
+"en": "The flight was cancelled, so we had to find a new way home.",
+"gl": [
+"flight",
+"was cancelled",
+"so",
+"our: needs genitive",
+"had to",
+"look for",
+"new",
+"route",
+"home"
+],
+"tp": "s",
+"pt": "*Peruttiin* = foi cancelado, sem dizer por quem. *Meidän piti* = tivemos de.",
+"n": 9,
+"score": 14.4,
+"id": "6-flightcancelled",
+"alt": [
+"The flight was late, so we had to wait at the airport.",
+"We cancelled the flight because we found a new way home.",
+"The flight was cancelled, but we got home the same day."
+],
+"po": "O voo foi cancelado, por isso tivemos de procurar outro caminho para casa."
+},
+{
+"lv": 6,
 "ctx": "Tell your partner about the neighbour.",
 "sp": "Naapuri pyys, ettei me pidettäis meteliä kymmenen jälkeen.",
 "wr": "Naapuri pyysi, ettemme pitäisi meteliä kymmenen jälkeen.",
@@ -3667,6 +3997,30 @@
 "score": 14.6,
 "id": "6-itshardformetoexpl",
 "po": "É-me difícil explicar o que quero dizer, mas estou a tentar."
+},
+{
+"lv": 6,
+"ctx": "You returned something weeks ago.",
+"sp": "Mulle luvattiin rahat takas, mut mitään ei oo kuulunu.",
+"wr": "Minulle luvattiin rahat takaisin, mutta mitään ei ole kuulunut.",
+"en": "I was promised my money back, but I haven't heard anything.",
+"gl": [
+"to me",
+"was promised",
+"money (plural)",
+"back",
+"but",
+"anything",
+"not",
+"have",
+"been heard"
+],
+"tp": "s",
+"pt": "*Luvattiin* = prometeram, sem dizer quem. *Mitään ei oo kuulunu* = não houve notícias.",
+"n": 9,
+"score": 14.8,
+"id": "6-promisedmymoneyback",
+"po": "Prometeram devolver-me o dinheiro, mas ainda não me disseram nada."
 },
 {
 "lv": 6,
@@ -3801,6 +4155,31 @@
 "id": "6-t3350571",
 "po": "Há bocadinho estava um tempo ótimo. Como é que de repente está a chover?",
 "src": 3350571
+},
+{
+"lv": 6,
+"ctx": "Someone tells you to hurry.",
+"sp": "Vaik mä lähtisin nyt heti, mä en ehtis siihen junaan.",
+"wr": "Vaikka lähtisin nyt heti, en ehtisi siihen junaan.",
+"en": "Even if I left right now, I wouldn't make that train.",
+"gl": [
+"even if",
+"I",
+"would leave",
+"now",
+"immediately",
+"I",
+"don't (I)",
+"would make it",
+"to that",
+"to the train"
+],
+"tp": "s",
+"pt": "*Vaikka* + condicional = mesmo que. *Ehtiä junaan* = chegar a tempo de apanhar o comboio.",
+"n": 10,
+"score": 15.4,
+"id": "6-evenifileftrightnow",
+"po": "Mesmo que saísse já, não apanhava esse comboio."
 },
 {
 "lv": 6,
@@ -3942,6 +4321,38 @@
 },
 {
 "lv": 6,
+"ctx": "A friend asks about your new lamp.",
+"sp": "Mä tilasin ton netistä, ku kaupassa se ois ollu kaks kertaa kalliimpi.",
+"wr": "Tilasin tuon netistä, koska kaupassa se olisi ollut kaksi kertaa kalliimpi.",
+"en": "I ordered that online, because in the shop it would have been twice as expensive.",
+"gl": [
+"I",
+"ordered",
+"that (object)",
+"from the net",
+"because",
+"at the shop",
+"it",
+"would have",
+"been",
+"two",
+"times",
+"more expensive"
+],
+"tp": "s",
+"pt": "Na fala, *ku* também quer dizer \"porque\". *Ois ollu* = teria sido.",
+"n": 12,
+"score": 16.2,
+"id": "6-orderedthatonline",
+"alt": [
+"I ordered that online, but it was cheaper in the shop.",
+"I bought that in the shop, because online it would have been twice as expensive.",
+"I would have ordered two of those online if they had been cheaper."
+],
+"po": "Encomendei isso na net, porque na loja teria custado o dobro."
+},
+{
+"lv": 6,
 "ctx": "",
 "sp": "Kuus henkee haki työpaikkaa, mut kukaan niistä ei saanu sitä.",
 "wr": "Kuusi henkeä haki työpaikkaa, mutta kukaan heistä ei saanut sitä.",
@@ -3965,6 +4376,34 @@
 "id": "6-t7758604",
 "po": "Seis pessoas candidataram-se ao emprego, mas nenhuma o conseguiu.",
 "src": 7758604
+},
+{
+"lv": 6,
+"ctx": "You paid full price.",
+"sp": "Jos mä oisin tienny, et se on alennuksessa ens viikolla, mä oisin odottanu.",
+"wr": "Jos olisin tiennyt, että se on alennuksessa ensi viikolla, olisin odottanut.",
+"en": "If I'd known it would be on sale next week, I would have waited.",
+"gl": [
+"if",
+"I",
+"would have",
+"known",
+"that",
+"it",
+"is",
+"on sale",
+"next",
+"in the week",
+"I",
+"would have",
+"waited"
+],
+"tp": "s",
+"pt": "Condicional passado nas duas partes: *oisin tienny*, *oisin odottanu*. *Alennuksessa* = em promoção.",
+"n": 13,
+"score": 17.0,
+"id": "6-ifidknownonsale",
+"po": "Se soubesse que ia estar em promoção na próxima semana, tinha esperado."
 },
 {
 "lv": 6,
@@ -4325,541 +4764,631 @@
 "lv": 1,
 "w": "moi",
 "en": "hi",
-"rank": 2057
+"rank": 2057,
+"po": "olá"
 },
 {
 "lv": 1,
 "w": "kiitos",
 "en": "thanks, please",
-"rank": 47
+"rank": 47,
+"po": "obrigado, obrigada, por favor"
 },
 {
 "lv": 1,
 "w": "anteeksi",
 "en": "sorry, excuse me",
-"rank": 71
+"rank": 71,
+"po": "desculpe, com licença"
 },
 {
 "lv": 1,
 "w": "minä",
 "en": "I",
-"rank": 16
+"rank": 16,
+"po": "eu"
 },
 {
 "lv": 1,
 "w": "olla",
 "en": "to be",
-"rank": 29
+"rank": 29,
+"po": "ser, estar"
 },
 {
 "lv": 1,
 "w": "uusi",
 "en": "new",
-"rank": 316
+"rank": 316,
+"po": "novo"
 },
 {
 "lv": 1,
 "w": "täällä",
 "en": "here",
-"rank": 28
+"rank": 28,
+"po": "aqui"
 },
 {
 "lv": 1,
 "w": "hyvä",
 "en": "good",
-"rank": 34
+"rank": 34,
+"po": "bom"
 },
 {
 "lv": 1,
 "w": "vähän",
 "en": "a little",
-"rank": 139
+"rank": 139,
+"po": "um pouco"
 },
 {
 "lv": 1,
 "w": "puhua",
 "en": "to speak",
-"rank": 172
+"rank": 172,
+"po": "falar"
 },
 {
 "lv": 1,
 "w": "ymmärtää",
 "en": "to understand",
-"rank": 861
+"rank": 861,
+"po": "perceber, compreender"
 },
 {
 "lv": 1,
 "w": "tietää",
 "en": "to know",
-"rank": 122
+"rank": 122,
+"po": "saber"
 },
 {
 "lv": 1,
 "w": "yksi",
 "en": "one",
-"rank": 105
+"rank": 105,
+"po": "um"
 },
 {
 "lv": 1,
 "w": "kahvi",
 "en": "coffee",
-"rank": 4418
+"rank": 4418,
+"po": "café"
 },
 {
 "lv": 1,
 "w": "huomenna",
 "en": "tomorrow",
-"rank": 314
+"rank": 314,
+"po": "amanhã"
 },
 {
 "lv": 2,
 "w": "missä",
 "en": "where",
-"rank": 64
+"rank": 64,
+"po": "onde"
 },
 {
 "lv": 2,
 "w": "asua",
 "en": "to live",
-"rank": 1704
+"rank": 1704,
+"po": "viver, morar"
 },
 {
 "lv": 2,
 "w": "maksaa",
 "en": "to cost, to pay",
-"rank": 522
+"rank": 522,
+"po": "custar, pagar"
 },
 {
 "lv": 2,
 "w": "kissa",
 "en": "cat",
-"rank": 2545
+"rank": 2545,
+"po": "gato"
 },
 {
 "lv": 2,
 "w": "kolme",
 "en": "three",
-"rank": 206
+"rank": 206,
+"po": "três"
 },
 {
 "lv": 2,
 "w": "kauppa",
 "en": "shop",
-"rank": 3934
+"rank": 3934,
+"po": "loja"
 },
 {
 "lv": 2,
 "w": "aika",
 "en": "time",
-"rank": 134
+"rank": 134,
+"po": "tempo"
 },
 {
 "lv": 2,
 "w": "mennä",
 "en": "to go",
-"rank": 119
+"rank": 119,
+"po": "ir"
 },
 {
 "lv": 2,
 "w": "kiinni",
 "en": "closed",
-"rank": 189
+"rank": 189,
+"po": "fechado"
 },
 {
 "lv": 2,
 "w": "bussi",
 "en": "bus",
-"rank": 5768
+"rank": 5768,
+"po": "autocarro"
 },
 {
 "lv": 2,
 "w": "voida",
 "en": "can, to be able to",
-"rank": 3102
+"rank": 3102,
+"po": "poder, conseguir"
 },
 {
 "lv": 2,
 "w": "hitaasti",
 "en": "slowly",
-"rank": 1710
+"rank": 1710,
+"po": "devagar"
 },
 {
 "lv": 2,
 "w": "tykätä",
 "en": "to like (everyday)",
-"rank": 11765
+"rank": 11765,
+"po": "gostar (na fala)"
 },
 {
 "lv": 2,
 "w": "paikka",
 "en": "place",
-"rank": 341
+"rank": 341,
+"po": "lugar, sítio"
 },
 {
 "lv": 2,
 "w": "viikonloppu",
 "en": "weekend",
-"rank": 6077
+"rank": 6077,
+"po": "fim de semana"
 },
 {
 "lv": 3,
 "w": "eilen",
 "en": "yesterday",
-"rank": 437
+"rank": 437,
+"po": "ontem"
 },
 {
 "lv": 3,
 "w": "tänään",
 "en": "today",
-"rank": 173
+"rank": 173,
+"po": "hoje"
 },
 {
 "lv": 3,
 "w": "ilta",
 "en": "evening",
-"rank": 1079
+"rank": 1079,
+"po": "noite, serão"
 },
 {
 "lv": 3,
 "w": "sauna",
 "en": "sauna",
-"rank": 39046
+"rank": 39046,
+"po": "sauna"
 },
 {
 "lv": 3,
 "w": "ottaa",
 "en": "to take",
-"rank": 264
+"rank": 264,
+"po": "tomar, levar"
 },
 {
 "lv": 3,
 "w": "auttaa",
 "en": "to help",
-"rank": 164
+"rank": 164,
+"po": "ajudar"
 },
 {
 "lv": 3,
 "w": "ehtiä",
 "en": "to have time",
-"rank": 4916
+"rank": 4916,
+"po": "ter tempo"
 },
 {
 "lv": 3,
 "w": "syödä",
 "en": "to eat",
-"rank": 870
+"rank": 870,
+"po": "comer"
 },
 {
 "lv": 3,
 "w": "aamupala",
 "en": "breakfast",
-"rank": 32127
+"rank": 32127,
+"po": "pequeno-almoço"
 },
 {
 "lv": 3,
 "w": "jälkeen",
 "en": "after",
-"rank": 166
+"rank": 166,
+"po": "depois de"
 },
 {
 "lv": 3,
 "w": "käydä",
 "en": "to visit, to pop in",
-"rank": 623
+"rank": 623,
+"po": "visitar, dar um salto a"
 },
 {
 "lv": 3,
 "w": "muuttaa",
 "en": "to move, to change",
-"rank": 692
+"rank": 692,
+"po": "mudar, mudar de casa"
 },
 {
 "lv": 3,
 "w": "kuukausi",
 "en": "month",
-"rank": 2875
+"rank": 2875,
+"po": "mês"
 },
 {
 "lv": 3,
 "w": "kylmä",
 "en": "cold",
-"rank": 1523
+"rank": 1523,
+"po": "frio"
 },
 {
 "lv": 3,
 "w": "avain",
 "en": "key",
-"rank": 1678
+"rank": 1678,
+"po": "chave"
 },
 {
 "lv": 4,
 "w": "koskaan",
 "en": "ever, never",
-"rank": 120
+"rank": 120,
+"po": "alguma vez, nunca"
 },
 {
 "lv": 4,
 "w": "opiskella",
 "en": "to study",
-"rank": 6579
+"rank": 6579,
+"po": "estudar"
 },
 {
 "lv": 4,
 "w": "vuosi",
 "en": "year",
-"rank": 1039
+"rank": 1039,
+"po": "ano"
 },
 {
 "lv": 4,
 "w": "luulla",
 "en": "to think (wrongly)",
-"rank": 4356
+"rank": 4356,
+"po": "julgar (sem razão)"
 },
 {
 "lv": 4,
 "w": "kokous",
 "en": "meeting",
-"rank": 3435
+"rank": 3435,
+"po": "reunião"
 },
 {
 "lv": 4,
 "w": "alkaa",
 "en": "to begin",
-"rank": 352
+"rank": 352,
+"po": "começar"
 },
 {
 "lv": 4,
 "w": "lähin",
 "en": "nearest",
-"rank": 5907
+"rank": 5907,
+"po": "o mais próximo"
 },
 {
 "lv": 4,
 "w": "apteekki",
 "en": "pharmacy",
-"rank": 27053
+"rank": 27053,
+"po": "farmácia"
 },
 {
 "lv": 4,
 "w": "asunto",
 "en": "flat, home",
-"rank": 3032
+"rank": 3032,
+"po": "apartamento, casa"
 },
 {
 "lv": 4,
 "w": "kallis",
 "en": "expensive",
-"rank": 3898
+"rank": 3898,
+"po": "caro"
 },
 {
 "lv": 4,
 "w": "soittaa",
 "en": "to call, to play music",
-"rank": 387
+"rank": 387,
+"po": "telefonar, tocar (música)"
 },
 {
 "lv": 4,
 "w": "löytää",
 "en": "to find",
-"rank": 403
+"rank": 403,
+"po": "encontrar"
 },
 {
 "lv": 4,
 "w": "lähettää",
 "en": "to send",
-"rank": 1026
+"rank": 1026,
+"po": "enviar, mandar"
 },
 {
 "lv": 4,
 "w": "sähköposti",
 "en": "email",
-"rank": 19850
+"rank": 19850,
+"po": "e-mail"
 },
 {
 "lv": 4,
 "w": "talvi",
 "en": "winter",
-"rank": 9416
+"rank": 9416,
+"po": "inverno"
 },
 {
 "lv": 5,
 "w": "enemmän",
 "en": "more",
-"rank": 222
+"rank": 222,
+"po": "mais"
 },
 {
 "lv": 5,
 "w": "päivä",
 "en": "day",
-"rank": 305
+"rank": 305,
+"po": "dia"
 },
 {
 "lv": 5,
 "w": "kertoa",
 "en": "to tell",
-"rank": 209
+"rank": 209,
+"po": "contar, dizer"
 },
 {
 "lv": 5,
 "w": "valmis",
 "en": "ready, finished",
-"rank": 273
+"rank": 273,
+"po": "pronto, acabado"
 },
 {
 "lv": 5,
 "w": "ennen",
 "en": "before",
-"rank": 93
+"rank": 93,
+"po": "antes de"
 },
 {
 "lv": 5,
 "w": "perjantai",
 "en": "Friday",
-"rank": 6720
+"rank": 6720,
+"po": "sexta-feira"
 },
 {
 "lv": 5,
 "w": "vuokra",
 "en": "rent",
-"rank": 11059
+"rank": 11059,
+"po": "renda"
 },
 {
 "lv": 5,
 "w": "sähkö",
 "en": "electricity",
-"rank": 13392
+"rank": 13392,
+"po": "eletricidade"
 },
 {
 "lv": 5,
 "w": "erikseen",
 "en": "separately",
-"rank": 10017
+"rank": 10017,
+"po": "em separado"
 },
 {
 "lv": 5,
 "w": "varma",
 "en": "sure",
-"rank": 254
+"rank": 254,
+"po": "certo, seguro"
 },
 {
 "lv": 5,
 "w": "siirtää",
 "en": "to move, to postpone",
-"rank": 2274
+"rank": 2274,
+"po": "mudar, adiar"
 },
 {
 "lv": 5,
 "w": "helppo",
 "en": "easy",
-"rank": 1177
+"rank": 1177,
+"po": "fácil"
 },
 {
 "lv": 5,
 "w": "jännittää",
 "en": "to make nervous",
-"rank": 8621
+"rank": 8621,
+"po": "pôr nervoso, estar nervoso"
 },
 {
 "lv": 5,
 "w": "vaikka",
 "en": "although",
-"rank": 178
+"rank": 178,
+"po": "embora"
 },
 {
 "lv": 5,
 "w": "pimeä",
 "en": "dark",
-"rank": 5290
+"rank": 5290,
+"po": "escuro"
 },
 {
 "lv": 6,
 "w": "aikaisemmin",
 "en": "earlier",
-"rank": 1681
+"rank": 1681,
+"po": "mais cedo"
 },
 {
 "lv": 6,
 "w": "juna",
 "en": "train",
-"rank": 3332
+"rank": 3332,
+"po": "comboio"
 },
 {
 "lv": 6,
 "w": "myöhässä",
 "en": "late",
-"rank": 924
+"rank": 924,
+"po": "atrasado"
 },
 {
 "lv": 6,
 "w": "hiljaisuus",
 "en": "silence",
-"rank": 6423
+"rank": 6423,
+"po": "silêncio"
 },
 {
 "lv": 6,
 "w": "selittää",
 "en": "to explain",
-"rank": 857
+"rank": 857,
+"po": "explicar"
 },
 {
 "lv": 6,
 "w": "tarkoittaa",
 "en": "to mean",
-"rank": 380
+"rank": 380,
+"po": "querer dizer, significar"
 },
 {
 "lv": 6,
 "w": "yrittää",
 "en": "to try",
-"rank": 425
+"rank": 425,
+"po": "tentar"
 },
 {
 "lv": 6,
 "w": "naapuri",
 "en": "neighbour",
-"rank": 5904
+"rank": 5904,
+"po": "vizinho"
 },
 {
 "lv": 6,
 "w": "kannattaa",
 "en": "to be worth doing",
-"rank": 1265
+"rank": 1265,
+"po": "valer a pena"
 },
 {
 "lv": 6,
 "w": "julkaista",
 "en": "to publish, to release",
-"rank": 8917
+"rank": 8917,
+"po": "publicar, lançar"
 },
 {
 "lv": 6,
 "w": "huomata",
 "en": "to notice",
-"rank": 4827
+"rank": 4827,
+"po": "reparar em, notar"
 },
 {
 "lv": 6,
 "w": "riippua",
 "en": "to depend",
-"rank": 45772
+"rank": 45772,
+"po": "depender"
 },
 {
 "lv": 6,
 "w": "kesä",
 "en": "summer",
-"rank": 5682
+"rank": 5682,
+"po": "verão"
 },
 {
 "lv": 6,
 "w": "keskustelu",
 "en": "conversation",
-"rank": 3681
+"rank": 3681,
+"po": "conversa"
 },
 {
 "lv": 6,
 "w": "tajuta",
 "en": "to realise",
-"rank": 3748
+"rank": 3748,
+"po": "perceber, dar-se conta"
 }
 ]
 }

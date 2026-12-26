@@ -24,6 +24,8 @@ A Finnish course app made for Henrique. Private use, never published; people he 
 
 Each sentence in `data.json`: `id` (never change it: progress is stored under it), `lv` 1 to 6, `tp` topic, `sp` spoken, `wr` written, `en`, `po` Portuguese translation, `pt` Portuguese note with its Finnish words between `*…*` (shown in mint; `x` in `course.json` works the same), `gl` one gloss per word of `sp` split on spaces, `ctx` situation (may be empty), `alt` three look-alike wrong answers for the placement check, `src` Tatoeba id (CC BY, credited on the card), `n` word count, `score` difficulty for ordering. A new or changed sentence needs new audio.
 
+Each word in `data.json`: `lv`, `w`, `en`, `po` Portuguese, `rank`. Its clip is named by its position, so add at the end.
+
 `course.json`: `gl` word meanings for the conversations; `ch` chapters, each with `i` number, `lv` stop, `t` title, `ctx` scene, `s` sentence ids, `lines` (`w` A is Veera, B is Tiago, whom the learner plays), `q` question (first option is right), `g` grammar (`t`, `x` and rows of spoken, written, Portuguese), `drills` (`q` with `___`, `h` hint, `a` accepted answers, spoken first), `p` sound pairs (word, meaning, word, meaning). Chapter and item numbers are progress ids, so add at the end and never reorder.
 
 The Finnish was written or adapted by an AI and hasn't been checked by a native speaker.
@@ -40,7 +42,7 @@ Progress lives in localStorage and works offline. When signed in, `sync()` sends
 - `ui.out` keeps the worst result per item for the list at the end of a round, and `ui.re` says what Another round repeats (lessons have none).
 - A round he leaves is kept in `localStorage.pohjoiseenRound` (`hold`) and offered on Path and Practise (`carry`). It stays on that phone and isn't synced.
 - Taps within 400 ms of a redraw are ignored during a round, and `play` stops his recording first. Keep the main rating button above the other two: a double tap on Show the answer must not land on it.
-- `after(id, kind, rating)` decides a card's box and due date; both `rate` and the labels under the rating buttons use it. `ui.undo` holds the last rating for one step.
+- `after(id, kind, rating)` decides a card's box and due date; both `rate` and the labels under the rating buttons use it. `ui.undo` holds the last rating for one step. Undoing a first-ever rating leaves its time in `st.gone`, which syncs as a card with `due` 0; `merge` drops such cards.
 - `play` marks its own button as Loading… or Stop through `paint`, so a new sound button only needs `data-play`. `fit` lets the footer scroll away when it takes over a third of the screen.
 - Keyboard: Enter presses the main button but never a rating, Space plays or stops, 1 to 3 choose or rate. Audio errors show in `#oops` with Try again.
 - `curly` turns straight apostrophes in the data into ’ when it loads, so the JSON files keep straight ones.

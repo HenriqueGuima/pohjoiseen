@@ -17,7 +17,7 @@ let now = new Date(2026, 0, 5, 20, 0).getTime();
 const RealDate = Date;
 globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.length ? a : [now])); } static now() { return now; } };
 
-(0, eval)(code + ';globalThis.T={session,rate,answer,check,act,here,L,V,get ui(){return ui},get st(){return st},get D(){return D}}}');
+(0, eval)(code + ';globalThis.T={session,rate,merge,answer,check,act,here,L,V,get ui(){return ui},get st(){return st},get D(){return D}}}');
 
 (async () => {
   await new Promise(r => setTimeout(r, 50));
@@ -99,6 +99,22 @@ globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.lengt
   assert.deepEqual([st.cards[b.id].b, T.ui.q.length], [0, size + 1]);
   T.act.undo();
   assert.deepEqual([st.cards[b.id].b, st.cards[b.id].due, T.ui.i, T.ui.q.length, T.ui.open, T.ui.out[b.id]], [1, 1, at, size, true, undefined]);
+
+  // Undoing a first-ever rating sticks, even when the server or another phone still has it; rating again wins.
+  st.cards = {}; T.act.start();
+  const f = a.id; T.ui.q = [[f, 'say'], [b.id, 'say']]; T.ui.i = 0; T.rate(2);
+  const synced = JSON.parse(JSON.stringify(st.cards)); assert(synced[f]);
+  now += 1000; T.act.undo();
+  assert.equal(st.gone[f], now);
+  T.merge({ cards: synced });
+  assert.equal(st.cards[f], undefined, 'the old rating stays away');
+  const away = { b: 0, t: now, due: 0 };
+  st.cards = synced; delete st.gone; T.merge({ cards: { [f]: away } });
+  assert.equal(st.cards[f], undefined, 'another phone drops it too');
+  now += 1000; const again = { b: 0, t: now, due: now + 1 };
+  T.merge({ cards: { [f]: again } }); T.merge({ cards: { [f]: away } });
+  assert.deepEqual(st.cards[f], again, 'rating it again counts');
+  delete st.gone;
 
   // Level check: one slip in a level is forgiven, two are not.
   const ans = ok => { const [id, o] = T.ui.q[T.ui.i]; T.answer(o ? (ok ? o.indexOf(T.D.s.find(s => s.id === id).en) : 'no') : ok ? 'yes' : 'no'); };
