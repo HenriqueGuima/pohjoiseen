@@ -8,7 +8,7 @@ web
 
 ## Users
 
-Henrique, a Portuguese speaker learning Finnish. The app is made for him; people he invites can have their own account. He practises mostly on an Android phone, usually at home, where he can speak aloud and record himself.
+Henrique, a Portuguese speaker learning Finnish. The app is made for him; other people can have their own account. He practises mostly on an Android phone, usually at home, where he can speak aloud and record himself.
 
 ## Product Purpose
 

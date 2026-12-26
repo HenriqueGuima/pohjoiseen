@@ -44,7 +44,6 @@ $routes = [
     'POST /me/name' => 'me_name',
     'POST /me/password' => 'me_password',
     'POST /me/signout-others' => 'me_signout_others',
-    'POST /me/invites' => 'invite_create',
     'POST /me/delete' => 'me_delete',
     'POST /sync' => 'sync',
     'GET /app/latest' => 'app_latest',

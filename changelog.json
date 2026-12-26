@@ -1,5 +1,11 @@
 [
   {
+    "version": "0.6.2",
+    "notes": [
+      "Creating an account no longer needs an invitation code."
+    ]
+  },
+  {
     "version": "0.6.1",
     "notes": [
       "The app keeps trying to check for updates if your phone is still connecting when you open it."

@@ -1,6 +1,6 @@
 # Pohjoiseen
 
-A Finnish course app made for Henrique. Private use, never published; people he invites can have their own account. He practises mostly on an Android phone.
+A Finnish course app made for Henrique. Private use, never published; other people can have their own account. He practises mostly on an Android phone.
 
 ## Rules from Henrique
 
@@ -50,7 +50,7 @@ Progress lives in localStorage and works offline. When signed in, `sync()` sends
 
 ## Accounts
 
-New accounts need a one-time invitation code from someone signed in (Settings, Invite someone). `admin/set-user` makes the first one. Everything else is in `api/private/account.php`.
+Anyone with the app can create an account, up to 20 new ones a day in all; Henrique dropped invitation codes on 2026-12-26. App updates are only offered when signed in. Everything else is in `api/private/account.php`.
 
 ## Learning path
 

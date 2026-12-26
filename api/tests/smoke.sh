@@ -38,14 +38,11 @@ ok 'apk intact' "$(cmp "$T/apk" "$T/got" && echo same)" same
 ok 'link is signed' "$(code "$A${L}0")" 403
 echo '{"version":"0.3.0","sha256":"00","notes":[]}' > "$D/pending.json"; echo x > "$D/upload.apk"
 ok 'cut-short upload refused' "$(curl -s -H "$H" $A/app/latest | jq -r .latest.version)" 0.2.0
-CODE=$(curl -s -X POST -H "$H" $A/me/invites | jq -r .code); ok 'invite code' "${#CODE}" 14
-su() { code -d "{\"code\":\"$1\",\"username\":\"$2\",\"display_name\":\"Kaveri\",\"password\":\"$3\"}" $A/auth/signup; }
-ok 'signup needs a code' "$(su WRONG kaveri 'another long password')" 403
-ok 'signup short password' "$(su "$CODE" kaveri short)" 400
-ok 'signup name taken' "$(su "$CODE" test 'another long password')" 409
-ok signup "$(su "$(tr A-Z- 'a-z ' <<<"$CODE")" kaveri 'another long password')" 200
+su() { code -d "{\"username\":\"$1\",\"display_name\":\"Kaveri\",\"password\":\"$2\"}" $A/auth/signup; }
+ok 'signup short password' "$(su kaveri short)" 400
+ok 'signup name taken' "$(su test 'another long password')" 409
+ok signup "$(su kaveri 'another long password')" 200
 K="Authorization: Bearer $(jq -r .token "$T/out")"
-ok 'code works once' "$(su "$CODE" kolmas 'another long password')" 403
 ok 'progress is separate' "$(curl -s -H "$K" -d '{}' $A/sync | jq -c .cards)" '{}'
 ok 'new name' "$(curl -s -H "$K" -d '{"display_name":"Uusi"}' $A/me/name | jq -r .display_name)" Uusi
 ok 'password: wrong one' "$(code -H "$K" -d '{"password":"no","new_password":"a third long password"}' $A/me/password)" 403
