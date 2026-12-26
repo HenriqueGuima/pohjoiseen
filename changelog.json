@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.8.0",
+    "notes": [
+      "28 new grammar topics: verbs, cases, adjectives, adverbs, pronouns and linking words.",
+      "Each one starts with a guess, then the rule in Portuguese, then six exercises that come back until they stick."
+    ]
+  },
+  {
     "version": "0.7.0",
     "notes": [
       "New Learn tab: about 400 words in small sets, each with a sentence, and numbers from zero to billions, with prices, the clock and dates.",

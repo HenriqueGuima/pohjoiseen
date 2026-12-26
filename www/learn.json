@@ -1662,5 +1662,2615 @@
 }
 ]
 }
+],
+"g": [
+{
+"i": 13,
+"lv": 1,
+"ch": 1,
+"cat": "verbs",
+"ask": {
+"q": "*Mä puhun, sä puhut.* O que diz a terminação *-t*?",
+"o": [
+"tu",
+"eu",
+"nós"
+]
+},
+"g": {
+"t": "O presente: quem faz?",
+"x": "A terminação diz quem faz: *-n* (eu), *-t* (tu), *-mme* (nós, na escrita). Na fala, \"nós\" usa a forma passiva: *me puhutaan*. E \"eles\" usa a forma de \"ele\": *ne puhuu*.",
+"r": [
+[
+"mä puhun",
+"minä puhun",
+"eu falo"
+],
+[
+"sä puhut",
+"sinä puhut",
+"tu falas"
+],
+[
+"se puhuu",
+"hän puhuu",
+"ele ou ela fala"
+],
+[
+"me puhutaan",
+"me puhumme",
+"nós falamos"
+],
+[
+"te puhutte",
+"te puhutte",
+"vocês falam"
+],
+[
+"ne puhuu",
+"he puhuvat",
+"eles falam"
+]
+]
+},
+"drills": [
+{
+"q": "Mä ___ suomee.",
+"h": "puhua",
+"a": [
+"puhun"
+],
+"en": "I speak Finnish."
+},
+{
+"q": "Missä sä ___?",
+"h": "asua",
+"a": [
+"asut"
+],
+"en": "Where do you live?"
+},
+{
+"q": "Se ___ Helsingissä.",
+"h": "asua",
+"a": [
+"asuu"
+],
+"en": "She lives in Helsinki."
+},
+{
+"q": "Mitä te ___?",
+"h": "sanoa",
+"a": [
+"sanotte"
+],
+"en": "What are you saying?"
+},
+{
+"q": "Me ___ kahvii.",
+"h": "juoda",
+"a": [
+"juodaan",
+"juomme"
+],
+"en": "We drink coffee."
+},
+{
+"q": "Ne ___ paljon.",
+"h": "puhua",
+"a": [
+"puhuu",
+"puhuvat"
+],
+"en": "They talk a lot."
+}
+]
+},
+{
+"i": 14,
+"lv": 1,
+"ch": 2,
+"cat": "verbs",
+"ask": {
+"q": "*Tulla* → *mä tulen*. Como fica *mennä*?",
+"o": [
+"mä menen",
+"mä mennän",
+"mä mennen"
+]
+},
+"g": {
+"t": "Quatro famílias de verbos",
+"x": "O infinitivo mostra o radical. *Puhua* tira o *-a*: *puhu-n*. *Syödä* tira *-dä*: *syö-n*. *Tulla* tira *-la* e ganha *e*: *tule-n*. *Haluta* tira *-ta* e ganha *a*: *halua-n*.",
+"r": [
+[
+"puhua → puhun",
+"puhua → puhun",
+"falar"
+],
+[
+"syödä → syön",
+"syödä → syön",
+"comer"
+],
+[
+"tuun",
+"tulla → tulen",
+"vir"
+],
+[
+"meen",
+"mennä → menen",
+"ir"
+],
+[
+"haluun",
+"haluta → haluan",
+"querer"
+]
+]
+},
+"drills": [
+{
+"q": "Mä ___ leipää.",
+"h": "syödä",
+"a": [
+"syön"
+],
+"en": "I eat bread."
+},
+{
+"q": "Mä ___ teetä.",
+"h": "juoda",
+"a": [
+"juon"
+],
+"en": "I drink tea."
+},
+{
+"q": "Mä ___ huomenna.",
+"h": "tulla",
+"a": [
+"tuun",
+"tulen"
+],
+"en": "I'll come tomorrow."
+},
+{
+"q": "Mä ___ nyt kotiin.",
+"h": "mennä",
+"a": [
+"meen",
+"menen"
+],
+"en": "I'm going home now."
+},
+{
+"q": "Mitä sä ___?",
+"h": "haluta",
+"a": [
+"haluut",
+"haluat"
+],
+"en": "What do you want?"
+},
+{
+"q": "Mä ___ tän työn tänään.",
+"h": "tehdä",
+"a": [
+"teen"
+],
+"en": "I'll do this job today."
+}
+]
+},
+{
+"i": 15,
+"lv": 2,
+"ch": 3,
+"cat": "verbs",
+"ask": {
+"q": "*Mä otan* = eu tomo. Como se diz \"Toma!\"?",
+"o": [
+"Ota!",
+"Otan!",
+"Ottaa!"
+]
+},
+"g": {
+"t": "Pedir e dar ordens",
+"x": "Tira o *-n* da forma do \"eu\" e tens a ordem para uma pessoa: *mä tuun* → *tuu!* Para negar, *älä*: *älä tuu!* Para várias pessoas ou para ser formal, *-kaa/-kää*: *tulkaa!*",
+"r": [
+[
+"tuu!",
+"tule!",
+"vem!"
+],
+[
+"ota!",
+"ota!",
+"toma!"
+],
+[
+"älä mee!",
+"älä mene!",
+"não vás!"
+],
+[
+"tulkaa!",
+"tulkaa!",
+"venham!"
+]
+]
+},
+"drills": [
+{
+"q": "___ hetki!",
+"h": "odottaa",
+"a": [
+"odota"
+],
+"en": "Wait a moment!"
+},
+{
+"q": "___ tänne!",
+"h": "tulla",
+"a": [
+"tuu",
+"tule"
+],
+"en": "Come here!"
+},
+{
+"q": "___ mulle vesi.",
+"h": "antaa",
+"a": [
+"anna"
+],
+"en": "Give me the water."
+},
+{
+"q": "___ huoli!",
+"h": "não",
+"a": [
+"älä"
+],
+"en": "Don't worry!"
+},
+{
+"q": "___ ovi kiinni.",
+"h": "laittaa",
+"a": [
+"laita"
+],
+"en": "Close the door."
+},
+{
+"q": "___ sisään!",
+"h": "tulla, várias pessoas",
+"a": [
+"tulkaa"
+],
+"en": "Come in, all of you!"
+}
+]
+},
+{
+"i": 16,
+"lv": 3,
+"ch": 5,
+"cat": "verbs",
+"ask": {
+"q": "*Mä puhuin* = falei. Como se diz \"não falei\"?",
+"o": [
+"Mä en puhunu.",
+"Mä en puhuin.",
+"Mä ei puhuin."
+]
+},
+"g": {
+"t": "O passado negativo",
+"x": "Para negar no passado, usa-se *en*, *et*, *ei* e o particípio: *mä en puhunut*. Na fala, o *-t* final cai: *mä en puhunu*. Não se usa a terminação do passado.",
+"r": [
+[
+"mä en nukkunu",
+"en nukkunut",
+"não dormi"
+],
+[
+"sä et tullu",
+"et tullut",
+"não vieste"
+],
+[
+"se ei ollu",
+"hän ei ollut",
+"ele não estava"
+],
+[
+"me ei menty",
+"emme menneet",
+"não fomos"
+]
+]
+},
+"drills": [
+{
+"q": "Mä en ___ hyvin.",
+"h": "nukkua",
+"a": [
+"nukkunu",
+"nukkunut"
+],
+"en": "I didn't sleep well."
+},
+{
+"q": "Se ei ___ eilen.",
+"h": "tulla",
+"a": [
+"tullu",
+"tullut"
+],
+"en": "He didn't come yesterday."
+},
+{
+"q": "Mä en ___ kotona.",
+"h": "olla",
+"a": [
+"ollu",
+"ollut"
+],
+"en": "I wasn't at home."
+},
+{
+"q": "Et sä ___ mitään.",
+"h": "sanoa",
+"a": [
+"sanonu",
+"sanonut"
+],
+"en": "You didn't say anything."
+},
+{
+"q": "Mä en ___ sitä.",
+"h": "nähdä",
+"a": [
+"nähny",
+"nähnyt"
+],
+"en": "I didn't see it."
+},
+{
+"q": "Bussi ei ___.",
+"h": "pysähtyä",
+"a": [
+"pysähtyny",
+"pysähtynyt"
+],
+"en": "The bus didn't stop."
+}
+]
+},
+{
+"i": 17,
+"lv": 2,
+"ch": 4,
+"cat": "verbs",
+"ask": {
+"q": "\"Sei nadar.\" Qual é o verbo?",
+"o": [
+"Mä osaan uida.",
+"Mä voin uida.",
+"Mä tiiän uida."
+]
+},
+"g": {
+"t": "Poder, saber, ter licença",
+"x": "O finlandês separa o que nós juntamos: *voida* = ser possível, *osata* = saber fazer, *saada* = ter licença. O segundo verbo fica no infinitivo: *mä osaan uida*.",
+"r": [
+[
+"mä voin auttaa",
+"voin auttaa",
+"posso ajudar"
+],
+[
+"mä osaan uida",
+"osaan uida",
+"sei nadar"
+],
+[
+"saanks mä tulla?",
+"saanko tulla?",
+"posso (deixam-me) vir?"
+],
+[
+"mä haluun nukkuu",
+"haluan nukkua",
+"quero dormir"
+]
+]
+},
+"drills": [
+{
+"q": "Mä ___ puhuu vähän suomee.",
+"h": "osata",
+"a": [
+"osaan"
+],
+"en": "I can speak a little Finnish."
+},
+{
+"q": "___ sä auttaa mua?",
+"h": "voida, pergunta",
+"a": [
+"voitko",
+"voiks"
+],
+"en": "Can you help me?"
+},
+{
+"q": "___ mä istuu tähän?",
+"h": "saada, pergunta",
+"a": [
+"saanks",
+"saanko"
+],
+"en": "May I sit here?"
+},
+{
+"q": "Mä en ___ uida.",
+"h": "osata",
+"a": [
+"osaa"
+],
+"en": "I can't swim."
+},
+{
+"q": "Mä haluun ___ kotiin.",
+"h": "mennä",
+"a": [
+"mennä"
+],
+"en": "I want to go home."
+},
+{
+"q": "Täällä ei ___ tupakoida.",
+"h": "saada",
+"a": [
+"saa"
+],
+"en": "You're not allowed to smoke here."
+}
+]
+},
+{
+"i": 18,
+"lv": 4,
+"ch": 7,
+"cat": "verbs",
+"ask": {
+"q": "*Mä oon nukkumassa.* O que quer dizer?",
+"o": [
+"Estou a dormir.",
+"Vou dormir.",
+"Dormi."
+]
+},
+"g": {
+"t": "Estar a fazer e ir fazer",
+"x": "Com *olla* e *-massa/-mässä* dizes que estás a fazer: *mä oon syömässä*. Com um verbo de movimento, *-maan/-mään*: *mä meen syömään* = vou comer. A origem é *-masta*: *tulin syömästä*.",
+"r": [
+[
+"mä oon syömässä",
+"olen syömässä",
+"estou a comer"
+],
+[
+"mä meen nukkumaan",
+"menen nukkumaan",
+"vou dormir"
+],
+[
+"mä tulin uimasta",
+"tulin uimasta",
+"vim de nadar"
+]
+]
+},
+"drills": [
+{
+"q": "Mä oon ___.",
+"h": "syödä",
+"a": [
+"syömässä"
+],
+"en": "I'm eating."
+},
+{
+"q": "Mä meen ___.",
+"h": "nukkua",
+"a": [
+"nukkumaan"
+],
+"en": "I'm going to bed."
+},
+{
+"q": "Tuutsä ___?",
+"h": "syödä",
+"a": [
+"syömään"
+],
+"en": "Are you coming to eat?"
+},
+{
+"q": "Ne on ___.",
+"h": "uida",
+"a": [
+"uimassa"
+],
+"en": "They're swimming."
+},
+{
+"q": "Mennään ___!",
+"h": "kävellä",
+"a": [
+"kävelemään"
+],
+"en": "Let's go for a walk!"
+},
+{
+"q": "Se on ___ kahvii.",
+"h": "juoda",
+"a": [
+"juomassa"
+],
+"en": "She's drinking coffee."
+}
+]
+},
+{
+"i": 19,
+"lv": 5,
+"ch": 9,
+"cat": "verbs",
+"ask": {
+"q": "*Me syötiin pizzaa.* O que quer dizer?",
+"o": [
+"Comemos piza.",
+"Comemos piza agora.",
+"Vamos comer piza."
+]
+},
+"g": {
+"t": "A passiva no passado",
+"x": "Quando não interessa quem fez, usa-se *-ttiin* ou *-tiin*: *tehtiin* = foi feito, fizeram. Na fala, é também o \"nós\" do passado: *me syötiin* = nós comemos.",
+"r": [
+[
+"me mentiin",
+"menimme",
+"fomos"
+],
+[
+"me syötiin",
+"söimme",
+"comemos"
+],
+[
+"talo rakennettiin",
+"talo rakennettiin",
+"a casa foi construída"
+],
+[
+"mut kutsuttiin",
+"minut kutsuttiin",
+"fui convidado"
+]
+]
+},
+"drills": [
+{
+"q": "Me ___ leffaan.",
+"h": "mennä",
+"a": [
+"mentiin",
+"menimme"
+],
+"en": "We went to the cinema."
+},
+{
+"q": "Me ___ kotona.",
+"h": "olla",
+"a": [
+"oltiin",
+"olimme"
+],
+"en": "We were at home."
+},
+{
+"q": "Tää talo ___ viime vuonna.",
+"h": "rakentaa",
+"a": [
+"rakennettiin"
+],
+"en": "This house was built last year."
+},
+{
+"q": "Mitä sulle ___?",
+"h": "sanoa",
+"a": [
+"sanottiin"
+],
+"en": "What were you told?"
+},
+{
+"q": "Me ___ siitä eilen.",
+"h": "puhua",
+"a": [
+"puhuttiin",
+"puhuimme"
+],
+"en": "We talked about it yesterday."
+},
+{
+"q": "Kokous ___.",
+"h": "perua",
+"a": [
+"peruttiin"
+],
+"en": "The meeting was cancelled."
+}
+]
+},
+{
+"i": 20,
+"lv": 6,
+"ch": 11,
+"cat": "verbs",
+"ask": {
+"q": "*Mä oisin tullu, jos…* O que quer dizer?",
+"o": [
+"Teria vindo, se…",
+"Venho, se…",
+"Vim, porque…"
+]
+},
+"g": {
+"t": "Se tivesse sabido…",
+"x": "O condicional passado é *oisin* (escrito *olisin*) mais o particípio: *mä oisin tullu* = teria vindo. Usa-se nas duas partes da frase com *jos*.",
+"r": [
+[
+"mä oisin tullu",
+"olisin tullut",
+"teria vindo"
+],
+[
+"sä oisit voinu",
+"olisit voinut",
+"terias podido"
+],
+[
+"se ei ois auttanu",
+"se ei olisi auttanut",
+"não teria ajudado"
+]
+]
+},
+"drills": [
+{
+"q": "Mä ___ tullu, jos mä oisin ehtiny.",
+"h": "olla, condicional",
+"a": [
+"oisin",
+"olisin"
+],
+"en": "I would have come if I'd had time."
+},
+{
+"q": "Sä oisit ___ soittaa.",
+"h": "voida",
+"a": [
+"voinu",
+"voinut"
+],
+"en": "You could have called."
+},
+{
+"q": "Jos mä oisin ___, mä oisin auttanu.",
+"h": "tietää",
+"a": [
+"tienny",
+"tiennyt"
+],
+"en": "If I had known, I would have helped."
+},
+{
+"q": "Se ei ois ___ mitään.",
+"h": "muuttaa",
+"a": [
+"muuttanu",
+"muuttanut"
+],
+"en": "It wouldn't have changed anything."
+},
+{
+"q": "Me ___ odotettu sua.",
+"h": "olla, condicional",
+"a": [
+"oltais",
+"olisimme"
+],
+"en": "We would have waited for you."
+},
+{
+"q": "Mitä sä oisit ___?",
+"h": "tehdä",
+"a": [
+"tehny",
+"tehnyt"
+],
+"en": "What would you have done?"
+}
+]
+},
+{
+"i": 21,
+"lv": 2,
+"ch": 3,
+"cat": "nouns",
+"ask": {
+"q": "*Kauppa* → *kaupassa*. Como fica *lakki* com *-ssa*?",
+"o": [
+"lakissa",
+"lakkissa",
+"laissa"
+]
+},
+"g": {
+"t": "As consoantes que mudam",
+"x": "Quando a sílaba fecha, *kk*, *pp* e *tt* ficam simples: *kauppa* → *kaupassa*. As simples enfraquecem: *katu* → *kadulla*, *leipä* → *leivän*, *jalka* → *jalan*.",
+"r": [
+[
+"kaupassa",
+"kauppa → kaupassa",
+"na loja"
+],
+[
+"kadulla",
+"katu → kadulla",
+"na rua"
+],
+[
+"pöydällä",
+"pöytä → pöydällä",
+"em cima da mesa"
+],
+[
+"leivän",
+"leipä → leivän",
+"o pão (objeto)"
+]
+]
+},
+"drills": [
+{
+"q": "Mä oon ___.",
+"h": "kauppa, em",
+"a": [
+"kaupassa"
+],
+"en": "I'm in the shop."
+},
+{
+"q": "Avaimet on ___.",
+"h": "pöytä, em cima",
+"a": [
+"pöydällä"
+],
+"en": "The keys are on the table."
+},
+{
+"q": "Mä asun tällä ___.",
+"h": "katu, em",
+"a": [
+"kadulla"
+],
+"en": "I live on this street."
+},
+{
+"q": "Mä maksan ___.",
+"h": "kortti, com",
+"a": [
+"kortilla"
+],
+"en": "I'll pay by card."
+},
+{
+"q": "Mä ostin ___.",
+"h": "takki, objeto",
+"a": [
+"takin"
+],
+"en": "I bought a coat."
+},
+{
+"q": "Se on ___ töissä.",
+"h": "pankki, em",
+"a": [
+"pankissa"
+],
+"en": "She works at a bank."
+}
+]
+},
+{
+"i": 22,
+"lv": 2,
+"ch": 4,
+"cat": "nouns",
+"ask": {
+"q": "*Talo* → *talot*. Como fica *kauppa* no plural?",
+"o": [
+"kaupat",
+"kauppat",
+"kauppa"
+]
+},
+"g": {
+"t": "O plural",
+"x": "O plural do sujeito é *-t*, com a mesma mudança de consoantes: *kenkä* → *kengät*. Coisas em par ou conjunto estão sempre no plural: *housut*, *silmälasit*.",
+"r": [
+[
+"talot",
+"talot",
+"as casas"
+],
+[
+"avaimet",
+"avaimet",
+"as chaves"
+],
+[
+"lapset",
+"lapset",
+"as crianças"
+],
+[
+"kengät",
+"kengät",
+"os sapatos"
+]
+]
+},
+"drills": [
+{
+"q": "Missä mun ___ on?",
+"h": "avain",
+"a": [
+"avaimet"
+],
+"en": "Where are my keys?"
+},
+{
+"q": "___ nukkuu jo.",
+"h": "lapsi",
+"a": [
+"lapset"
+],
+"en": "The children are already asleep."
+},
+{
+"q": "Ota ___ pois.",
+"h": "kenkä",
+"a": [
+"kengät"
+],
+"en": "Take your shoes off."
+},
+{
+"q": "___ on kiinni sunnuntaina.",
+"h": "kauppa",
+"a": [
+"kaupat"
+],
+"en": "The shops are closed on Sunday."
+},
+{
+"q": "Nää ___ on kalliita.",
+"h": "talo",
+"a": [
+"talot"
+],
+"en": "These houses are expensive."
+},
+{
+"q": "Pese ___!",
+"h": "käsi",
+"a": [
+"kädet"
+],
+"en": "Wash your hands!"
+}
+]
+},
+{
+"i": 23,
+"lv": 4,
+"ch": 8,
+"cat": "nouns",
+"ask": {
+"q": "*Kirja* → *paljon kirjoja*. O que é *kirjoja*?",
+"o": [
+"livros (vários, sem dizer quais)",
+"os livros",
+"do livro"
+]
+},
+"g": {
+"t": "O partitivo no plural",
+"x": "\"Alguns\", \"muitos\" e a negativa com várias coisas pedem *-ja/-jä*, *-ia/-iä* ou *-ita/-itä*: *paljon ystäviä*. Na fala, *-ia* soa muitas vezes *-ii*: *kavereita*, *kirjoja*, *lapsii*.",
+"r": [
+[
+"kirjoja",
+"kirjoja",
+"(alguns) livros"
+],
+[
+"ystäviä",
+"ystäviä",
+"(alguns) amigos"
+],
+[
+"lapsii",
+"lapsia",
+"(algumas) crianças"
+],
+[
+"omenoita",
+"omenoita",
+"(algumas) maçãs"
+]
+]
+},
+"drills": [
+{
+"q": "Mulla on paljon ___.",
+"h": "ystävä",
+"a": [
+"ystäviä"
+],
+"en": "I have a lot of friends."
+},
+{
+"q": "Mä luen paljon ___.",
+"h": "kirja",
+"a": [
+"kirjoja"
+],
+"en": "I read a lot of books."
+},
+{
+"q": "Onks teillä ___?",
+"h": "lapsi",
+"a": [
+"lapsii",
+"lapsia"
+],
+"en": "Do you have children?"
+},
+{
+"q": "Ostatko ___?",
+"h": "omena",
+"a": [
+"omenoita"
+],
+"en": "Will you buy some apples?"
+},
+{
+"q": "Mulla ei oo ___.",
+"h": "kysymys",
+"a": [
+"kysymyksiä"
+],
+"en": "I don't have any questions."
+},
+{
+"q": "Mä tein paljon ___.",
+"h": "virhe",
+"a": [
+"virheitä"
+],
+"en": "I made a lot of mistakes."
+}
+]
+},
+{
+"i": 24,
+"lv": 3,
+"ch": 6,
+"cat": "nouns",
+"ask": {
+"q": "\"Gosto de café.\" Como se diz?",
+"o": [
+"Mä tykkään kahvista.",
+"Mä tykkään kahvi.",
+"Mä tykkään kahviin."
+]
+},
+"g": {
+"t": "O verbo escolhe a terminação",
+"x": "Em vez de \"de\", \"com\" ou \"a\", o verbo pede uma terminação: *tykätä* + *-sta*, *puhua* + *-sta*, *rakastaa* + partitivo, *kysyä* + *-lta*, *luottaa* + *-hen/-Vn*.",
+"r": [
+[
+"tykkään susta",
+"pidän sinusta",
+"gosto de ti"
+],
+[
+"puhun työstä",
+"puhun työstä",
+"falo do trabalho"
+],
+[
+"kysy multa",
+"kysy minulta",
+"pergunta-me"
+],
+[
+"pelkään koiria",
+"pelkään koiria",
+"tenho medo de cães"
+]
+]
+},
+"drills": [
+{
+"q": "Mä tykkään ___.",
+"h": "sauna",
+"a": [
+"saunasta"
+],
+"en": "I like the sauna."
+},
+{
+"q": "Mistä te puhutte? Me puhutaan ___.",
+"h": "työ",
+"a": [
+"työstä"
+],
+"en": "What are you talking about? We're talking about work."
+},
+{
+"q": "Mä rakastan ___.",
+"h": "sinä",
+"a": [
+"sua",
+"sinua"
+],
+"en": "I love you."
+},
+{
+"q": "Kysy ___.",
+"h": "hän ou se",
+"a": [
+"siltä",
+"häneltä"
+],
+"en": "Ask her."
+},
+{
+"q": "Mä odotan ___.",
+"h": "bussi",
+"a": [
+"bussii",
+"bussia"
+],
+"en": "I'm waiting for the bus."
+},
+{
+"q": "Mä soitan ___.",
+"h": "äiti",
+"a": [
+"äidille"
+],
+"en": "I'm calling Mum."
+}
+]
+},
+{
+"i": 25,
+"lv": 2,
+"ch": 3,
+"cat": "nouns",
+"ask": {
+"q": "\"Três gatos.\" Como se diz?",
+"o": [
+"kolme kissaa",
+"kolme kissat",
+"kolme kissa"
+]
+},
+"g": {
+"t": "Depois de um número",
+"x": "A partir de dois, o nome fica no partitivo singular, não no plural: *kaks kahvii*, *viis euroo*. O verbo também fica no singular: *täällä on kolme miestä*.",
+"r": [
+[
+"yks kahvi",
+"yksi kahvi",
+"um café"
+],
+[
+"kaks kahvii",
+"kaksi kahvia",
+"dois cafés"
+],
+[
+"viis euroo",
+"viisi euroa",
+"cinco euros"
+],
+[
+"kolme lasta",
+"kolme lasta",
+"três filhos"
+]
+]
+},
+"drills": [
+{
+"q": "Kaks ___, kiitos.",
+"h": "kahvi",
+"a": [
+"kahvii",
+"kahvia"
+],
+"en": "Two coffees, please."
+},
+{
+"q": "Mulla on kolme ___.",
+"h": "kissa",
+"a": [
+"kissaa"
+],
+"en": "I have three cats."
+},
+{
+"q": "Se maksaa kymmenen ___.",
+"h": "euro",
+"a": [
+"euroo",
+"euroa"
+],
+"en": "It costs ten euros."
+},
+{
+"q": "Me ollaan täällä viis ___.",
+"h": "päivä",
+"a": [
+"päivää"
+],
+"en": "We're here for five days."
+},
+{
+"q": "Niillä on kaks ___.",
+"h": "lapsi",
+"a": [
+"lasta"
+],
+"en": "They have two children."
+},
+{
+"q": "Yks ___ enää.",
+"h": "minuutti",
+"a": [
+"minuutti"
+],
+"en": "Just one more minute."
+}
+]
+},
+{
+"i": 26,
+"lv": 1,
+"ch": 2,
+"cat": "nouns",
+"ask": {
+"q": "*Mun auto* na escrita é *autoni*. O que é *autosi*?",
+"o": [
+"o teu carro",
+"o meu carro",
+"o carro dele"
+]
+},
+"g": {
+"t": "Meu, teu, dele",
+"x": "Na fala, basta pôr *mun*, *sun*, *sen* antes do nome, que não muda: *mun talo*. Na escrita, o nome ganha um sufixo: *taloni*, *talosi*, *hänen talonsa*.",
+"r": [
+[
+"mun nimi",
+"nimeni",
+"o meu nome"
+],
+[
+"sun nimi",
+"nimesi",
+"o teu nome"
+],
+[
+"sen nimi",
+"hänen nimensä",
+"o nome dele"
+],
+[
+"meidän talo",
+"talomme",
+"a nossa casa"
+]
+]
+},
+"drills": [
+{
+"q": "___ nimi on Tiago.",
+"h": "minä",
+"a": [
+"mun",
+"minun"
+],
+"en": "My name is Tiago."
+},
+{
+"q": "Mikä ___ puhelinnumero on?",
+"h": "sinä",
+"a": [
+"sun",
+"sinun"
+],
+"en": "What's your phone number?"
+},
+{
+"q": "Tää on ___ auto.",
+"h": "me",
+"a": [
+"meidän"
+],
+"en": "This is our car."
+},
+{
+"q": "Onks tää ___ takki?",
+"h": "te",
+"a": [
+"teidän"
+],
+"en": "Is this your coat (several people)?"
+},
+{
+"q": "___ äiti on opettaja.",
+"h": "hän ou se",
+"a": [
+"sen",
+"hänen"
+],
+"en": "His mother is a teacher."
+},
+{
+"q": "Missä ___ avaimet on?",
+"h": "minä",
+"a": [
+"mun",
+"minun"
+],
+"en": "Where are my keys?"
+}
+]
+},
+{
+"i": 27,
+"lv": 5,
+"ch": 10,
+"cat": "nouns",
+"ask": {
+"q": "*Talossa* = na casa. O que é *taloissa*?",
+"o": [
+"nas casas",
+"da casa",
+"para as casas"
+]
+},
+"g": {
+"t": "Em casas, de lojas: o plural com casos",
+"x": "No plural, entra um *-i-* antes da terminação: *talossa* → *taloissa*, *kaupasta* → *kaupoista*. Um *-a* no fim da palavra passa muitas vezes a *-o-*: *kaupoissa*.",
+"r": [
+[
+"kaupoissa",
+"kaupoissa",
+"nas lojas"
+],
+[
+"lapsille",
+"lapsille",
+"para as crianças"
+],
+[
+"ystävien kanssa",
+"ystävien kanssa",
+"com os amigos"
+],
+[
+"häissä",
+"häissä",
+"num casamento"
+]
+]
+},
+"drills": [
+{
+"q": "Suomalaisissa ___ on sauna.",
+"h": "talo, em",
+"a": [
+"taloissa"
+],
+"en": "There's a sauna in Finnish houses."
+},
+{
+"q": "Tää on ___.",
+"h": "lapsi, para",
+"a": [
+"lapsille"
+],
+"en": "This is for children."
+},
+{
+"q": "Mä puhuin ___ kanssa.",
+"h": "naapuri, com",
+"a": [
+"naapureiden",
+"naapurien"
+],
+"en": "I talked with the neighbours."
+},
+{
+"q": "Se on kaikissa ___.",
+"h": "kauppa, em",
+"a": [
+"kaupoissa"
+],
+"en": "It's in all the shops."
+},
+{
+"q": "Mä sain kirjeen ___.",
+"h": "ystävä, de",
+"a": [
+"ystäviltä"
+],
+"en": "I got a letter from friends."
+},
+{
+"q": "Me käytiin monissa ___.",
+"h": "maa, em",
+"a": [
+"maissa"
+],
+"en": "We visited many countries."
+}
+]
+},
+{
+"i": 28,
+"lv": 3,
+"ch": 5,
+"cat": "adjectives",
+"ask": {
+"q": "*Iso talo* → \"na casa grande\". Como se diz?",
+"o": [
+"isossa talossa",
+"iso talossa",
+"isossa talo"
+]
+},
+"g": {
+"t": "O adjetivo acompanha o nome",
+"x": "O adjetivo leva a mesma terminação do nome: *isossa talossa*, *isosta talosta*. É como \"casa grande / casas grandes\", mas em todos os casos.",
+"r": [
+[
+"iso talo",
+"iso talo",
+"uma casa grande"
+],
+[
+"isossa talossa",
+"isossa talossa",
+"na casa grande"
+],
+[
+"isoon taloon",
+"isoon taloon",
+"para a casa grande"
+],
+[
+"uudet kengät",
+"uudet kengät",
+"sapatos novos"
+]
+]
+},
+"drills": [
+{
+"q": "Me asutaan ___ talossa.",
+"h": "iso",
+"a": [
+"isossa"
+],
+"en": "We live in a big house."
+},
+{
+"q": "Mä ostin ___ auton.",
+"h": "uusi",
+"a": [
+"uuden"
+],
+"en": "I bought a new car."
+},
+{
+"q": "___ vuotta!",
+"h": "hyvä",
+"a": [
+"hyvää"
+],
+"en": "Happy New Year!"
+},
+{
+"q": "Mulla on ___ kengät.",
+"h": "uusi",
+"a": [
+"uudet"
+],
+"en": "I have new shoes."
+},
+{
+"q": "Se asuu ___ kaupungissa.",
+"h": "pieni",
+"a": [
+"pienessä"
+],
+"en": "She lives in a small town."
+},
+{
+"q": "Mä juon ___ kahvii.",
+"h": "musta",
+"a": [
+"mustaa"
+],
+"en": "I drink black coffee."
+}
+]
+},
+{
+"i": 29,
+"lv": 3,
+"ch": 6,
+"cat": "adjectives",
+"ask": {
+"q": "*Iso* → *isompi*. O que quer dizer *halvempi*?",
+"o": [
+"mais barato",
+"barato",
+"o mais barato"
+]
+},
+"g": {
+"t": "Mais do que: o comparativo",
+"x": "Junta *-mpi*: *iso* → *isompi*. \"Do que\" é *ku* (escrito *kuin*). Um *-a* final em palavras de duas sílabas passa a *-e*: *vanha* → *vanhempi*. Irregular: *hyvä* → *parempi*.",
+"r": [
+[
+"isompi",
+"isompi",
+"maior"
+],
+[
+"halvempi",
+"halvempi",
+"mais barato"
+],
+[
+"parempi",
+"parempi",
+"melhor"
+],
+[
+"kylmempi ku eilen",
+"kylmempi kuin eilen",
+"mais frio do que ontem"
+]
+]
+},
+"drills": [
+{
+"q": "Tää on ___ ku toi.",
+"h": "iso",
+"a": [
+"isompi"
+],
+"en": "This is bigger than that."
+},
+{
+"q": "Bussi on ___ ku juna.",
+"h": "halpa",
+"a": [
+"halvempi"
+],
+"en": "The bus is cheaper than the train."
+},
+{
+"q": "Tänään on ___ ku eilen.",
+"h": "kylmä",
+"a": [
+"kylmempi"
+],
+"en": "It's colder today than yesterday."
+},
+{
+"q": "Tää on ___.",
+"h": "hyvä",
+"a": [
+"parempi"
+],
+"en": "This is better."
+},
+{
+"q": "Mun veli on ___ ku mä.",
+"h": "vanha",
+"a": [
+"vanhempi"
+],
+"en": "My brother is older than me."
+},
+{
+"q": "Juna on ___.",
+"h": "nopea",
+"a": [
+"nopeempi",
+"nopeampi"
+],
+"en": "The train is faster."
+}
+]
+},
+{
+"i": 30,
+"lv": 4,
+"ch": 7,
+"cat": "adjectives",
+"ask": {
+"q": "*Parempi* = melhor. O que é *paras*?",
+"o": [
+"o melhor",
+"bom",
+"pior"
+]
+},
+"g": {
+"t": "O mais de todos: o superlativo",
+"x": "Junta *-in*: *iso* → *isoin*, *halpa* → *halvin*. Irregular: *hyvä* → *paras*. \"Dos meus\" ou \"de todos\" vem antes, no genitivo: *kaikkien paras*.",
+"r": [
+[
+"isoin",
+"isoin",
+"o maior"
+],
+[
+"halvin",
+"halvin",
+"o mais barato"
+],
+[
+"paras",
+"paras",
+"o melhor"
+],
+[
+"tärkein",
+"tärkein",
+"o mais importante"
+]
+]
+},
+"drills": [
+{
+"q": "Tää on ___ lippu.",
+"h": "halpa",
+"a": [
+"halvin"
+],
+"en": "This is the cheapest ticket."
+},
+{
+"q": "Sä oot ___!",
+"h": "hyvä",
+"a": [
+"paras"
+],
+"en": "You're the best!"
+},
+{
+"q": "Mikä on Suomen ___ kaupunki?",
+"h": "iso",
+"a": [
+"isoin",
+"suurin"
+],
+"en": "What's the biggest city in Finland?"
+},
+{
+"q": "Mikä on ___ reitti?",
+"h": "nopea",
+"a": [
+"nopein"
+],
+"en": "What's the fastest route?"
+},
+{
+"q": "Se on mun ___ ystävä.",
+"h": "vanha",
+"a": [
+"vanhin"
+],
+"en": "He's my oldest friend."
+},
+{
+"q": "Tammikuu on ___ kuukausi.",
+"h": "kylmä",
+"a": [
+"kylmin"
+],
+"en": "January is the coldest month."
+}
+]
+},
+{
+"i": 31,
+"lv": 3,
+"ch": 5,
+"cat": "adverbs",
+"ask": {
+"q": "*Helppo* → *helposti*. O que quer dizer?",
+"o": [
+"facilmente",
+"fácil",
+"mais fácil"
+]
+},
+"g": {
+"t": "Depressa, bem: advérbios de modo",
+"x": "O nosso \"-mente\" é *-sti*: *nopea* → *nopeasti* (na fala *nopeesti*). Irregular: *hyvä* → *hyvin*. No comparativo, *-mmin*: *nopeammin*, *paremmin*.",
+"r": [
+[
+"nopeesti",
+"nopeasti",
+"depressa"
+],
+[
+"hitaasti",
+"hitaasti",
+"devagar"
+],
+[
+"hyvin",
+"hyvin",
+"bem"
+],
+[
+"paremmin",
+"paremmin",
+"melhor (modo)"
+]
+]
+},
+"drills": [
+{
+"q": "Sä puhut ___.",
+"h": "hyvä",
+"a": [
+"hyvin"
+],
+"en": "You speak well."
+},
+{
+"q": "Puhu ___, kiitos.",
+"h": "hidas",
+"a": [
+"hitaasti"
+],
+"en": "Speak slowly, please."
+},
+{
+"q": "Se juoksee ___.",
+"h": "nopea",
+"a": [
+"nopeesti",
+"nopeasti"
+],
+"en": "He runs fast."
+},
+{
+"q": "Mä ymmärrän ___.",
+"h": "huono",
+"a": [
+"huonosti"
+],
+"en": "I understand badly."
+},
+{
+"q": "Mä nukuin ___ ku eilen.",
+"h": "hyvä, mais",
+"a": [
+"paremmin"
+],
+"en": "I slept better than yesterday."
+},
+{
+"q": "Se löytyi ___.",
+"h": "helppo",
+"a": [
+"helposti"
+],
+"en": "It was easy to find."
+}
+]
+},
+{
+"i": 32,
+"lv": 4,
+"ch": 7,
+"cat": "adverbs",
+"ask": {
+"q": "*Maanantaina* = na segunda. O que é *maanantaisin*?",
+"o": [
+"todas as segundas",
+"na próxima segunda",
+"na segunda passada"
+]
+},
+"g": {
+"t": "Quando? As terminações do tempo",
+"x": "Cada tempo tem a sua terminação: dias com *-na* (*maanantaina*), partes do dia e estações com *-lla* (*aamulla*, *kesällä*), meses com *-ssa* (*toukokuussa*). Sempre à segunda: *maanantaisin*.",
+"r": [
+[
+"perjantaina",
+"perjantaina",
+"na sexta"
+],
+[
+"perjantaisin",
+"perjantaisin",
+"às sextas"
+],
+[
+"aamulla",
+"aamulla",
+"de manhã"
+],
+[
+"toukokuussa",
+"toukokuussa",
+"em maio"
+],
+[
+"viime viikolla",
+"viime viikolla",
+"na semana passada"
+]
+]
+},
+"drills": [
+{
+"q": "Nähdään ___!",
+"h": "perjantai",
+"a": [
+"perjantaina"
+],
+"en": "See you on Friday!"
+},
+{
+"q": "Mä herään aikasin ___.",
+"h": "aamu",
+"a": [
+"aamulla"
+],
+"en": "I wake up early in the morning."
+},
+{
+"q": "Me mennään mökille ___.",
+"h": "kesä",
+"a": [
+"kesällä"
+],
+"en": "We go to the cottage in summer."
+},
+{
+"q": "Mun synttärit on ___.",
+"h": "toukokuu",
+"a": [
+"toukokuussa"
+],
+"en": "My birthday is in May."
+},
+{
+"q": "Mä käyn salilla ___.",
+"h": "tiistai, sempre",
+"a": [
+"tiistaisin"
+],
+"en": "I go to the gym on Tuesdays."
+},
+{
+"q": "Mä muutin tänne viime ___.",
+"h": "vuosi",
+"a": [
+"vuonna"
+],
+"en": "I moved here last year."
+}
+]
+},
+{
+"i": 33,
+"lv": 2,
+"ch": 4,
+"cat": "adverbs",
+"ask": {
+"q": "*Mä oon täällä.* Como se diz \"Vem cá\"?",
+"o": [
+"Tuu tänne!",
+"Tuu täällä!",
+"Tuu täältä!"
+]
+},
+"g": {
+"t": "Aqui, aí, ali",
+"x": "Três distâncias, e cada uma muda com o movimento. Aqui: *täällä* (estar), *tänne* (para), *täältä* (de). Ali à vista: *tuolla*, *tonne*. Lá, de que se falou: *siellä*, *sinne*, *sieltä*.",
+"r": [
+[
+"täällä",
+"täällä",
+"aqui"
+],
+[
+"tänne",
+"tänne",
+"para cá"
+],
+[
+"siellä",
+"siellä",
+"lá"
+],
+[
+"sinne",
+"sinne",
+"para lá"
+],
+[
+"tuolla",
+"tuolla",
+"ali (à vista)"
+]
+]
+},
+"drills": [
+{
+"q": "Mä oon ___.",
+"h": "aqui",
+"a": [
+"täällä"
+],
+"en": "I'm here."
+},
+{
+"q": "Tuu ___!",
+"h": "para cá",
+"a": [
+"tänne"
+],
+"en": "Come here!"
+},
+{
+"q": "Mä meen ___ huomenna.",
+"h": "para lá",
+"a": [
+"sinne"
+],
+"en": "I'm going there tomorrow."
+},
+{
+"q": "Millasta ___ on?",
+"h": "lá",
+"a": [
+"siellä"
+],
+"en": "What's it like there?"
+},
+{
+"q": "Mä tuun just ___.",
+"h": "de lá",
+"a": [
+"sieltä"
+],
+"en": "I've just come from there."
+},
+{
+"q": "Vessa on ___.",
+"h": "ali, à vista",
+"a": [
+"tuolla"
+],
+"en": "The toilet is over there."
+}
+]
+},
+{
+"i": 34,
+"lv": 1,
+"ch": 1,
+"cat": "pronouns",
+"ask": {
+"q": "Apontas para uma casa ao longe. Que palavra usas?",
+"o": [
+"toi",
+"tää",
+"se"
+]
+},
+"g": {
+"t": "Este, aquele, esse",
+"x": "*Tää* é o que está perto, *toi* o que está à vista, e *se* aquilo de que já se falou. Na fala, *se* serve também para pessoas. No plural: *nää*, *noi*, *ne*.",
+"r": [
+[
+"tää",
+"tämä",
+"este, isto"
+],
+[
+"toi",
+"tuo",
+"aquele, aquilo"
+],
+[
+"se",
+"se",
+"esse, isso"
+],
+[
+"nää",
+"nämä",
+"estes"
+],
+[
+"noi",
+"nuo",
+"aqueles"
+],
+[
+"ne",
+"ne",
+"esses, eles"
+]
+]
+},
+"drills": [
+{
+"q": "Mikä ___ on?",
+"h": "este",
+"a": [
+"tää",
+"tämä"
+],
+"en": "What is this?"
+},
+{
+"q": "Kuka ___ on?",
+"h": "aquele",
+"a": [
+"toi",
+"tuo"
+],
+"en": "Who is that over there?"
+},
+{
+"q": "Onks ___ kallis?",
+"h": "isso, já falado",
+"a": [
+"se"
+],
+"en": "Is it expensive?"
+},
+{
+"q": "___ on mun avaimet.",
+"h": "estes",
+"a": [
+"nää",
+"nämä"
+],
+"en": "These are my keys."
+},
+{
+"q": "Kenen ___ on?",
+"h": "aqueles",
+"a": [
+"noi",
+"nuo"
+],
+"en": "Whose are those over there?"
+},
+{
+"q": "___ on hyvä idea.",
+"h": "isso, já falado",
+"a": [
+"se"
+],
+"en": "That's a good idea."
+}
+]
+},
+{
+"i": 35,
+"lv": 4,
+"ch": 8,
+"cat": "pronouns",
+"ask": {
+"q": "\"Não vi nada.\" Como se diz?",
+"o": [
+"Mä en nähny mitään.",
+"Mä näin mitään.",
+"Mä en nähny jotain."
+]
+},
+"g": {
+"t": "Alguém, ninguém, tudo",
+"x": "Na afirmativa, *joku* (alguém) e *jotain* (alguma coisa). Com negativa, *kukaan* (ninguém) e *mitään* (nada): há sempre um *ei* na frase. *Kaikki* = tudo ou todos.",
+"r": [
+[
+"joku",
+"joku",
+"alguém"
+],
+[
+"jotain",
+"jotain",
+"alguma coisa"
+],
+[
+"ei kukaan",
+"ei kukaan",
+"ninguém"
+],
+[
+"ei mitään",
+"ei mitään",
+"nada"
+],
+[
+"kaikki",
+"kaikki",
+"tudo, todos"
+]
+]
+},
+"drills": [
+{
+"q": "___ soitti sulle.",
+"h": "alguém",
+"a": [
+"joku"
+],
+"en": "Somebody called you."
+},
+{
+"q": "Haluutsä ___ juotavaa?",
+"h": "alguma coisa",
+"a": [
+"jotain"
+],
+"en": "Would you like something to drink?"
+},
+{
+"q": "Mä en nähny ___.",
+"h": "nada",
+"a": [
+"mitään"
+],
+"en": "I didn't see anything."
+},
+{
+"q": "Siellä ei ollu ___.",
+"h": "ninguém",
+"a": [
+"ketään"
+],
+"en": "There was nobody there."
+},
+{
+"q": "Kiitos, siinä ___.",
+"h": "tudo",
+"a": [
+"kaikki"
+],
+"en": "Thanks, that's all."
+},
+{
+"q": "___ ei tiedä.",
+"h": "ninguém",
+"a": [
+"kukaan"
+],
+"en": "Nobody knows."
+}
+]
+},
+{
+"i": 36,
+"lv": 5,
+"ch": 9,
+"cat": "pronouns",
+"ask": {
+"q": "*Talo, jossa mä asun.* O que quer dizer *jossa*?",
+"o": [
+"em que",
+"que",
+"de que"
+]
+},
+"g": {
+"t": "O que, a quem: joka e mikä",
+"x": "*Joka* liga a uma pessoa ou coisa e muda de caso: *talo, jossa mä asun*. *Mikä* refere-se a *se*, *kaikki* ou à frase inteira: *se, mitä mä sanoin*.",
+"r": [
+[
+"mies, joka soitti",
+"mies, joka soitti",
+"o homem que ligou"
+],
+[
+"talo, jossa asun",
+"talo, jossa asun",
+"a casa em que moro"
+],
+[
+"kirja, jonka ostin",
+"kirja, jonka ostin",
+"o livro que comprei"
+],
+[
+"se, mitä sanoin",
+"se, mitä sanoin",
+"aquilo que disse"
+]
+]
+},
+"drills": [
+{
+"q": "Kuka on toi nainen, ___ puhuu?",
+"h": "joka",
+"a": [
+"joka"
+],
+"en": "Who's that woman who's talking?"
+},
+{
+"q": "Tää on talo, ___ mä asun.",
+"h": "joka, em",
+"a": [
+"jossa"
+],
+"en": "This is the house I live in."
+},
+{
+"q": "Missä on se kirja, ___ mä ostin?",
+"h": "joka, objeto",
+"a": [
+"jonka"
+],
+"en": "Where's the book I bought?"
+},
+{
+"q": "Muistatsä, ___ mä sanoin?",
+"h": "mikä",
+"a": [
+"mitä"
+],
+"en": "Do you remember what I said?"
+},
+{
+"q": "Tos on se kaveri, ___ mä kerroin.",
+"h": "joka, de",
+"a": [
+"josta"
+],
+"en": "There's the friend I told you about."
+},
+{
+"q": "Nää on ihmisii, ___ asuu täällä.",
+"h": "joka, plural",
+"a": [
+"jotka"
+],
+"en": "These are people who live here."
+}
+]
+},
+{
+"i": 37,
+"lv": 5,
+"ch": 10,
+"cat": "linking",
+"ask": {
+"q": "\"Vou, embora esteja cansado.\" Que palavra liga as frases?",
+"o": [
+"vaikka",
+"koska",
+"jos"
+]
+},
+"g": {
+"t": "Ligar frases",
+"x": "*Koska* dá a razão, *jos* a condição, *ku* (escrito *kun*) o momento, *vaikka* o contraste e *et* (escrito *että*) introduz o que se diz ou pensa. Antes delas há sempre vírgula.",
+"r": [
+[
+"koska",
+"koska",
+"porque"
+],
+[
+"jos",
+"jos",
+"se"
+],
+[
+"ku",
+"kun",
+"quando"
+],
+[
+"vaikka",
+"vaikka",
+"embora"
+],
+[
+"et",
+"että",
+"que"
+]
+]
+},
+"drills": [
+{
+"q": "Mä jään kotiin, ___ mä oon kipee.",
+"h": "porque",
+"a": [
+"koska",
+"ku"
+],
+"en": "I'm staying at home because I'm ill."
+},
+{
+"q": "___ sataa, me jäädään sisälle.",
+"h": "se",
+"a": [
+"jos"
+],
+"en": "If it rains, we'll stay inside."
+},
+{
+"q": "Soita, ___ sä oot perillä.",
+"h": "quando",
+"a": [
+"ku",
+"kun"
+],
+"en": "Call when you've arrived."
+},
+{
+"q": "Mä tulin, ___ mä olin väsyny.",
+"h": "embora",
+"a": [
+"vaikka"
+],
+"en": "I came although I was tired."
+},
+{
+"q": "Mä luulen, ___ se on kotona.",
+"h": "que",
+"a": [
+"et",
+"että"
+],
+"en": "I think that he's at home."
+},
+{
+"q": "Tuutko sä ___ jäätkö sä tänne?",
+"h": "ou, numa escolha",
+"a": [
+"vai"
+],
+"en": "Are you coming or staying here?"
+}
+]
+},
+{
+"i": 38,
+"lv": 6,
+"ch": 12,
+"cat": "linking",
+"ask": {
+"q": "\"Eu também!\" Como se diz?",
+"o": [
+"Mäkin!",
+"Mäkään!",
+"Mä kin!"
+]
+},
+"g": {
+"t": "Também, nem sequer: -kin e -kaan",
+"x": "*-kin* cola-se à palavra e quer dizer \"também\" ou \"até\": *mäkin* = eu também. Na negativa usa-se *-kaan/-kään*: *en mäkään* = nem eu. Muda-se de sítio conforme o que se quer destacar.",
+"r": [
+[
+"mäkin",
+"minäkin",
+"eu também"
+],
+[
+"en mäkään",
+"en minäkään",
+"nem eu"
+],
+[
+"tänäänkin",
+"tänäänkin",
+"hoje também"
+],
+[
+"ei sekään auta",
+"ei sekään auta",
+"isso também não ajuda"
+]
+]
+},
+"drills": [
+{
+"q": "___ haluun kahvii.",
+"h": "minä, também",
+"a": [
+"mäkin",
+"minäkin"
+],
+"en": "I want coffee too."
+},
+{
+"q": "En ___ tiedä.",
+"h": "minä, também não",
+"a": [
+"mäkään",
+"minäkään"
+],
+"en": "I don't know either."
+},
+{
+"q": "Tuutko ___?",
+"h": "sinä, também",
+"a": [
+"säkin",
+"sinäkin"
+],
+"en": "Are you coming too?"
+},
+{
+"q": "___ sataa.",
+"h": "tänään, também",
+"a": [
+"tänäänkin"
+],
+"en": "It's raining today too."
+},
+{
+"q": "___ tiesi sen.",
+"h": "lapsi, até",
+"a": [
+"lapsikin"
+],
+"en": "Even a child knew that."
+},
+{
+"q": "Se ei tullu ___.",
+"h": "eilen, também não",
+"a": [
+"eilenkään"
+],
+"en": "He didn't come yesterday either."
+}
+]
+},
+{
+"i": 39,
+"lv": 6,
+"ch": 11,
+"cat": "linking",
+"ask": {
+"q": "\"Não sei se ele vem.\" Como se diz?",
+"o": [
+"En tiiä, tuleeks se.",
+"En tiiä, jos se tulee.",
+"En tiiä, et se tulee."
+]
+},
+"g": {
+"t": "Não sei se…: perguntas dentro da frase",
+"x": "O nosso \"se\" das perguntas indiretas é *-ko/-kö* no verbo: *en tiiä, tuleeks se* (escrito *tuleeko hän*). Com *missä*, *mitä* ou *kuka*, só se muda a ordem: *tiiätsä, missä se on?*",
+"r": [
+[
+"en tiiä, tuleeks se",
+"en tiedä, tuleeko hän",
+"não sei se ele vem"
+],
+[
+"kysy, onks se auki",
+"kysy, onko se auki",
+"pergunta se está aberto"
+],
+[
+"tiiätsä, missä se on?",
+"tiedätkö, missä se on?",
+"sabes onde está?"
+]
+]
+},
+"drills": [
+{
+"q": "En tiiä, ___ se kotona.",
+"h": "olla, pergunta",
+"a": [
+"onks",
+"onko"
+],
+"en": "I don't know if she's at home."
+},
+{
+"q": "Kysy, ___ se huomenna.",
+"h": "tulla, pergunta",
+"a": [
+"tuleeks",
+"tuleeko"
+],
+"en": "Ask if he's coming tomorrow."
+},
+{
+"q": "Tiiätsä, ___ tää maksaa?",
+"h": "quanto",
+"a": [
+"paljonko",
+"paljon"
+],
+"en": "Do you know how much this costs?"
+},
+{
+"q": "En muista, ___ mä laitoin avaimet.",
+"h": "onde (para)",
+"a": [
+"mihin",
+"minne"
+],
+"en": "I don't remember where I put the keys."
+},
+{
+"q": "Mietin, ___ mä lähtee.",
+"h": "pitää, condicional, pergunta",
+"a": [
+"pitäiskö",
+"pitäisikö"
+],
+"en": "I'm wondering whether I should leave."
+},
+{
+"q": "Kerro, ___ se sanoi.",
+"h": "o que",
+"a": [
+"mitä"
+],
+"en": "Tell me what he said."
+}
+]
+},
+{
+"i": 40,
+"lv": 4,
+"ch": 8,
+"cat": "linking",
+"ask": {
+"q": "\"Depois do trabalho.\" Como se diz?",
+"o": [
+"töiden jälkeen",
+"jälkeen töiden",
+"ennen töitä"
+]
+},
+"g": {
+"t": "Com, depois, ao lado: posposições",
+"x": "As nossas preposições vêm muitas vezes depois do nome, que fica no genitivo: *sun kanssa*, *töiden jälkeen*, *talon vieressä*. Duas que vêm antes: *ennen* e *ilman*, com partitivo.",
+"r": [
+[
+"mun kanssa",
+"minun kanssani",
+"comigo"
+],
+[
+"töiden jälkeen",
+"töiden jälkeen",
+"depois do trabalho"
+],
+[
+"pöydän alla",
+"pöydän alla",
+"debaixo da mesa"
+],
+[
+"kaupan vieressä",
+"kaupan vieressä",
+"ao lado da loja"
+],
+[
+"ilman maitoo",
+"ilman maitoa",
+"sem leite"
+]
+]
+},
+"drills": [
+{
+"q": "Tuutsä mun ___?",
+"h": "com",
+"a": [
+"kanssa",
+"kaa"
+],
+"en": "Are you coming with me?"
+},
+{
+"q": "Nähdään töiden ___.",
+"h": "depois",
+"a": [
+"jälkeen"
+],
+"en": "See you after work."
+},
+{
+"q": "Kissa on pöydän ___.",
+"h": "debaixo",
+"a": [
+"alla"
+],
+"en": "The cat is under the table."
+},
+{
+"q": "Kahvi ___ maitoo, kiitos.",
+"h": "sem",
+"a": [
+"ilman"
+],
+"en": "Coffee without milk, please."
+},
+{
+"q": "Pankki on kaupan ___.",
+"h": "ao lado",
+"a": [
+"vieressä"
+],
+"en": "The bank is next to the shop."
+},
+{
+"q": "Syö jotain ___ kokousta.",
+"h": "antes",
+"a": [
+"ennen"
+],
+"en": "Eat something before the meeting."
+}
+]
+}
 ]
 }

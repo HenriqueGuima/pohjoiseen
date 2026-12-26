@@ -53,8 +53,9 @@ def clips():
             if x["wr"] != x["sp"]:
                 p["n"].append((f"n-{s['id']}-{i}-w", x["wr"], (x["wr"], num), 1))
     p["d"], p["g"], p["p"] = [], [], []
+    course += json.loads((WWW / "learn.json").read_text(encoding="utf-8")).get("g", [])  # grammar topics: only drills
     for c in course:
-        for n, l in enumerate(c["lines"]):
+        for n, l in enumerate(c.get("lines", [])):
             who = 1 if l["w"] == "A" else 2
             p["d"].append((f"d{c['i']}-{n}-s", l["sp"], l["wr"], who))
             if l["wr"] != l["sp"]:
@@ -62,7 +63,7 @@ def clips():
         for n, g in enumerate(c["drills"]):
             full = lambda a: (lambda t: t[0].upper() + t[1:])(g["q"].replace("___", a))
             p["g"].append((f"g{c['i']}-{n}", full(g["a"][0]), full(g["a"][-1]), 1))
-        for n, r in enumerate(c["p"]["r"]):
+        for n, r in enumerate(c["p"]["r"] if "p" in c else []):
             p["p"] += [(f"p{c['i']}-{n}-a", r[0], r[0], 1), (f"p{c['i']}-{n}-b", r[2], r[2], 1)]
     return p
 

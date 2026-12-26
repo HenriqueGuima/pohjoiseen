@@ -17,7 +17,7 @@ let now = new Date(2026, 0, 5, 20, 0).getTime();
 const RealDate = Date;
 globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.length ? a : [now])); } static now() { return now; } };
 
-(0, eval)(code + ';globalThis.T={session,rate,settle,merge,answer,check,act,here,L,V,study,dueNow,lessons,sameNumber,goal,get SETS(){return SETS},get C(){return C},byId,get ui(){return ui},get st(){return st},get D(){return D}}}');
+(0, eval)(code + ';globalThis.T={session,rate,settle,merge,answer,check,act,here,L,V,study,grammar,dueNow,get GT(){return GT},lessons,sameNumber,goal,get SETS(){return SETS},get C(){return C},byId,get ui(){return ui},get st(){return st},get D(){return D}}}');
 
 (async () => {
   await new Promise(r => setTimeout(r, 50));
@@ -152,6 +152,14 @@ globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.lengt
     else assert(T.sameNumber(x, x.d), id); }); });
   assert(T.sameNumber({ d: '2:30' }, '14.30') && T.sameNumber({ d: '3,50 €' }, '3.50') && !T.sameNumber({ d: '2:30' }, '3:30'));
   assert(T.C.every(c => T.lessons(c).some(l => l.set)), 'every chapter opens a set');
+  // Grammar: guess, rule, then six exercises; later rounds skip the first two.
+  st.cards = {}; T.grammar(16);
+  assert.deepEqual(T.ui.q.map(q => q[1]), ['guess', 'rule', ...Array(6).fill('drill')]);
+  T.act.skip(); T.act.skip(); right(); assert.equal(st.cards['g16-0'].b, 0);
+  T.grammar(16); assert.equal(T.ui.q.length, 6);
+  assert.deepEqual(T.GT.map(c => c.i), T.GT.map((_, i) => i + 1));
+  T.GT.forEach(c => { assert(c.cat && c.drills.length === 6 && T.C[(c.ch || c.i) - 1].lv === c.lv, c.g.t); assert(c.g.x.split('*').length % 2, c.g.t);
+    c.drills.forEach(d => assert(d.q.split('___').length === 2 && d.a.length && d.en, d.q)); });
   st.cards = {}; st.days = {};
 
   // Level check: one slip in a level is forgiven, two are not.

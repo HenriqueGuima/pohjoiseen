@@ -26,7 +26,7 @@ Each sentence in `data.json`: `id` (never change it: progress is stored under it
 
 Each word in `data.json`: `lv`, `w`, `en`, `po` Portuguese, and `x`, an example (`sp`, `wr`, `en`, `po`) with the word between `*…*` in `sp` and `wr`; the learner fills in that form. Its clips and progress id (`v-<position>`) follow its position, so add at the end.
 
-`learn.json`: `v` word sets (`id`, `lv`, `ch` chapter that opens it, `t` title, `w` word positions) and `n` number sets (the same, `x` Portuguese note, `i` items: `d` digits, `sp`, `wr`, and `en`/`po` when digits aren't enough). Progress ids are `n-<set>-<position>`, so add at the end here too.
+`learn.json`: `v` word sets (`id`, `lv`, `ch` chapter that opens it, `t` title, `w` word positions) and `n` number sets (the same, `x` Portuguese note, `i` items: `d` digits, `sp`, `wr`, and `en`/`po` when digits aren't enough). Progress ids are `n-<set>-<position>`, so add at the end here too. `g` holds grammar topics 13 and up, shaped like the ones in `course.json` plus `cat` (heading), `ch` (chapter that opens it) and `ask` (the guess before the rule, first option right). `GT` is all of them, 1 to 12 included.
 
 `course.json`: `gl` word meanings for the conversations; `ch` chapters, each with `i` number, `lv` stop, `t` title, `ctx` scene, `s` sentence ids, `lines` (`w` A is Veera, B is Tiago, whom the learner plays), `q` question (first option is right), `g` grammar (`t`, `x` and rows of spoken, written, Portuguese), `drills` (`q` with `___`, `h` hint, `a` accepted answers, spoken first), `p` sound pairs (word, meaning, word, meaning). Chapter and item numbers are progress ids, so add at the end and never reorder.
 
