@@ -1,5 +1,11 @@
 [
   {
+    "version": "0.6.0",
+    "notes": [
+      "The Finnish words stand out in the Portuguese notes."
+    ]
+  },
+  {
     "version": "0.5.0",
     "notes": [
       "Settings says whether you have the newest version, and why if it couldn’t check."

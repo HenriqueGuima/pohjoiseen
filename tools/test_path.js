@@ -24,6 +24,8 @@ globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.lengt
   const T = globalThis.T, ids = () => T.ui.q.map(q => q[1] + ' ' + q[0]);
   const run = r => { while (T.ui.i < T.ui.q.length) T.ui.q[T.ui.i][1] === 'meet' ? T.act.next() : T.rate(r); };
 
+  assert(T.D.s.every(s => s.pt.split('*').length % 2), 'every * in a note is closed');
+
   T.act.begin();
   const first = T.ui.q[0][0];
   assert.equal(T.ui.q.length, 8, 'four new sentences, met and then said');

@@ -12,7 +12,7 @@
 "know"
 ],
 "tp": "f",
-"pt": "A negação é um verbo: en, et, ei. O verbo principal perde a terminação.",
+"pt": "A negação é um verbo: *en*, *et*, *ei*. O verbo principal perde a terminação.",
 "n": 3,
 "score": 4.5,
 "id": "1-idontknow",
@@ -29,7 +29,7 @@
 "is heard: a fixed greeting"
 ],
 "tp": "f",
-"pt": "Literalmente \"o que se ouve?\". Responde-se com \"ihan hyvää\" ou \"hyvää\".",
+"pt": "Literalmente \"o que se ouve?\". Responde-se com \"*ihan hyvää*\" ou \"*hyvää*\".",
 "n": 2,
 "score": 5.4,
 "id": "1-howareyou",
@@ -47,7 +47,7 @@
 "ready"
 ],
 "tp": "w",
-"pt": "Valmis = pronto, acabado.",
+"pt": "*Valmis* = pronto, acabado.",
 "n": 3,
 "score": 5.4,
 "id": "1-t797122",
@@ -82,7 +82,7 @@
 "go"
 ],
 "tp": "s",
-"pt": "Mennä: minä menen, na fala mä meen.",
+"pt": "*Mennä*: *minä menen*, na fala *mä meen*.",
 "n": 2,
 "score": 5.7,
 "id": "1-t3365268",
@@ -102,7 +102,7 @@
 "good"
 ],
 "tp": "w",
-"pt": "Ei ole encurta para ei oo na fala.",
+"pt": "*Ei ole* encurta para *ei oo* na fala.",
 "n": 4,
 "score": 6.0,
 "id": "1-t8132468",
@@ -121,7 +121,7 @@
 "hunger"
 ],
 "tp": "f",
-"pt": "Mulla on + nome, tal como \"tenho fome\".",
+"pt": "*Mulla on* + nome, tal como \"tenho fome\".",
 "n": 3,
 "score": 6.2,
 "id": "1-t3374803",
@@ -140,7 +140,7 @@
 "mean"
 ],
 "tp": "f",
-"pt": "Na fala, o i de tarkoittaa costuma cair.",
+"pt": "Na fala, o *i* de *tarkoittaa* costuma cair.",
 "n": 3,
 "score": 6.2,
 "id": "1-t3408347",
@@ -159,7 +159,7 @@
 "here"
 ],
 "tp": "h",
-"pt": "Täällä = aqui (onde estou). Tänne = para aqui.",
+"pt": "*Täällä* = aqui (onde estou). *Tänne* = para aqui.",
 "n": 3,
 "score": 6.7,
 "id": "1-t1609431",
@@ -179,7 +179,7 @@
 "is"
 ],
 "tp": "h",
-"pt": "Mun huone na fala, huoneeni na escrita.",
+"pt": "*Mun huone* na fala, *huoneeni* na escrita.",
 "n": 4,
 "score": 6.8,
 "id": "1-t9859951",
@@ -198,7 +198,7 @@
 "airport"
 ],
 "tp": "s",
-"pt": "Lento (voo) + kenttä (campo).",
+"pt": "*Lento* (voo) + *kenttä* (campo).",
 "n": 3,
 "score": 6.9,
 "id": "1-t1345952",
@@ -235,7 +235,7 @@
 "passport"
 ],
 "tp": "h",
-"pt": "Na fala usa-se \"mun passi\". Na escrita, o \"meu\" é o sufixo -ni: passini.",
+"pt": "Na fala usa-se \"*mun passi*\". Na escrita, o \"meu\" é o sufixo *-ni*: *passini*.",
 "n": 4,
 "score": 7.1,
 "id": "1-heresmypassport",
@@ -271,7 +271,7 @@
 "makes tired"
 ],
 "tp": "f",
-"pt": "Sensações: a pessoa vai no partitivo (mua) e o verbo na 3.ª pessoa.",
+"pt": "Sensações: a pessoa vai no partitivo (*mua*) e o verbo na 3.ª pessoa.",
 "n": 2,
 "score": 7.2,
 "id": "1-t3374608",
@@ -289,7 +289,7 @@
 "trip (partitive)"
 ],
 "tp": "f",
-"pt": "Os votos vão no partitivo: hyvää matkaa, hyvää yötä.",
+"pt": "Os votos vão no partitivo: *hyvää matkaa*, *hyvää yötä*.",
 "n": 2,
 "score": 7.3,
 "id": "1-t1160191",
@@ -309,7 +309,7 @@
 "is"
 ],
 "tp": "f",
-"pt": "Synttärit é a forma informal, sempre no plural.",
+"pt": "*Synttärit* é a forma informal, sempre no plural.",
 "n": 4,
 "score": 7.4,
 "id": "1-t3214467",
@@ -329,7 +329,7 @@
 "key"
 ],
 "tp": "h",
-"pt": "Sun = teu. Na escrita junta-se o sufixo -si.",
+"pt": "*Sun* = teu. Na escrita junta-se o sufixo *-si*.",
 "n": 4,
 "score": 7.5,
 "id": "1-t6602616",
@@ -348,7 +348,7 @@
 "from Portugal (-sta = from)"
 ],
 "tp": "f",
-"pt": "-sta indica origem, \"de dentro de\": Portugalista = de Portugal.",
+"pt": "*-sta* indica origem, \"de dentro de\": *Portugalista* = de Portugal.",
 "n": 3,
 "score": 7.6,
 "id": "1-imfromportugal",
@@ -367,7 +367,7 @@
 "time"
 ],
 "tp": "h",
-"pt": "Não existe verbo \"ter\": diz-se \"em mim está\". Mulla on = tenho.",
+"pt": "Não existe verbo \"ter\": diz-se \"em mim está\". *Mulla on* = tenho.",
 "n": 4,
 "score": 7.7,
 "id": "1-ihaveanappointment",
@@ -389,7 +389,7 @@
 "slip-up"
 ],
 "tp": "w",
-"pt": "Moka é calão leve para \"asneira, deslize\".",
+"pt": "*Moka* é calão leve para \"asneira, deslize\".",
 "n": 2,
 "score": 7.7,
 "id": "1-t7775948",
@@ -407,7 +407,7 @@
 "makes thirsty"
 ],
 "tp": "f",
-"pt": "Igual a mua väsyttää: \"algo me dá sede\".",
+"pt": "Igual a *mua väsyttää*: \"algo me dá sede\".",
 "n": 2,
 "score": 7.8,
 "id": "1-t3762666",
@@ -425,7 +425,7 @@
 "likewise"
 ],
 "tp": "f",
-"pt": "\"Samoin\" devolve o desejo: \"igualmente\". Serve para quase tudo.",
+"pt": "\"*Samoin*\" devolve o desejo: \"igualmente\". Serve para quase tudo.",
 "n": 2,
 "score": 7.9,
 "id": "1-thanksyoutoo",
@@ -444,7 +444,7 @@
 "understand"
 ],
 "tp": "s",
-"pt": "\"Mä en ymmärrä\": o en já diz \"eu não\", por isso o mä é opcional.",
+"pt": "\"*Mä en ymmärrä*\": o *en* já diz \"eu não\", por isso o *mä* é opcional.",
 "n": 4,
 "score": 7.9,
 "id": "1-sorryidontundersta",
@@ -468,7 +468,7 @@
 "happy"
 ],
 "tp": "f",
-"pt": "Onnellinen = feliz. Os adjetivos em -nen são muito comuns.",
+"pt": "*Onnellinen* = feliz. Os adjetivos em *-nen* são muito comuns.",
 "n": 4,
 "score": 7.9,
 "id": "1-t6139388",
@@ -487,7 +487,7 @@
 "thanks"
 ],
 "tp": "f",
-"pt": "\"Hyvää\" está no partitivo, porque responde a \"mitä?\".",
+"pt": "\"*Hyvää*\" está no partitivo, porque responde a \"*mitä*?\".",
 "n": 3,
 "score": 8.4,
 "id": "1-imfinethanks",
@@ -506,7 +506,7 @@
 "visiting"
 ],
 "tp": "h",
-"pt": "Olla + -massa/-mässä = estar a fazer algo.",
+"pt": "*Olla* + *-massa/-mässä* = estar a fazer algo.",
 "n": 4,
 "score": 8.9,
 "id": "1-t4186350",
@@ -524,7 +524,7 @@
 "thanks"
 ],
 "tp": "s",
-"pt": "Basta o nome + kiitos para pedir algo.",
+"pt": "Basta o nome + *kiitos* para pedir algo.",
 "n": 2,
 "score": 9.0,
 "id": "1-t2550951",
@@ -544,7 +544,7 @@
 "Finnish (partitive)"
 ],
 "tp": "f",
-"pt": "As línguas que se falam vão no partitivo: suomi → suomea, na fala suomee.",
+"pt": "As línguas que se falam vão no partitivo: *suomi* → *suomea*, na fala *suomee*.",
 "n": 4,
 "score": 9.4,
 "id": "1-ispeakalittlefinni",
@@ -567,7 +567,7 @@
 "please, thanks"
 ],
 "tp": "s",
-"pt": "Em finlandês não há \"por favor\". \"Kiitos\" no fim faz esse papel.",
+"pt": "Em finlandês não há \"por favor\". \"*Kiitos*\" no fim faz esse papel.",
 "n": 3,
 "score": 9.4,
 "id": "1-onecoffeeplease",
@@ -587,7 +587,7 @@
 "here"
 ],
 "tp": "w",
-"pt": "\"Mä oon\" é a forma falada de \"minä olen\" (eu sou/estou).",
+"pt": "\"*Mä oon*\" é a forma falada de \"*minä olen*\" (eu sou/estou).",
 "n": 5,
 "score": 9.6,
 "id": "1-hiimnewhere",
@@ -610,7 +610,7 @@
 "thanks"
 ],
 "tp": "s",
-"pt": "Yksi → yks, tal como kaksi → kaks.",
+"pt": "*Yksi* → *yks*, tal como *kaksi* → *kaks*.",
 "n": 3,
 "score": 10.0,
 "id": "1-t3412700",
@@ -630,7 +630,7 @@
 "do"
 ],
 "tp": "f",
-"pt": "Haluat → haluut. As vogais juntam-se na fala.",
+"pt": "*Haluat* → *haluut*. As vogais juntam-se na fala.",
 "n": 4,
 "score": 6.3,
 "id": "2-t3584464",
@@ -649,7 +649,7 @@
 "live"
 ],
 "tp": "f",
-"pt": "-ssa/-ssä = dentro de, em. Missä = em quê, onde.",
+"pt": "*-ssa/-ssä* = dentro de, em. *Missä* = em quê, onde.",
 "n": 3,
 "score": 7.4,
 "id": "2-wheredoyoulive",
@@ -687,7 +687,7 @@
 "costs"
 ],
 "tp": "s",
-"pt": "Na fala, \"paljonko\" perde o -ko: \"paljon tää maksaa?\".",
+"pt": "Na fala, \"*paljonko*\" perde o *-ko*: \"*paljon tää maksaa*?\".",
 "n": 3,
 "score": 7.6,
 "id": "2-howmuchdoesthiscos",
@@ -705,7 +705,7 @@
 "outside"
 ],
 "tp": "f",
-"pt": "O d desaparece muitas vezes na fala: odotan → ootan.",
+"pt": "O *d* desaparece muitas vezes na fala: *odotan* → *ootan*.",
 "n": 3,
 "score": 7.8,
 "id": "2-t5001458",
@@ -725,7 +725,7 @@
 "at the weekend (-na = on, at)"
 ],
 "tp": "w",
-"pt": "-na/-nä marca o momento: viikonloppuna = no fim de semana.",
+"pt": "*-na/-nä* marca o momento: *viikonloppuna* = no fim de semana.",
 "n": 4,
 "score": 7.9,
 "id": "2-whatareyoudoingatt",
@@ -744,7 +744,7 @@
 "cats (partitive after a number)"
 ],
 "tp": "f",
-"pt": "Depois de um número (exceto um), o nome fica no partitivo singular: kolme kissaa.",
+"pt": "Depois de um número (exceto um), o nome fica no partitivo singular: *kolme kissaa*.",
 "n": 4,
 "score": 8.0,
 "id": "2-ihavethreecats",
@@ -761,7 +761,7 @@
 "to swim"
 ],
 "tp": "f",
-"pt": "Ir fazer algo: verbo + -maan/-mään.",
+"pt": "Ir fazer algo: verbo + *-maan/-mään*.",
 "n": 2,
 "score": 8.0,
 "id": "2-t3748020",
@@ -780,7 +780,7 @@
 "job (whole object)"
 ],
 "tp": "w",
-"pt": "Tarvitsen → tarviin na fala.",
+"pt": "*Tarvitsen* → *tarviin* na fala.",
 "n": 3,
 "score": 8.1,
 "id": "2-t6093699",
@@ -800,7 +800,7 @@
 "empty"
 ],
 "tp": "s",
-"pt": "Vesi (água) + pullo (garrafa).",
+"pt": "*Vesi* (água) + *pullo* (garrafa).",
 "n": 4,
 "score": 8.3,
 "id": "2-t10351131",
@@ -820,7 +820,7 @@
 "place"
 ],
 "tp": "f",
-"pt": "\"Tykätä\" pede sempre -sta: gosta-se \"de\" algo, como em português.",
+"pt": "\"*Tykätä*\" pede sempre *-sta*: gosta-se \"de\" algo, como em português.",
 "n": 4,
 "score": 8.5,
 "id": "2-ilikethisplace",
@@ -839,7 +839,7 @@
 "went"
 ],
 "tp": "f",
-"pt": "Meni é o passado de mennä: \"como foi?\".",
+"pt": "*Meni* é o passado de *mennä*: \"como foi?\".",
 "n": 4,
 "score": 8.5,
 "id": "2-t4416864",
@@ -860,7 +860,7 @@
 "good"
 ],
 "tp": "f",
-"pt": "Comida avaliada pelo sabor: hyvää, no partitivo.",
+"pt": "Comida avaliada pelo sabor: *hyvää*, no partitivo.",
 "n": 5,
 "score": 8.5,
 "id": "2-t6667941",
@@ -881,7 +881,7 @@
 "comfortable"
 ],
 "tp": "h",
-"pt": "Mukava = confortável, mas também \"simpático\".",
+"pt": "*Mukava* = confortável, mas também \"simpático\".",
 "n": 5,
 "score": 8.6,
 "id": "2-t5603638",
@@ -901,7 +901,7 @@
 "coffee (partitive)"
 ],
 "tp": "s",
-"pt": "Saisinko...? é a forma educada de pedir.",
+"pt": "*Saisinko*...? é a forma educada de pedir.",
 "n": 4,
 "score": 8.7,
 "id": "2-t1224164",
@@ -920,7 +920,7 @@
 "oat milk (partitive)"
 ],
 "tp": "s",
-"pt": "-ko/-kö faz a pergunta. Na fala vira -ks: onko → onks.",
+"pt": "*-ko/-kö* faz a pergunta. Na fala vira *-ks*: *onko* → *onks*.",
 "n": 3,
 "score": 8.8,
 "id": "2-doyouhaveoatmilk",
@@ -938,7 +938,7 @@
 "dance"
 ],
 "tp": "f",
-"pt": "Tykätä aceita o infinitivo. Pitää pede nome + -sta.",
+"pt": "*Tykätä* aceita o infinitivo. *Pitää* pede nome + *-sta*.",
 "n": 3,
 "score": 8.8,
 "id": "2-t6629243",
@@ -957,7 +957,7 @@
 "more slowly"
 ],
 "tp": "f",
-"pt": "Voitko sä → voitsä. O pronome cola-se ao verbo na fala.",
+"pt": "*Voitko sä* → *voitsä*. O pronome cola-se ao verbo na fala.",
 "n": 3,
 "score": 8.9,
 "id": "2-canyouspeakmoreslo",
@@ -976,7 +976,7 @@
 "roommate"
 ],
 "tp": "h",
-"pt": "Tuo → toi. Kämppis vem de kämppäkaveri.",
+"pt": "*Tuo* → *toi*. *Kämppis* vem de *kämppäkaveri*.",
 "n": 4,
 "score": 8.9,
 "id": "2-t9989773",
@@ -997,7 +997,7 @@
 "message (whole object)"
 ],
 "tp": "w",
-"pt": "Saada → sain: recebi. Objeto completo: viestin.",
+"pt": "*Saada* → *sain*: recebi. Objeto completo: *viestin*.",
 "n": 5,
 "score": 8.9,
 "id": "2-t10466294",
@@ -1017,7 +1017,7 @@
 "free"
 ],
 "tp": "h",
-"pt": "\"Vielä\" = ainda. \"Vapaa\" quer dizer livre, disponível.",
+"pt": "\"*Vielä*\" = ainda. \"*Vapaa*\" quer dizer livre, disponível.",
 "n": 4,
 "score": 9.0,
 "id": "2-istheflatstillavai",
@@ -1040,7 +1040,7 @@
 "in Helsinki (-ssä = in)"
 ],
 "tp": "h",
-"pt": "Helsinki → Helsingissä: o nk muda para ng quando se junta a terminação.",
+"pt": "*Helsinki* → *Helsingissä*: o *nk* muda para *ng* quando se junta a terminação.",
 "n": 3,
 "score": 9.2,
 "id": "2-iliveinhelsinki",
@@ -1064,7 +1064,7 @@
 "by bus (-lla = by, on)"
 ],
 "tp": "w",
-"pt": "-lla marca o meio de transporte: bussilla, junalla, metrolla.",
+"pt": "*-lla* marca o meio de transporte: *bussilla*, *junalla*, *metrolla*.",
 "n": 4,
 "score": 9.2,
 "id": "2-igotoworkbybus",
@@ -1089,7 +1089,7 @@
 "phone (partitive)"
 ],
 "tp": "s",
-"pt": "Saada + infinitivo = ter autorização. Käyttää pede partitivo.",
+"pt": "*Saada* + infinitivo = ter autorização. *Käyttää* pede partitivo.",
 "n": 5,
 "score": 9.3,
 "id": "2-t2318746",
@@ -1110,7 +1110,7 @@
 "seven"
 ],
 "tp": "w",
-"pt": "Horas: kello + número. Seitsemän → seittemän.",
+"pt": "Horas: *kello* + número. *Seitsemän* → *seittemän*.",
 "n": 5,
 "score": 9.5,
 "id": "2-t2675533",
@@ -1130,7 +1130,7 @@
 "key (partitive)"
 ],
 "tp": "h",
-"pt": "Etsiä pede partitivo: ainda não encontraste a chave.",
+"pt": "*Etsiä* pede partitivo: ainda não encontraste a chave.",
 "n": 4,
 "score": 9.6,
 "id": "2-t6736722",
@@ -1151,7 +1151,7 @@
 "application (whole object)"
 ],
 "tp": "h",
-"pt": "\"Mihin\" = para onde. O finlandês deixa coisas \"para\" um sítio, não \"em\".",
+"pt": "\"*Mihin*\" = para onde. O finlandês deixa coisas \"para\" um sítio, não \"em\".",
 "n": 5,
 "score": 9.8,
 "id": "2-wherecanihandinthe",
@@ -1168,7 +1168,7 @@
 "travel"
 ],
 "tp": "f",
-"pt": "Tykkäätkö sä → tykkäätsä.",
+"pt": "*Tykkäätkö sä* → *tykkäätsä*.",
 "n": 2,
 "score": 9.8,
 "id": "2-t5559939",
@@ -1188,7 +1188,7 @@
 "again"
 ],
 "tp": "w",
-"pt": "Kaatua = cair, tal como \"ir abaixo\".",
+"pt": "*Kaatua* = cair, tal como \"ir abaixo\".",
 "n": 4,
 "score": 9.8,
 "id": "2-t11860980",
@@ -1227,7 +1227,7 @@
 "at university"
 ],
 "tp": "f",
-"pt": "Yliopisto + -ssa = na universidade.",
+"pt": "*Yliopisto* + *-ssa* = na universidade.",
 "n": 3,
 "score": 9.8,
 "id": "2-t6981958",
@@ -1248,7 +1248,7 @@
 "closed"
 ],
 "tp": "s",
-"pt": "\"Mennä kiinni\" = fechar. O verbo e o kiinni andam juntos.",
+"pt": "\"*Mennä kiinni*\" = fechar. O verbo e o *kiinni* andam juntos.",
 "n": 5,
 "score": 10.3,
 "id": "2-whattimedoesthesho",
@@ -1272,7 +1272,7 @@
 "into the bus"
 ],
 "tp": "s",
-"pt": "Entra-se \"para dentro\": bussi → bussiin.",
+"pt": "Entra-se \"para dentro\": *bussi* → *bussiin*.",
 "n": 4,
 "score": 10.7,
 "id": "2-t2949351",
@@ -1291,7 +1291,7 @@
 "me (partitive)"
 ],
 "tp": "s",
-"pt": "Voisitko sä → voisitsä. \"Auttaa\" pede partitivo: mua / minua.",
+"pt": "*Voisitko sä* → *voisitsä*. \"*Auttaa*\" pede partitivo: *mua / minua*.",
 "n": 3,
 "score": 7.4,
 "id": "3-couldyouhelpme",
@@ -1310,7 +1310,7 @@
 "yesterday"
 ],
 "tp": "f",
-"pt": "O passado forma-se muitas vezes com -i-: teet → teit.",
+"pt": "O passado forma-se muitas vezes com *-i-*: *teet* → *teit*.",
 "n": 4,
 "score": 7.7,
 "id": "3-whatdidyoudoyester",
@@ -1330,7 +1330,7 @@
 "tomorrow"
 ],
 "tp": "f",
-"pt": "Haluta + infinitivo, como \"querer fazer\".",
+"pt": "*Haluta* + infinitivo, como \"querer fazer\".",
 "n": 5,
 "score": 7.7,
 "id": "3-t5149014",
@@ -1349,7 +1349,7 @@
 "mistake"
 ],
 "tp": "s",
-"pt": "\"Há\" = lugar + on + coisa.",
+"pt": "\"Há\" = lugar + *on* + coisa.",
 "n": 3,
 "score": 8.2,
 "id": "3-t3747795",
@@ -1371,7 +1371,7 @@
 "wallet (whole object)"
 ],
 "tp": "s",
-"pt": "Lompakko → lompakon: kk passa a k.",
+"pt": "*Lompakko* → *lompakon*: *kk* passa a *k*.",
 "n": 6,
 "score": 8.4,
 "id": "3-t6567933",
@@ -1392,7 +1392,7 @@
 "today"
 ],
 "tp": "f",
-"pt": "O tempo não precisa de sujeito: \"aqui está frio\". Tosi = muito, na fala.",
+"pt": "O tempo não precisa de sujeito: \"aqui está frio\". *Tosi* = muito, na fala.",
 "n": 5,
 "score": 8.6,
 "id": "3-itsreallycoldheret",
@@ -1412,7 +1412,7 @@
 "soon"
 ],
 "tp": "w",
-"pt": "Mahdollisimman + advérbio = o mais... possível.",
+"pt": "*Mahdollisimman* + advérbio = o mais... possível.",
 "n": 5,
 "score": 8.6,
 "id": "3-t6564472",
@@ -1432,7 +1432,7 @@
 "at the shop"
 ],
 "tp": "s",
-"pt": "Obrigação: genitivo + pitää. Mun pitää = eu tenho de. O verbo não muda.",
+"pt": "Obrigação: genitivo + *pitää*. *Mun pitää* = eu tenho de. O verbo não muda.",
 "n": 4,
 "score": 8.8,
 "id": "3-ihavetogototheshop",
@@ -1453,7 +1453,7 @@
 "in Paris"
 ],
 "tp": "f",
-"pt": "Käydä + -ssa = ter estado, ter ido a.",
+"pt": "*Käydä* + *-ssa* = ter estado, ter ido a.",
 "n": 6,
 "score": 9.1,
 "id": "3-t6595129",
@@ -1474,7 +1474,7 @@
 "in the week"
 ],
 "tp": "f",
-"pt": "Sinut → sut. Ensi viikolla = na próxima semana.",
+"pt": "*Sinut* → *sut*. *Ensi viikolla* = na próxima semana.",
 "n": 5,
 "score": 9.1,
 "id": "3-t3748083",
@@ -1495,7 +1495,7 @@
 "to home: Finnish forgets things into a place"
 ],
 "tp": "h",
-"pt": "Esquecer uma coisa \"para\" um sítio: kotiin, não kotona.",
+"pt": "Esquecer uma coisa \"para\" um sítio: *kotiin*, não *kotona*.",
 "n": 5,
 "score": 9.2,
 "id": "3-iforgotmykeysathom",
@@ -1519,7 +1519,7 @@
 "please, thanks"
 ],
 "tp": "s",
-"pt": "-isi- é o condicional: otan → ottaisin. Soa mais educado, como \"queria\".",
+"pt": "*-isi-* é o condicional: *otan* → *ottaisin*. Soa mais educado, como \"queria\".",
 "n": 4,
 "score": 9.3,
 "id": "3-idtakethisonepleas",
@@ -1539,7 +1539,7 @@
 "room"
 ],
 "tp": "h",
-"pt": "Depois de mun pitää, o objeto fica na forma base: huone.",
+"pt": "Depois de *mun pitää*, o objeto fica na forma base: *huone*.",
 "n": 5,
 "score": 9.4,
 "id": "3-t6638339",
@@ -1560,7 +1560,7 @@
 "coat (whole object)"
 ],
 "tp": "s",
-"pt": "Pôr é movimento, por isso minne (para onde).",
+"pt": "Pôr é movimento, por isso *minne* (para onde).",
 "n": 5,
 "score": 9.5,
 "id": "3-t4145298",
@@ -1581,7 +1581,7 @@
 "day"
 ],
 "tp": "s",
-"pt": "Duração: koko päivän, com -n.",
+"pt": "Duração: *koko päivän*, com *-n*.",
 "n": 5,
 "score": 9.5,
 "id": "3-t1845381",
@@ -1602,7 +1602,7 @@
 "breakfast (partitive)"
 ],
 "tp": "w",
-"pt": "Negativa no passado: en + particípio. Na fala o -nyt encurta: ehtinyt → ehtiny.",
+"pt": "Negativa no passado: *en* + particípio. Na fala o *-nyt* encurta: *ehtinyt* → *ehtiny*.",
 "n": 5,
 "score": 9.6,
 "id": "3-ididnthavetimetoea",
@@ -1628,7 +1628,7 @@
 "a moment"
 ],
 "tp": "w",
-"pt": "Kanssa = com, e vem depois da pessoa: sun kanssa.",
+"pt": "*Kanssa* = com, e vem depois da pessoa: *sun kanssa*.",
 "n": 6,
 "score": 9.6,
 "id": "3-t4409336",
@@ -1648,7 +1648,7 @@
 "online"
 ],
 "tp": "h",
-"pt": "Aika → ajan: objeto completo no genitivo. O k cai e aparece um j.",
+"pt": "*Aika* → *ajan*: objeto completo no genitivo. O *k* cai e aparece um *j*.",
 "n": 4,
 "score": 9.7,
 "id": "3-ibookedtheappointm",
@@ -1668,7 +1668,7 @@
 "in the month"
 ],
 "tp": "h",
-"pt": "\"Viime kuussa\" = no mês passado. Tänne indica movimento para cá.",
+"pt": "\"*Viime kuussa*\" = no mês passado. *Tänne* indica movimento para cá.",
 "n": 5,
 "score": 9.8,
 "id": "3-wemovedherelastmon",
@@ -1688,7 +1688,7 @@
 "with"
 ],
 "tp": "f",
-"pt": "Haluaisitko é mais suave do que haluatko.",
+"pt": "*Haluaisitko* é mais suave do que *haluatko*.",
 "n": 5,
 "score": 9.8,
 "id": "3-t5167866",
@@ -1710,7 +1710,7 @@
 "how much"
 ],
 "tp": "w",
-"pt": "Tämä työ → tästä työstä: os dois levam -sta/-stä.",
+"pt": "*Tämä työ* → *tästä työstä*: os dois levam *-sta/-stä*.",
 "n": 6,
 "score": 9.9,
 "id": "3-t6569645",
@@ -1730,7 +1730,7 @@
 "computer (whole object)"
 ],
 "tp": "w",
-"pt": "Objeto completo no genitivo: tietokoneen.",
+"pt": "Objeto completo no genitivo: *tietokoneen*.",
 "n": 4,
 "score": 9.9,
 "id": "3-t6094600",
@@ -1750,7 +1750,7 @@
 "work (-stä)"
 ],
 "tp": "w",
-"pt": "Uusi → uudesta: s passa a d.",
+"pt": "*Uusi* → *uudesta*: *s* passa a *d*.",
 "n": 4,
 "score": 10.0,
 "id": "3-t6640259",
@@ -1771,7 +1771,7 @@
 "flat (partitive)"
 ],
 "tp": "h",
-"pt": "Tulla + -maan/-mään: vir para fazer algo. Tulla katsomaan = vir ver.",
+"pt": "*Tulla* + *-maan/-mään*: vir para fazer algo. *Tulla katsomaan* = vir ver.",
 "n": 5,
 "score": 10.1,
 "id": "3-couldicomeandseeth",
@@ -1796,7 +1796,7 @@
 "backpack"
 ],
 "tp": "s",
-"pt": "Outra vez pitää com objeto na forma base.",
+"pt": "Outra vez *pitää* com objeto na forma base.",
 "n": 5,
 "score": 10.1,
 "id": "3-t9061269",
@@ -1817,7 +1817,7 @@
 "yesterday"
 ],
 "tp": "w",
-"pt": "Tämän → tän na fala.",
+"pt": "*Tämän* → *tän* na fala.",
 "n": 5,
 "score": 10.2,
 "id": "3-t6631284",
@@ -1839,7 +1839,7 @@
 "in a city"
 ],
 "tp": "h",
-"pt": "O adjetivo leva a mesma terminação: isossa kaupungissa.",
+"pt": "O adjetivo leva a mesma terminação: *isossa kaupungissa*.",
 "n": 6,
 "score": 10.3,
 "id": "3-t3999082",
@@ -1860,7 +1860,7 @@
 "happened"
 ],
 "tp": "f",
-"pt": "Kertoa jollekin: contar \"a\" alguém leva -lle.",
+"pt": "*Kertoa jollekin*: contar \"a\" alguém leva *-lle*.",
 "n": 5,
 "score": 10.5,
 "id": "3-t7264666",
@@ -1881,7 +1881,7 @@
 "in the evening"
 ],
 "tp": "f",
-"pt": "Na fala, \"nós\" usa a forma passiva: me käytiin, em vez de kävimme.",
+"pt": "Na fala, \"nós\" usa a forma passiva: *me käytiin*, em vez de *kävimme*.",
 "n": 5,
 "score": 10.8,
 "id": "3-wewenttothesaunala",
@@ -1900,7 +1900,7 @@
 "after"
 ],
 "tp": "w",
-"pt": "\"Mennäänks?\" é um convite: \"vamos?\". Töiden jälkeen = depois do trabalho.",
+"pt": "\"*Mennäänks*?\" é um convite: \"vamos?\". *Töiden jälkeen* = depois do trabalho.",
 "n": 4,
 "score": 10.9,
 "id": "3-shallwegoforcoffee",
@@ -1925,7 +1925,7 @@
 "for two"
 ],
 "tp": "s",
-"pt": "Pöytä → pöydän. Kahdelle = para dois.",
+"pt": "*Pöytä* → *pöydän*. *Kahdelle* = para dois.",
 "n": 5,
 "score": 10.9,
 "id": "3-t3747825",
@@ -1946,7 +1946,7 @@
 "in (to) the library"
 ],
 "tp": "f",
-"pt": "Deixar algo \"para\" um sítio: kirjastoon.",
+"pt": "Deixar algo \"para\" um sítio: *kirjastoon*.",
 "n": 5,
 "score": 11.0,
 "id": "3-t6604410",
@@ -1967,7 +1967,7 @@
 "on the balcony"
 ],
 "tp": "h",
-"pt": "Syödä → söin. Aamiainen → aamiaisen.",
+"pt": "*Syödä* → *söin*. *Aamiainen* → *aamiaisen*.",
 "n": 5,
 "score": 11.2,
 "id": "3-t7082890",
@@ -1987,7 +1987,7 @@
 "well"
 ],
 "tp": "w",
-"pt": "Tulla + -maan/-mään pode exprimir o futuro.",
+"pt": "*Tulla* + *-maan/-mään* pode exprimir o futuro.",
 "n": 4,
 "score": 8.3,
 "id": "4-t3748504",
@@ -2007,7 +2007,7 @@
 "is"
 ],
 "tp": "h",
-"pt": "Kuinka + adjetivo = quão. Vuokra (renda) + vakuus (caução).",
+"pt": "*Kuinka* + adjetivo = quão. *Vuokra* (renda) + *vakuus* (caução).",
 "n": 4,
 "score": 8.7,
 "id": "4-howbigistherentald",
@@ -2026,7 +2026,7 @@
 "film (whole object)"
 ],
 "tp": "f",
-"pt": "Tuon → ton, elokuva → leffa.",
+"pt": "*Tuon* → *ton*, *elokuva* → *leffa*.",
 "n": 4,
 "score": 9.0,
 "id": "4-t7585726",
@@ -2049,7 +2049,7 @@
 "with"
 ],
 "tp": "w",
-"pt": "Olla eri mieltä = discordar. Samaa mieltä = concordar.",
+"pt": "*Olla eri mieltä* = discordar. *Samaa mieltä* = concordar.",
 "n": 7,
 "score": 9.6,
 "id": "4-t5216111",
@@ -2070,7 +2070,7 @@
 "something"
 ],
 "tp": "s",
-"pt": "Kauppa → kauppaan: para dentro da loja.",
+"pt": "*Kauppa* → *kauppaan*: para dentro da loja.",
 "n": 5,
 "score": 9.7,
 "id": "4-t8823699",
@@ -2092,7 +2092,7 @@
 "it (object)"
 ],
 "tp": "f",
-"pt": "Luulla: pensaste, mas afinal não era assim.",
+"pt": "*Luulla*: pensaste, mas afinal não era assim.",
 "n": 6,
 "score": 9.7,
 "id": "4-t7072221",
@@ -2112,7 +2112,7 @@
 "in Lapland"
 ],
 "tp": "f",
-"pt": "Perfeito: olla + particípio. Oletko sä → ootsä, käynyt → käyny.",
+"pt": "Perfeito: *olla* + particípio. *Oletko sä* → *ootsä*, *käynyt* → *käyny*.",
 "n": 4,
 "score": 9.8,
 "id": "4-haveyoueverbeentol",
@@ -2133,7 +2133,7 @@
 "flat (partitive after a negative)"
 ],
 "tp": "h",
-"pt": "Negativa: o objeto passa a partitivo. Na fala, \"me ei olla\" = emme ole.",
+"pt": "Negativa: o objeto passa a partitivo. Na fala, \"*me ei olla*\" = *emme ole*.",
 "n": 6,
 "score": 9.8,
 "id": "4-wehaventfoundaflat",
@@ -2159,7 +2159,7 @@
 "thing (to)"
 ],
 "tp": "w",
-"pt": "Ajuda \"para\" algo: juttu → juttuun.",
+"pt": "Ajuda \"para\" algo: *juttu* → *juttuun*.",
 "n": 6,
 "score": 9.8,
 "id": "4-t5368531",
@@ -2180,7 +2180,7 @@
 "along"
 ],
 "tp": "f",
-"pt": "Tuletko sä → tuutsä. Mukaan = connosco, junto.",
+"pt": "*Tuletko sä* → *tuutsä*. *Mukaan* = connosco, junto.",
 "n": 5,
 "score": 9.9,
 "id": "4-t8286169",
@@ -2201,7 +2201,7 @@
 "by email"
 ],
 "tp": "w",
-"pt": "-lla também marca o meio: sähköpostilla = por email.",
+"pt": "*-lla* também marca o meio: *sähköpostilla* = por email.",
 "n": 5,
 "score": 10.2,
 "id": "4-canyousendittomeby",
@@ -2222,7 +2222,7 @@
 "about to say"
 ],
 "tp": "w",
-"pt": "Olin sanomassa = estava para dizer.",
+"pt": "*Olin sanomassa* = estava para dizer.",
 "n": 6,
 "score": 10.3,
 "id": "4-t5531105",
@@ -2245,7 +2245,7 @@
 "is"
 ],
 "tp": "h",
-"pt": "Na fala usa-se on também no plural.",
+"pt": "Na fala usa-se *on* também no plural.",
 "n": 7,
 "score": 10.5,
 "id": "4-t6594173",
@@ -2267,7 +2267,7 @@
 "to you"
 ],
 "tp": "w",
-"pt": "Anteeksi, että... = desculpa ter...",
+"pt": "*Anteeksi, että*... = desculpa ter...",
 "n": 6,
 "score": 10.6,
 "id": "4-t9061266",
@@ -2290,7 +2290,7 @@
 "with"
 ],
 "tp": "h",
-"pt": "Tulla toimeen jonkun kanssa = dar-se bem com alguém.",
+"pt": "*Tulla toimeen jonkun kanssa* = dar-se bem com alguém.",
 "n": 7,
 "score": 10.7,
 "id": "4-t3106829",
@@ -2334,7 +2334,7 @@
 "money (partitive)"
 ],
 "tp": "f",
-"pt": "Tarpeeksi + partitivo = suficiente.",
+"pt": "*Tarpeeksi* + partitivo = suficiente.",
 "n": 7,
 "score": 11.0,
 "id": "4-t7024260",
@@ -2357,7 +2357,7 @@
 "ill (as an ill person)"
 ],
 "tp": "w",
-"pt": "\"Kipeänä\" está no essivo (-na/-nä): \"no estado de doente\".",
+"pt": "\"*Kipeänä*\" está no essivo (*-na/-nä*): \"no estado de doente\".",
 "n": 7,
 "score": 11.2,
 "id": "4-ididntcomebecausei",
@@ -2384,7 +2384,7 @@
 "night (partitive)"
 ],
 "tp": "f",
-"pt": "Mennä nukkumaan = ir dormir.",
+"pt": "*Mennä nukkumaan* = ir dormir.",
 "n": 7,
 "score": 11.2,
 "id": "4-t6307152",
@@ -2429,7 +2429,7 @@
 "expensive"
 ],
 "tp": "h",
-"pt": "\"Mun mielestä\" = na minha opinião. É a forma normal de dizer \"acho que\".",
+"pt": "\"*Mun mielestä*\" = na minha opinião. É a forma normal de dizer \"acho que\".",
 "n": 7,
 "score": 11.3,
 "id": "4-ithinkthisflatisto",
@@ -2449,7 +2449,7 @@
 "is"
 ],
 "tp": "s",
-"pt": "Na pergunta indireta, o verbo vem depois do sujeito: missä apteekki on.",
+"pt": "Na pergunta indireta, o verbo vem depois do sujeito: *missä apteekki on*.",
 "n": 5,
 "score": 11.4,
 "id": "4-doyouknowwherethen",
@@ -2470,7 +2470,7 @@
 "at nine (-ltä)"
 ],
 "tp": "w",
-"pt": "\"Luulla\" é achar e estar enganado. Para opinião verdadeira, usa \"mun mielestä\".",
+"pt": "\"*Luulla*\" é achar e estar enganado. Para opinião verdadeira, usa \"*mun mielestä*\".",
 "n": 6,
 "score": 11.8,
 "id": "4-ithoughtthemeeting",
@@ -2497,7 +2497,7 @@
 "from the station"
 ],
 "tp": "h",
-"pt": "Distância: genitivo + päässä + -lta.",
+"pt": "Distância: genitivo + *päässä* + *-lta*.",
 "n": 7,
 "score": 11.8,
 "id": "4-t10624046",
@@ -2520,7 +2520,7 @@
 "for a person"
 ],
 "tp": "h",
-"pt": "Liian = demasiado. -lle = para alguém.",
+"pt": "*Liian* = demasiado. *-lle* = para alguém.",
 "n": 7,
 "score": 11.9,
 "id": "4-t10523122",
@@ -2543,7 +2543,7 @@
 "to the place"
 ],
 "tp": "w",
-"pt": "Joten = por isso. Leva sempre vírgula antes.",
+"pt": "*Joten* = por isso. Leva sempre vírgula antes.",
 "n": 7,
 "score": 11.9,
 "id": "4-t8670473",
@@ -2567,7 +2567,7 @@
 "home"
 ],
 "tp": "f",
-"pt": "\"Päästä\" = conseguir chegar. O presente serve também para o futuro.",
+"pt": "\"*Päästä*\" = conseguir chegar. O presente serve também para o futuro.",
 "n": 8,
 "score": 12.0,
 "id": "4-illcallyouassoonas",
@@ -2594,7 +2594,7 @@
 "in Portugal"
 ],
 "tp": "f",
-"pt": "Comparativo: pitkä → pidempi. \"Kuin\" = do que, na fala \"ku\".",
+"pt": "Comparativo: *pitkä* → *pidempi*. \"*Kuin*\" = do que, na fala \"*ku*\".",
 "n": 7,
 "score": 12.0,
 "id": "4-winterhereismuchlo",
@@ -2617,7 +2617,7 @@
 "job (partitive)"
 ],
 "tp": "w",
-"pt": "Mun on aika + infinitivo = está na altura de eu...",
+"pt": "*Mun on aika* + infinitivo = está na altura de eu...",
 "n": 8,
 "score": 12.6,
 "id": "4-t4393828",
@@ -2640,7 +2640,7 @@
 "late"
 ],
 "tp": "s",
-"pt": "Vaikuttaa siltä, että... = parece que...",
+"pt": "*Vaikuttaa siltä, että*... = parece que...",
 "n": 7,
 "score": 12.8,
 "id": "4-t2780323",
@@ -2663,7 +2663,7 @@
 "Finnish (partitive)"
 ],
 "tp": "f",
-"pt": "Minusta → musta = na minha opinião.",
+"pt": "*Minusta* → *musta* = na minha opinião.",
 "n": 7,
 "score": 12.9,
 "id": "4-t5722284",
@@ -2687,7 +2687,7 @@
 "bank account"
 ],
 "tp": "h",
-"pt": "\"Jotta\" = para que. Henkilötunnus é o número de identificação finlandês.",
+"pt": "\"*Jotta*\" = para que. *Henkilötunnus* é o número de identificação finlandês.",
 "n": 8,
 "score": 14.1,
 "id": "4-ineedapersonaliden",
@@ -2709,7 +2709,7 @@
 "succeeded"
 ],
 "tp": "w",
-"pt": "Ilman = sem, com partitivo.",
+"pt": "*Ilman* = sem, com partitivo.",
 "n": 7,
 "score": 9.5,
 "id": "5-t6383569",
@@ -2732,7 +2732,7 @@
 "correctly"
 ],
 "tp": "w",
-"pt": "\"Se\" em perguntas indiretas: junta -ko/-kö ao verbo, ymmärsinkö.",
+"pt": "\"Se\" em perguntas indiretas: junta *-ko/-kö* ao verbo, *ymmärsinkö*.",
 "n": 7,
 "score": 10.7,
 "id": "5-imnotsureiundersto",
@@ -2755,7 +2755,7 @@
 "with"
 ],
 "tp": "f",
-"pt": "Viettää aikaa = passar tempo.",
+"pt": "*Viettää aikaa* = passar tempo.",
 "n": 8,
 "score": 10.8,
 "id": "5-t5172311",
@@ -2777,7 +2777,7 @@
 "Friday (partitive)"
 ],
 "tp": "w",
-"pt": "-ksi indica o resultado: valmiiksi = ficar pronto.",
+"pt": "*-ksi* indica o resultado: *valmiiksi* = ficar pronto.",
 "n": 6,
 "score": 11.1,
 "id": "5-thishastobefinishe",
@@ -2818,7 +2818,7 @@
 "into the bank"
 ],
 "tp": "h",
-"pt": "Pitäisi = devia. Para \"nós\": meidän pitäisi.",
+"pt": "*Pitäisi* = devia. Para \"nós\": *meidän pitäisi*.",
 "n": 6,
 "score": 11.8,
 "id": "5-t3748524",
@@ -2842,7 +2842,7 @@
 "to you"
 ],
 "tp": "f",
-"pt": "\"Joka\" (que, o qual) leva a terminação pedida pelo verbo: kertoa jostakin → josta.",
+"pt": "\"*Joka*\" (que, o qual) leva a terminação pedida pelo verbo: *kertoa jostakin* → *josta*.",
 "n": 8,
 "score": 12.2,
 "id": "5-thatsthecafitoldyo",
@@ -2865,7 +2865,7 @@
 "day"
 ],
 "tp": "f",
-"pt": "Os desportos que se jogam vão no partitivo: tennistä.",
+"pt": "Os desportos que se jogam vão no partitivo: *tennistä*.",
 "n": 8,
 "score": 12.2,
 "id": "5-t6909571",
@@ -2887,7 +2887,7 @@
 "to the week"
 ],
 "tp": "w",
-"pt": "Na fala, \"me voitais\" = nós poderíamos. Ensi → ens.",
+"pt": "Na fala, \"*me voitais*\" = nós poderíamos. *Ensi* → *ens*.",
 "n": 6,
 "score": 12.5,
 "id": "5-couldwemovethemeet",
@@ -2910,7 +2910,7 @@
 "was"
 ],
 "tp": "w",
-"pt": "Kuinka + adjetivo = quão, como era.",
+"pt": "*Kuinka* + adjetivo = quão, como era.",
 "n": 8,
 "score": 12.5,
 "id": "5-t4960456",
@@ -2934,7 +2934,7 @@
 "feels"
 ],
 "tp": "f",
-"pt": "Mitä..., sitä... = quanto mais..., mais...",
+"pt": "*Mitä*..., *sitä*... = quanto mais..., mais...",
 "n": 8,
 "score": 12.9,
 "id": "5-themoreispeaktheea",
@@ -2958,7 +2958,7 @@
 "bank"
 ],
 "tp": "h",
-"pt": "Lähellä = perto de, depois de genitivo: kodin lähellä.",
+"pt": "*Lähellä* = perto de, depois de genitivo: *kodin lähellä*.",
 "n": 9,
 "score": 12.9,
 "id": "5-t7947204",
@@ -2981,7 +2981,7 @@
 "to hike"
 ],
 "tp": "f",
-"pt": "Em finlandês, jos leva o presente, não um futuro.",
+"pt": "Em finlandês, *jos* leva o presente, não um futuro.",
 "n": 7,
 "score": 13.0,
 "id": "5-t1016086",
@@ -3004,7 +3004,7 @@
 "for a walk"
 ],
 "tp": "f",
-"pt": "\"Vaikka\" = embora. Ao contrário do português, não precisa de conjuntivo.",
+"pt": "\"*Vaikka*\" = embora. Ao contrário do português, não precisa de conjuntivo.",
 "n": 7,
 "score": 13.1,
 "id": "5-eventhoughitwasdar",
@@ -3033,7 +3033,7 @@
 "in the meeting"
 ],
 "tp": "w",
-"pt": "Luottaa pede -hen/-Vn: luottaa siihen, että...",
+"pt": "*Luottaa* pede *-hen/-Vn*: *luottaa siihen, että*...",
 "n": 9,
 "score": 13.1,
 "id": "5-t3778295",
@@ -3057,7 +3057,7 @@
 "confirmation (partitive)"
 ],
 "tp": "h",
-"pt": "Täyttää → täytin: preencher. O que não se recebeu fica no partitivo.",
+"pt": "*Täyttää* → *täytin*: preencher. O que não se recebeu fica no partitivo.",
 "n": 8,
 "score": 13.2,
 "id": "5-ifilledintheformbu",
@@ -3086,7 +3086,7 @@
 "job (whole object)"
 ],
 "tp": "w",
-"pt": "Sellainen → sellanen = um tal, assim.",
+"pt": "*Sellainen* → *sellanen* = um tal, assim.",
 "n": 9,
 "score": 13.3,
 "id": "5-t3741488",
@@ -3109,7 +3109,7 @@
 "Finnish (partitive)"
 ],
 "tp": "f",
-"pt": "Että + ei kukaan → ettei kukaan.",
+"pt": "*Että* + *ei kukaan* → *ettei kukaan*.",
 "n": 7,
 "score": 13.5,
 "id": "5-t13609847",
@@ -3133,7 +3133,7 @@
 "cancelled"
 ],
 "tp": "w",
-"pt": "\"Kukaan\" exige sempre ei: \"ninguém não contou\". Oli peruttu = tinha sido cancelada.",
+"pt": "\"*Kukaan*\" exige sempre *ei*: \"ninguém não contou\". *Oli peruttu* = tinha sido cancelada.",
 "n": 8,
 "score": 13.6,
 "id": "5-nobodytoldmethemee",
@@ -3162,7 +3162,7 @@
 "early"
 ],
 "tp": "f",
-"pt": "Mulla on hauskaa = estou a divertir-me.",
+"pt": "*Mulla on hauskaa* = estou a divertir-me.",
 "n": 9,
 "score": 13.7,
 "id": "5-t5648575",
@@ -3187,7 +3187,7 @@
 "day"
 ],
 "tp": "f",
-"pt": "Condicional nas duas partes: jos mulla ois..., mä opiskelisin...",
+"pt": "Condicional nas duas partes: *jos mulla ois*..., *mä opiskelisin*...",
 "n": 9,
 "score": 14.0,
 "id": "5-ifihadmoretimeidst",
@@ -3211,7 +3211,7 @@
 "help"
 ],
 "tp": "w",
-"pt": "Homma = tarefa, coisa para fazer.",
+"pt": "*Homma* = tarefa, coisa para fazer.",
 "n": 9,
 "score": 14.1,
 "id": "5-t7632450",
@@ -3237,7 +3237,7 @@
 "ever, never"
 ],
 "tp": "h",
-"pt": "Joka no partitivo: jota, porque käyttää o pede.",
+"pt": "*Joka* no partitivo: *jota*, porque *käyttää* o pede.",
 "n": 10,
 "score": 14.2,
 "id": "5-t3352486",
@@ -3262,7 +3262,7 @@
 "email (partitive)"
 ],
 "tp": "w",
-"pt": "Hän/hänelle → se/sille na fala.",
+"pt": "*Hän/hänelle* → *se/sille* na fala.",
 "n": 9,
 "score": 14.3,
 "id": "5-t1085320",
@@ -3286,7 +3286,7 @@
 "stopped"
 ],
 "tp": "s",
-"pt": "Älä + verbo = não faças. O objeto vai no partitivo.",
+"pt": "*Älä* + verbo = não faças. O objeto vai no partitivo.",
 "n": 8,
 "score": 14.3,
 "id": "5-t10477356",
@@ -3311,7 +3311,7 @@
 "it"
 ],
 "tp": "h",
-"pt": "Näyttää + -lta = parecer (à vista).",
+"pt": "*Näyttää* + *-lta* = parecer (à vista).",
 "n": 9,
 "score": 14.5,
 "id": "5-t3241909",
@@ -3337,7 +3337,7 @@
 "in (to) the meeting"
 ],
 "tp": "w",
-"pt": "Osallistua pede \"para dentro\": kokoukseen.",
+"pt": "*Osallistua* pede \"para dentro\": *kokoukseen*.",
 "n": 10,
 "score": 14.5,
 "id": "5-t3717466",
@@ -3361,7 +3361,7 @@
 "left"
 ],
 "tp": "s",
-"pt": "Oli lähtenyt = tinha partido. Na fala, he → ne.",
+"pt": "*Oli lähtenyt* = tinha partido. Na fala, *he* → *ne*.",
 "n": 8,
 "score": 14.5,
 "id": "5-t1009953",
@@ -3387,7 +3387,7 @@
 "job (partitive)"
 ],
 "tp": "w",
-"pt": "Pitkästä aikaa é uma expressão fixa.",
+"pt": "*Pitkästä aikaa* é uma expressão fixa.",
 "n": 10,
 "score": 14.8,
 "id": "5-t4393859",
@@ -3410,7 +3410,7 @@
 "separately"
 ],
 "tp": "h",
-"pt": "\"Kuulua\" pede a terminação de \"para dentro de\": vuokraan kuuluu = a renda inclui.",
+"pt": "\"*Kuulua*\" pede a terminação de \"para dentro de\": *vuokraan kuuluu* = a renda inclui.",
 "n": 7,
 "score": 15.0,
 "id": "5-waterisincludedint",
@@ -3462,7 +3462,7 @@
 "in advance"
 ],
 "tp": "h",
-"pt": "\"Saako\" sem sujeito = \"pode-se?\". Lemmikkejä é partitivo plural.",
+"pt": "\"*Saako*\" sem sujeito = \"pode-se?\". *Lemmikkejä* é partitivo plural.",
 "n": 8,
 "score": 16.3,
 "id": "5-arepetsallowedinth",
@@ -3487,7 +3487,7 @@
 "job (partitive)"
 ],
 "tp": "w",
-"pt": "Falar \"sobre\" algo leva -sta: siitä.",
+"pt": "Falar \"sobre\" algo leva *-sta*: *siitä*.",
 "n": 10,
 "score": 13.3,
 "id": "6-t4393835",
@@ -3511,7 +3511,7 @@
 "joked"
 ],
 "tp": "w",
-"pt": "Na fala, \"se\" serve também para pessoas. Na escrita usa-se hän.",
+"pt": "Na fala, \"*se*\" serve também para pessoas. Na escrita usa-se *hän*.",
 "n": 8,
 "score": 13.4,
 "id": "6-ionlyrealisedafter",
@@ -3563,7 +3563,7 @@
 "summer (partitive)"
 ],
 "tp": "h",
-"pt": "\"Riippua\" pede -sta: riippuu siitä = depende disso.",
+"pt": "\"*Riippua*\" pede *-sta*: *riippuu siitä* = depende disso.",
 "n": 8,
 "score": 13.8,
 "id": "6-itdependsonwhether",
@@ -3613,7 +3613,7 @@
 "not"
 ],
 "tp": "s",
-"pt": "-ko/-kö + vai ei = se... ou não.",
+"pt": "*-ko/-kö* + *vai ei* = se... ou não.",
 "n": 9,
 "score": 14.3,
 "id": "6-t3342462",
@@ -3637,7 +3637,7 @@
 "after"
 ],
 "tp": "h",
-"pt": "\"Ettei\" = että + ei. Aqui: pediu que não fizéssemos barulho.",
+"pt": "\"*Ettei*\" = *että* + *ei*. Aqui: pediu que não fizéssemos barulho.",
 "n": 8,
 "score": 14.5,
 "id": "6-theneighbouraskedu",
@@ -3662,7 +3662,7 @@
 "try"
 ],
 "tp": "f",
-"pt": "Mun on vaikea + infinitivo = é-me difícil fazer algo.",
+"pt": "*Mun on vaikea* + infinitivo = é-me difícil fazer algo.",
 "n": 10,
 "score": 14.6,
 "id": "6-itshardformetoexpl",
@@ -3687,7 +3687,7 @@
 "late"
 ],
 "tp": "s",
-"pt": "Condicional passado: olisi + particípio. Na fala: mä oisin tullu.",
+"pt": "Condicional passado: *olisi* + particípio. Na fala: *mä oisin tullu*.",
 "n": 10,
 "score": 14.9,
 "id": "6-iwouldhavecomeearl",
@@ -3717,7 +3717,7 @@
 "in (to) the meeting"
 ],
 "tp": "w",
-"pt": "Että + en → etten.",
+"pt": "*Että* + *en* → *etten*.",
 "n": 10,
 "score": 15.1,
 "id": "6-t4615272",
@@ -3744,7 +3744,7 @@
 "silence (-sta with tykätä)"
 ],
 "tp": "f",
-"pt": "\"Tykätä\" e \"pitää\" pedem ambos -sta: hiljaisuudesta.",
+"pt": "\"*Tykätä*\" e \"*pitää*\" pedem ambos *-sta*: *hiljaisuudesta*.",
 "n": 11,
 "score": 15.2,
 "id": "6-thelongerivelivedh",
@@ -3769,7 +3769,7 @@
 "is released"
 ],
 "tp": "w",
-"pt": "\"Kannattaa\" = valer a pena. Meidän kannattaisi = seria boa ideia nós...",
+"pt": "\"*Kannattaa*\" = valer a pena. *Meidän kannattaisi* = seria boa ideia nós...",
 "n": 10,
 "score": 15.3,
 "id": "6-ithinkweshouldtest",
@@ -3795,7 +3795,7 @@
 "rain"
 ],
 "tp": "f",
-"pt": "Sitten depois de um tempo = há: hetki sitten.",
+"pt": "*Sitten* depois de um tempo = há: *hetki sitten*.",
 "n": 11,
 "score": 15.3,
 "id": "6-t3350571",
@@ -3822,7 +3822,7 @@
 "together"
 ],
 "tp": "w",
-"pt": "\"Me oltais voitu\" = olisimme voineet: teríamos podido.",
+"pt": "\"*Me oltais voitu*\" = *olisimme voineet*: teríamos podido.",
 "n": 11,
 "score": 15.5,
 "id": "6-ifyoudsaidsomethin",
@@ -3852,7 +3852,7 @@
 "meeting (partitive)"
 ],
 "tp": "w",
-"pt": "Pystyä + -maan/-mään = ser capaz de.",
+"pt": "*Pystyä* + *-maan/-mään* = ser capaz de.",
 "n": 10,
 "score": 15.7,
 "id": "6-t3325315",
@@ -3880,7 +3880,7 @@
 "you (partitive)"
 ],
 "tp": "f",
-"pt": "Ajatella e ikävöidä pedem partitivo: sua.",
+"pt": "*Ajatella* e *ikävöidä* pedem partitivo: *sua*.",
 "n": 12,
 "score": 15.9,
 "id": "6-t4416856",
@@ -3906,7 +3906,7 @@
 "hot"
 ],
 "tp": "h",
-"pt": "Päin = na direção de. Hirveän = terrivelmente, imenso.",
+"pt": "*Päin* = na direção de. *Hirveän* = terrivelmente, imenso.",
 "n": 10,
 "score": 16.0,
 "id": "6-t10199947",
@@ -3933,7 +3933,7 @@
 "neighbour"
 ],
 "tp": "h",
-"pt": "Jos + en → ellen: se eu não...",
+"pt": "*Jos* + *en* → *ellen*: se eu não...",
 "n": 11,
 "score": 16.0,
 "id": "6-t5272396",
@@ -3959,7 +3959,7 @@
 "the (that)"
 ],
 "tp": "w",
-"pt": "Hakea työpaikkaa = candidatar-se a um emprego.",
+"pt": "*Hakea työpaikkaa* = candidatar-se a um emprego.",
 "n": 10,
 "score": 16.3,
 "id": "6-t7758604",
@@ -3987,7 +3987,7 @@
 "along"
 ],
 "tp": "w",
-"pt": "\"Pysyä mukana\" = acompanhar. Mukana quer dizer \"junto, com\".",
+"pt": "\"*Pysyä mukana*\" = acompanhar. *Mukana* quer dizer \"junto, com\".",
 "n": 12,
 "score": 17.4,
 "id": "6-eventhoughiunderst",
@@ -4014,7 +4014,7 @@
 "blanket (partitive)"
 ],
 "tp": "f",
-"pt": "Saattaa + infinitivo = pode ser que.",
+"pt": "*Saattaa* + infinitivo = pode ser que.",
 "n": 12,
 "score": 17.9,
 "id": "6-t6924771",
@@ -4041,7 +4041,7 @@
 "on a day"
 ],
 "tp": "w",
-"pt": "Sattua kohdalle = calhar, aparecer no caminho.",
+"pt": "*Sattua kohdalle* = calhar, aparecer no caminho.",
 "n": 11,
 "score": 17.9,
 "id": "6-t4142863",
@@ -4070,7 +4070,7 @@
 "noise (partitive)"
 ],
 "tp": "h",
-"pt": "Paljon + partitivo plural: valituksia.",
+"pt": "*Paljon* + partitivo plural: *valituksia*.",
 "n": 13,
 "score": 18.5,
 "id": "6-t4328852",
@@ -4097,7 +4097,7 @@
 "change"
 ],
 "tp": "w",
-"pt": "Loppujen lopuksi = no fim de contas.",
+"pt": "*Loppujen lopuksi* = no fim de contas.",
 "n": 11,
 "score": 18.7,
 "id": "6-t4393849",
@@ -4127,7 +4127,7 @@
 "the (that)"
 ],
 "tp": "f",
-"pt": "Yli = mais de. Edelleen = ainda, continuamente.",
+"pt": "*Yli* = mais de. *Edelleen* = ainda, continuamente.",
 "n": 14,
 "score": 19.2,
 "id": "6-t5722345",
@@ -4155,7 +4155,7 @@
 "darkness (partitive)"
 ],
 "tp": "f",
-"pt": "\"Jotka\" é o plural de \"joka\". Na fala, o verbo fica no singular: jotka on.",
+"pt": "\"*Jotka*\" é o plural de \"*joka*\". Na fala, o verbo fica no singular: *jotka on*.",
 "n": 12,
 "score": 20.2,
 "id": "6-peoplewhohavelived",
@@ -4184,7 +4184,7 @@
 "anything"
 ],
 "tp": "h",
-"pt": "\"Mulle sanottiin\" = disseram-me. Passiva no passado, sem dizer quem.",
+"pt": "\"*Mulle sanottiin*\" = disseram-me. Passiva no passado, sem dizer quem.",
 "n": 14,
 "score": 20.6,
 "id": "6-iwastoldthatproces",
@@ -4218,7 +4218,7 @@
 "by a month"
 ],
 "tp": "h",
-"pt": "-lla pode medir a diferença: kuukaudella = por um mês a mais.",
+"pt": "*-lla* pode medir a diferença: *kuukaudella* = por um mês a mais.",
 "n": 14,
 "score": 20.6,
 "id": "6-iftheleaseendsbefo",
@@ -4249,7 +4249,7 @@
 "like a home"
 ],
 "tp": "h",
-"pt": "Tuntua + -lta: sentir-se como. Kodilta = como um lar.",
+"pt": "*Tuntua* + *-lta*: sentir-se como. *Kodilta* = como um lar.",
 "n": 16,
 "score": 21.2,
 "id": "6-t6095606",
@@ -4280,7 +4280,7 @@
 "hours (partitive)"
 ],
 "tp": "w",
-"pt": "Tulla joksikin/jostakin: \"da reunião ia sair\" algo curto.",
+"pt": "*Tulla joksikin/jostakin*: \"da reunião ia sair\" algo curto.",
 "n": 15,
 "score": 21.9,
 "id": "6-t3123738",
@@ -4312,7 +4312,7 @@
 "near"
 ],
 "tp": "h",
-"pt": "Ei..., vaan... = não..., mas sim...",
+"pt": "*Ei*..., *vaan*... = não..., mas sim...",
 "n": 16,
 "score": 23.1,
 "id": "6-t3045459",
