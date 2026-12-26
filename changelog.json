@@ -1,5 +1,13 @@
 [
   {
+    "version": "0.9.0",
+    "notes": [
+      "Achievements in five tiers. Nothing resets, and you can turn them off.",
+      "New charts on Progress: your practice by day, what you’ve learned over time, how often you’re right, and what’s coming up.",
+      "Set your own goal for the month, if you want one."
+    ]
+  },
+  {
     "version": "0.8.0",
     "notes": [
       "28 new grammar topics: verbs, cases, adjectives, adverbs, pronouns and linking words.",

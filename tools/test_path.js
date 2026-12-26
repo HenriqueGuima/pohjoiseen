@@ -17,7 +17,7 @@ let now = new Date(2026, 0, 5, 20, 0).getTime();
 const RealDate = Date;
 globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.length ? a : [now])); } static now() { return now; } };
 
-(0, eval)(code + ';globalThis.T={session,rate,settle,merge,answer,check,act,here,L,V,study,grammar,dueNow,get GT(){return GT},lessons,sameNumber,goal,get SETS(){return SETS},get C(){return C},byId,get ui(){return ui},get st(){return st},get D(){return D}}}');
+(0, eval)(code + ';globalThis.T={session,rate,settle,merge,answer,check,act,here,L,V,achievements,fresh,monthGain,study,grammar,dueNow,get GT(){return GT},lessons,sameNumber,goal,get SETS(){return SETS},get C(){return C},byId,get ui(){return ui},get st(){return st},get D(){return D}}}');
 
 (async () => {
   await new Promise(r => setTimeout(r, 50));
@@ -162,12 +162,22 @@ globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.lengt
     c.drills.forEach(d => assert(d.q.split('___').length === 2 && d.a.length && d.en, d.q)); });
   st.cards = {}; st.days = {};
 
+  // Achievements: the first look only takes note, a new tier shows once, and days needn't be in a row.
+  assert.deepEqual(T.fresh(), []);
+  T.D.s.slice(0, 10).forEach(s => st.cards[s.id] = { b: 1, t: now, due: now });
+  assert.deepEqual(T.fresh().map(x => [x.id, x.tier]), [['say', 1]]); assert.deepEqual(T.fresh(), []);
+  st.days = Object.fromEntries(['2026-01-01', '2026-01-02', '2026-01-20', '2026-02-01', '2026-02-02'].map((d, i) => [d, { s: [5, 4], k: [i * 3, 0] }]));
+  assert.deepEqual(T.fresh().map(x => x.id), ['days', 'back']);
+  T.achievements().forEach(a => assert(a.steps.every((s, i) => !i || s > a.steps[i - 1]), a.id));
+  assert(!/undefined|NaN/.test(T.V.stats()), 'charts with data');
+  st.cards = {}; st.days = {};
+
   // Level check: one slip in a level is forgiven, two are not.
   const ans = ok => { const [id, o] = T.ui.q[T.ui.i]; T.answer(o ? (ok ? o.indexOf(T.D.s.find(s => s.id === id).en) : 'no') : ok ? 'yes' : 'no'); };
   T.check(); ans(false); ans(true); ans(true); assert(!T.ui.done);
   ans(true); ans(false); ans(false); assert.equal(T.ui.done, 2);
   T.check(); for (let i = 0; i < 18; i++) ans(i % 3 !== 0); assert.equal(T.ui.done, 6);
 
-  for (const v of ['route', 'stats', 'words', 'practise', 'learn']) { T.ui.q = null; assert(!/undefined|NaN/.test(T.V[v]()), v); }
+  for (const v of ['route', 'stats', 'words', 'practise', 'learn', 'ach']) { T.ui.q = null; assert(!/undefined|NaN/.test(T.V[v]()), v); }
   console.log('ok');
 })().catch(e => { console.error(e); process.exit(1); });

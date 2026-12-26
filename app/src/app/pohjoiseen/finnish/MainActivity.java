@@ -53,6 +53,7 @@ public class MainActivity extends Activity {
     private static String type(String path) {
         if (path.endsWith(".html")) return "text/html";
         if (path.endsWith(".json")) return "application/json";
+        if (path.endsWith(".js")) return "text/javascript";
         if (path.endsWith(".woff2")) return "font/woff2";
         return "application/octet-stream";
     }

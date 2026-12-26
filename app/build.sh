@@ -8,7 +8,7 @@ WWW=../www; KEY=../signing; V=${VERSION:-0.0.1}; C=${VERSION_CODE:-2}
 [ -f $KEY/key.p12 ] || { echo "signing/key.p12 is missing"; exit 1; }
 JAR=/usr/lib/android-sdk/platforms/android-23/android.jar
 rm -rf build; mkdir -p build/gen build/classes build/assets/www/fonts
-cp "$WWW"/index.html "$WWW"/*.json build/assets/www/
+cp "$WWW"/index.html "$WWW"/*.js "$WWW"/*.json build/assets/www/
 cp fonts/figtree* build/assets/www/fonts/
 python3 - <<'P'
 p='build/assets/www/index.html';t=open(p,encoding='utf8').read()
