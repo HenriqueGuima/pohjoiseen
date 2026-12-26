@@ -47,7 +47,7 @@ The push runs `deploy-api`.
 
 ## 5. Check the API
 
-Open https://henriqueguimaraes.eu/pohjoiseen-api/health. It should say `{"ok":true}`. If it says `false`, the database name, user or password in `config.php` is wrong.
+Open https://henriqueguimaraes.eu/pohjoiseen-api/health. It should say `"ok":true`; `app` is the version phones are offered. If it says `false`, the database name, user or password in `config.php` is wrong.
 
 ## 6. Create your account (PowerShell)
 

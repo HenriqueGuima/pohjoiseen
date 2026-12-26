@@ -12,13 +12,18 @@ $base = PHP_SAPI === 'cli-server' ? '' : rtrim(dirname($_SERVER['SCRIPT_NAME']),
 $path = '/' . trim(substr(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH) ?: '', strlen($base)), '/');
 
 if ($method === 'GET' && $path === '/health') {
+    // app: the version phones are offered. Publishes a waiting release first, so the build workflow can check it.
+    $app = null;
     try {
         $ok = db()->query('SELECT 1')->fetchColumn() == 1;
+        auto_migrate();
+        app_release_pending();
+        $app = q('SELECT version FROM app_release WHERE id = 1')->fetchColumn() ?: null;
     } catch (Throwable $e) {
         error_log('[pohjoiseen] health: ' . $e->getMessage());
-        $ok = false;
+        $ok ??= false;
     }
-    json_out($ok ? 200 : 503, ['ok' => $ok]);
+    json_out($ok ? 200 : 503, ['ok' => $ok, 'app' => $app]);
 }
 
 try {

@@ -30,6 +30,7 @@ ok 'bad card' "$(s '{"cards":{"1-a":{"b":9,"t":1,"due":1}}}' | jq -r .error)" in
 ok 'no release yet' "$(curl -s -H "$H" $A/app/latest | jq -c .)" '{"latest":null}'
 D="$T/pohjoiseen-data/app"; head -c 5000 /dev/urandom > "$D/upload.apk"; cp "$D/upload.apk" "$T/apk"
 echo "{\"version\":\"0.2.0\",\"sha256\":\"$(sha256sum "$T/apk" | cut -c1-64)\",\"notes\":[\"Hei\"]}" > "$D/pending.json"
+ok 'health publishes it' "$(curl -s $A/health | jq -c .)" '{"ok":true,"app":"0.2.0"}'
 ok 'release offered' "$(curl -s -H "$H" $A/app/latest | jq -c .)" '{"latest":{"version":"0.2.0","size":5000,"notes":["Hei"]}}'
 L=$(curl -s -H "$H" $A/app/apk-link | jq -r .path); curl -s "$A$L" -o "$T/got"
 ok 'apk intact' "$(cmp "$T/apk" "$T/got" && echo same)" same
