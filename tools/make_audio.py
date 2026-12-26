@@ -143,8 +143,8 @@ class Local:
         takes = [(first, 10, 0.92), (first, 16, 0.86), (first, 10, 0.98), (first, 20, 0.92), (other, 12, 0.9), (other, 20, 0.82)]
         if len(want[0].split()) == 1 and len(want[0]) < 16:  # single words are the hardest, and the sound pairs must be exact
             takes += [(s, n, v) for v, n in ((0.9, 12), (0.8, 16), (1.0, 16)) for s in (0, 9, 3, 5, 8, 4)]
-        for sid, steps, speed in takes:
-            x, rate = self.take(read, sid, steps, speed)
+        for i, (sid, steps, speed) in enumerate(takes):
+            x, rate = self.take(text.capitalize() + "!" if i > 5 else read, sid, steps, speed)  # "!" helps short words
             got = self.hear(x, rate)
             solid = got.replace(" ", "")  # the recogniser splits long numbers into words
             bad = 0 if digits and re.sub(r"\D", "", got) in digits else min(distance(w.replace(" ", ""), solid) / max(1, len(w)) for w in want)

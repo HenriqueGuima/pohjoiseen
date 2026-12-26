@@ -1080,8 +1080,8 @@
 },
 {
 "d": "12:00",
-"sp": "kello kakstoista",
-"wr": "kello kaksitoista",
+"sp": "kakstoista",
+"wr": "kaksitoista",
 "en": "twelve o'clock",
 "po": "meio-dia"
 }
@@ -1636,9 +1636,9 @@
 "wr": "kaksi ja puoli miljoonaa"
 },
 {
-"d": "5 600 000",
-"sp": "viis pilkku kuus miljoonaa",
-"wr": "viisi pilkku kuusi miljoonaa"
+"d": "3 200 000",
+"sp": "kolme pilkku kaks miljoonaa",
+"wr": "kolme pilkku kaksi miljoonaa"
 },
 {
 "d": "10 000 000",
