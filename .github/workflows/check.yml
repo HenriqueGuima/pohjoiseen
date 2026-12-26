@@ -1,14 +1,19 @@
-# API tests against a throwaway MySQL.
+# Learning path rules, and API tests against a throwaway MySQL.
 name: check
 on:
   push:
-    paths: ['api/**']
   workflow_dispatch:
 
 permissions:
   contents: read
 
 jobs:
+  path:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tools/test_path.js
   api:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
