@@ -1,5 +1,14 @@
 [
   {
+    "version": "0.4.0",
+    "notes": [
+      "Tidier practice cards: one main button, and recording within reach of your thumb.",
+      "Practise remembers your topic, and missing words are numbered to match their hints.",
+      "If audio doesn’t load, you can try again on the spot.",
+      "Keyboard shortcuts in the browser version."
+    ]
+  },
+  {
     "version": "0.3.0",
     "notes": [
       "New voice: every clip recorded again and checked by a speech recogniser. You can also use your phone's own Finnish voice.",

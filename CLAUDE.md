@@ -42,6 +42,8 @@ Progress lives in localStorage and works offline. When signed in, `sync()` sends
 - Taps within 400 ms of a redraw are ignored during a round, and `play` stops his recording first. Keep the main rating button above the other two: a double tap on Show the answer must not land on it.
 - `after(id, kind, rating)` decides a card's box and due date; both `rate` and the labels under the rating buttons use it. `ui.undo` holds the last rating for one step.
 - `play` marks its own button as Loading… or Stop through `paint`, so a new sound button only needs `data-play`. `fit` lets the footer scroll away when it takes over a third of the screen.
+- Keyboard: Enter presses the main button but never a rating, Space plays or stops, 1 to 3 choose or rate. Audio errors show in `#oops` with Try again.
+- `curly` turns straight apostrophes in the data into ’ when it loads, so the JSON files keep straight ones.
 - Tricky ones are records that were missed and are due. They are offered, never pushed.
 
 ## Accounts
