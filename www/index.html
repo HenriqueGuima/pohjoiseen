@@ -66,11 +66,12 @@ b.fi{color:var(--blue);font-weight:600}
 .pics{display:flex;gap:6px;flex:none}.pics svg{width:68px;height:68px}.pics.sm svg{width:38px;height:38px}.pics.sm svg+svg{display:none}.list>div>.pics{flex:none}
 .fin{display:grid;gap:18px;text-align:center}.fin h1{font-size:30px}.fint{font-size:18px;margin-top:-10px}.fin .card{text-align:left}.fin .key span,.fin .card p{font-size:15px}
 .pcard{position:relative;background:#f6efe0;color:#2b2a27;padding:10px 10px 0;border-radius:6px;transform:rotate(-1.500deg);box-shadow:0 14px 34px #0009;margin:14px 4px 6px}.pcs{display:block;width:100%;height:auto;border-radius:3px}.pct{display:grid;text-align:left;padding:12px 104px 14px 6px;line-height:1.3}.pct b{font-size:20px}.pct span{font-size:14px;color:#6a6459}
-.stamp{position:absolute;right:4px;bottom:-2px;width:112px;transform:rotate(-14deg);opacity:.88;mix-blend-mode:multiply}
+.stamp{position:absolute;right:4px;bottom:-2px;width:112px;transform:rotate(-14deg);opacity:.86}
 .fing{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fing>div{background:var(--card);border-radius:16px;padding:14px 10px;display:grid;gap:2px;align-content:start}.fing b{font-size:34px;line-height:1.15;color:var(--amber);font-variant-numeric:tabular-nums}.fing span{font-size:14px;line-height:1.3;color:var(--dim)}
 .stack.tall{height:18px}.trip{display:flex;align-items:center;justify-content:space-between;padding:12px 4px;background:linear-gradient(var(--line),var(--line)) center/calc(100% - 16px) 2px no-repeat}.trip i{width:13px;height:13px;border-radius:50%;background:var(--card);border:2px solid var(--line)}.trip .d{background:var(--blue);border-color:var(--blue)}.trip .me{width:22px;height:22px;background:var(--amber);border:3px solid var(--card);box-shadow:0 0 0 2px var(--amber)}
 .live .pcard{animation:arrive .7s cubic-bezier(.2,.9,.3,1.1) backwards}.live .stamp{animation:stamp .3s .8s cubic-bezier(.5,0,1,.6) backwards}.live h1,.live .fint{animation:up .4s .55s ease-out backwards}.live .fing>div{animation:up .35s calc(.9s + var(--n)*.13s) ease-out backwards}.live .card{animation:up .4s 1.700s ease-out backwards}.live .trip .me{animation:hop .5s 2.200s cubic-bezier(.3,1.600,.5,1) backwards}
 @keyframes arrive{from{transform:translateY(-70vh) rotate(-16deg)}}@keyframes stamp{from{transform:rotate(-30deg) scale(2.600);opacity:0}}@keyframes hop{from{transform:translateX(-26px) scale(.4)}}
+#sky{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:20}#sky i{position:absolute;display:block}#sky svg{display:block;width:100%}
 #sheet{margin:auto auto 0;width:100%;max-width:720px;max-height:82vh;border-radius:22px 22px 0 0;padding:0 20px calc(20px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1.5px solid var(--soft)}#sheet[open]{animation:sheet .24s cubic-bezier(.2,.8,.3,1)}@keyframes sheet{from{transform:translateY(60px);opacity:0}}
 .shd{display:flex;align-items:center;gap:12px;position:sticky;top:0;background:var(--bg);padding:16px 0 10px;z-index:1}.shd h2{flex:1;font-size:28px;overflow-wrap:anywhere}#sheet .ex{font-size:17px}#sheet .ex b{display:inline;font-size:inherit}.sv{color:var(--link)}.ic.sv{background:none;flex:none}.sv.has .i{fill:currentColor}.sv:not(.ic){display:flex;gap:10px;align-items:center;justify-content:center}button.go.sv{color:var(--navy)}
 #need{color:var(--amber);font-weight:600}#need:empty{display:none}
@@ -326,7 +327,16 @@ const calm=()=>globalThis.matchMedia?.('(prefers-reduced-motion:reduce)').matche
 const tierName=x=>x.steps.length>1?TIER[x.tier-1]:'Done';
 const badge=x=>`<span class="badge t${x.steps.length>1?x.tier:x.tier*3}">${icon(x.i)}</span>`;
 const wonCard=w=>w.length?`<div class="card box won" role="status"><h2>${w.length>1?'New achievements':'New achievement'}</h2>${w.map(x=>`<div class="r" style="flex-wrap:nowrap">${badge(x)}<span style="flex:1"><b>${x.t}${x.steps.length>1?`, ${tierName(x).toLowerCase()}`:''}</b><br><span class="dim">${x.steps.length>1?`${x.v} ${x.v===1?x.u.replace('chapters','chapter'):x.u}`:x.u[0].toUpperCase()+x.u.slice(1)}</span></span></div>`).join('')}</div>`:'';
-const party=()=>{if(!calm())window.confetti?.({particleCount:90,spread:75,origin:{y:.35},colors:['#76d6bf','#f5c15c','#9dc1f7','#ffffff'],disableForReducedMotion:true})};
+// Confetti and snow are ordinary small elements: a full-screen canvas turned the screen white on his phone.
+const FLAKE='<svg viewBox="0 0 20 18"><path fill="currentColor" d="M9 0h2v7.300L17.300 3.600l1 1.800L12 9l6.300 3.600-1 1.800L11 10.700V18H9v-7.300L2.700 14.400l-1-1.800L8 9 1.700 5.400l1-1.800L9 7.300z"/></svg>';
+const bits=(n,make)=>{if(calm()||!app.animate)return;let sky=$('#sky');if(!sky){sky=document.createElement('div');sky.id='sky';sky.setAttribute('aria-hidden','true');document.body.append(sky)}
+ for(let i=0;i<n;i++){const e=document.createElement('i'),[frames,time]=make(e,i);sky.append(e);const a=e.animate(frames,{fill:'both',...time});a.onfinish=()=>{e.remove();if(!sky.childElementCount)sky.remove()}}};
+const any=(a,b)=>a+Math.random()*(b-a);
+const burst=(x,y,n,colours)=>bits(n,(e,i)=>{const dx=any(-.42,.42)*innerWidth,up=any(60,.34*innerHeight),r=any(-540,540);e.style.cssText=`left:${x*100}%;top:${y*100}%;width:${any(6,10)}px;height:${any(8,13)}px;background:${colours[i%colours.length]};border-radius:${i%3?2:9}px`;
+ return[[{transform:'none',opacity:1,easing:'cubic-bezier(.1,.7,.4,1)'},{transform:`translate(${dx}px,${-up}px) rotate(${r}deg)`,opacity:1,offset:.32,easing:'cubic-bezier(.5,0,.9,.6)'},{transform:`translate(${dx*1.300}px,${.55*innerHeight}px) rotate(${r*2.200}deg)`,opacity:0}],{duration:any(1700,2600)}]});
+const snow=n=>bits(n,(e,i)=>{const s=any(10,22),dx=any(-60,60);e.innerHTML=FLAKE;e.style.cssText=`left:${any(0,100)}%;top:-24px;width:${s}px;color:${['#fff','#cfe1ff','#a5ecd9'][i%3]}`;
+ return[[{transform:'none',opacity:.95},{transform:`translate(${dx}px,${innerHeight*.8}px) rotate(${any(-200,200)}deg)`,opacity:.9,offset:.8},{transform:`translate(${dx*1.200}px,${innerHeight+30}px) rotate(${any(-260,260)}deg)`,opacity:0}],{duration:any(3200,5600),delay:i*70}]});
+const party=()=>burst(.5,.38,56,['#76d6bf','#f5c15c','#9dc1f7','#ffffff']);
 // His own goal: how many new things to learn this month. Optional, and missing it does nothing.
 const monthGain=()=>{const m=day(Date.now()).slice(0,8)+'01',before=Object.entries(st.days||{}).filter(([d,x])=>d<m&&x.k).sort().at(-1);return Math.max(0,known1()-(before?before[1].k[0]:0))};
 // ---- A finished chapter: its postcard arrives, gets stamped, and snow falls while the numbers count up. Once per chapter ----
@@ -348,10 +358,8 @@ let snowing=0;
 function celebrate(){const run=++snowing;if(calm()){sfx('won');return}
  document.querySelectorAll('.fin [data-up]').forEach((b,i)=>{const v=+b.dataset.up;if(!customElements?.get?.('number-flow'))return;const e=document.createElement('number-flow');b.textContent='';b.append(e);e.update(0);setTimeout(()=>e.update(v),1000+i*130)});
  setTimeout(()=>{if(run!==snowing)return;sfx('stamp');navigator.vibrate?.(35);setTimeout(()=>run===snowing&&sfx('won'),260);
-  const f=window.confetti;if(!f)return;const flake=f.shapeFromPath?.({path:'M9 0h2v7.300L17.300 3.600l1 1.800L12 9l6.300 3.600-1 1.800L11 10.700V18H9v-7.300L2.700 14.400l-1-1.800L8 9 1.700 5.400l1-1.800L9 7.300z'}),base={disableForReducedMotion:true,zIndex:20};
-  f({...base,particleCount:36,spread:100,startVelocity:26,ticks:90,origin:{x:.78,y:.3},colors:['#c8372d','#f5c15c','#76d6bf'],scalar:.8});
-  const end=Date.now()+4200;(function fall(){if(run!==snowing||Date.now()>end)return;f({...base,particleCount:2,angle:270,spread:70,startVelocity:5,gravity:.32,drift:Math.random()-.5,ticks:420,origin:{x:Math.random(),y:-.03},shapes:flake?[flake]:['circle'],colors:['#ffffff','#cfe1ff','#a5ecd9'],scalar:.7+Math.random()*.9});setTimeout(fall,90)})()},880)}
-const thaw=()=>{snowing++;window.confetti?.reset?.()};
+  burst(.8,.3,26,['#c8372d','#f5c15c','#76d6bf']);snow(54)},880)}
+const thaw=()=>{snowing++;$('#sky')?.remove()};
 // ---- Charts ----
 const SK={s:'Speaking',h:'Listening',w:'Writing',v:'Words',n:'Numbers',g:'Grammar',p:'Sounds'};
 const answers=d=>Object.entries(st.days?.[d]||{}).reduce((a,[k,v])=>k==='k'?a:a+v[0],0),dayAdd=(d,n)=>{const x=new Date(d+'T12:00');x.setDate(x.getDate()+n);return day(+x)},nice=d=>new Date(d+'T12:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});

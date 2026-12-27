@@ -1,9 +1,12 @@
 # www/vendor.js
 
-The web versions of two packages gm-tracker uses: canvas-confetti (ISC) and number-flow (MIT). To rebuild, in an empty folder:
+number-flow (MIT), the web version of a package gm-tracker uses. To rebuild, in an empty folder:
 
-    npm i canvas-confetti@1.9.4 number-flow@0.6.2 esbuild
-    printf "import confetti from 'canvas-confetti';\nimport 'number-flow';\nwindow.confetti = confetti;\n" > in.js
+    npm i number-flow@0.6.2 esbuild
+    printf "import 'number-flow';\n" > in.js
     npx esbuild in.js --bundle --minify --format=iife --target=chrome80 --legal-comments=none --outfile=vendor.js
 
-Then put the licences back at the top. The app works without the file, just without the animations.
+Then put the licence back at the top. The app works without the file, just without the rolling numbers.
+
+canvas-confetti was here until 0.12.0. Its full-screen canvas in a worker left Henrique's phone with a white screen
+(2026-12-27), so `burst` and `snow` in `index.html` animate ordinary elements instead. Don't bring a canvas back.

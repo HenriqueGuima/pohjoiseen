@@ -54,7 +54,7 @@ Progress lives in localStorage and works offline. When signed in, `sync()` sends
 - `dueNow` lists everything due (sentences, words, numbers, drills) for the Review button.
 - `st.days` counts answers per day and skill (`SKILL`) and `k`, how much was learned. It syncs; the larger count wins.
 - `achievements` works badges out from the cards and `st.days`; `fresh` gives the ones to celebrate at the end of a round. What was celebrated, the goal and the off switch are in `localStorage.pohjoiseenAch` and aren't synced.
-- `www/vendor.js` holds confetti and rolling numbers (see `tools/vendor.md`). Everything must work without it.
+- `www/vendor.js` holds the rolling numbers (see `tools/vendor.md`); everything must work without it. Confetti and snow are `burst` and `snow`: never use a canvas for them, it left his phone with a white screen.
 - `lines` draws Finnish with every word tappable; a tap opens `openWord`'s sheet. `analyse` finds a verb form in `verbs.json` (`v` verbs: `w`, `en`, `po`, `p` main written forms, `s` spoken ones, `i` its place among the words; `f` form to verb and codes, read by `formText`; `gl` meanings of other words) and uses the words before it to choose between codes. New Finnish text needs its new verb forms and meanings there: `test_path.js` lists what's missing. Verb positions are progress ids (`verb-<n>`) and clip names (`b<n>`), so add at the end.
 - Saved cards are records `sv-<id>`, so they sync and can be removed like any other.
 - `finCard` is the screen for a finished chapter, shown once at the end of a round (`ui.fin`, then `ui.seen`) and again from its postcard on Progress (`V.fin`). `les-<n>-done` and `les-<n>-start` are ordinary records.

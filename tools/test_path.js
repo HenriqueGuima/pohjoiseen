@@ -4,7 +4,7 @@ const www = path.join(__dirname, '..', 'www');
 const html = fs.readFileSync(path.join(www, 'index.html'), 'utf8');
 const code = html.slice(html.indexOf('<script>{') + 8, html.lastIndexOf('}</script>'));
 
-const el = () => ({ setAttribute() {}, removeAttribute() {}, dataset: {}, style: { setProperty() {} }, classList: { toggle() {}, contains() {} }, contains() {}, querySelector() {}, getBoundingClientRect: () => ({}) });
+const el = () => ({ remove() {}, setAttribute() {}, removeAttribute() {}, dataset: {}, style: { setProperty() {} }, classList: { toggle() {}, contains() {} }, contains() {}, querySelector() {}, getBoundingClientRect: () => ({}) });
 globalThis.window = {};
 globalThis.document = { querySelector: el, querySelectorAll: () => [], addEventListener() {} };
 globalThis.localStorage = {};
@@ -208,6 +208,8 @@ globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.lengt
   T.act.onward(); assert(!T.V.practise().includes('Chapter 1 finished')); assert(!last().includes('Chapter 1 finished'), 'only once');
   T.C.forEach(c => { T.ui.c = c.i; assert(!/undefined|NaN/.test(T.V.fin()), c.t); });
   st.cards = {}; st.days = {};
+
+  assert(!/<canvas|OffscreenCanvas|createElement\('canvas/.test(html + fs.readFileSync(path.join(www, 'vendor.js'), 'utf8')), 'a canvas turned the screen white on his phone');
 
   // Level check: one slip in a level is forgiven, two are not.
   const ans = ok => { const [id, o] = T.ui.q[T.ui.i]; T.answer(o ? (ok ? o.indexOf(T.D.s.find(s => s.id === id).en) : 'no') : ok ? 'yes' : 'no'); };
