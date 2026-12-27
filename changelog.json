@@ -1,5 +1,11 @@
 [
   {
+    "version": "0.12.2",
+    "notes": [
+      "“Mua janottaa” and “Mua jännittää puhua suomee töissä” have clearer recordings, thanks to your report."
+    ]
+  },
+  {
     "version": "0.12.1",
     "notes": [
       "Fixed the white screen after an achievement or a finished chapter."

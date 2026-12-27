@@ -15,6 +15,9 @@ A cloud voice instead (keys as environment variables, never in a file here):
 
 If a word still comes out wrong, add a respelling to tools/pronounce.json, e.g. {"dokkarin": "dok karin"}: the word as
 the app shows it, then what the voice should read. Only the clips with that word are recorded again.
+
+The recogniser guesses from context, so it can pass a clip that sounds wrong to a person. For one of those, choose the
+take yourself in tools/takes.json: the text, then [voice number, steps, speed].
 """
 import argparse, base64, hashlib, html, json, os, re, sys, tarfile, time, urllib.error, urllib.request
 from pathlib import Path
@@ -132,7 +135,7 @@ class Local:
         self.asr.decode_stream(s)
         return norm(s.result.text).translate(str.maketrans("екаотмнрсуив", "ekaotmnrsuiv"))  # it writes some short words in Cyrillic
 
-    def record(self, text, others, who):
+    def record(self, text, others, who, fixed=None):
         """(mp3, what the recogniser heard, share of letters wrong): the best of several takes."""
         import lameenc
         import numpy as np
@@ -145,6 +148,8 @@ class Local:
         takes = [(first, 10, 0.92), (first, 16, 0.86), (first, 10, 0.98), (first, 20, 0.92), (other, 12, 0.9), (other, 20, 0.82)]
         if len(want[0].split()) == 1 and len(want[0]) < 16:  # single words are the hardest, and the sound pairs must be exact
             takes += [(s, n, v) for v, n in ((0.9, 12), (0.8, 16), (1.0, 16)) for s in (0, 9, 3, 5, 8, 4)]
+        if fixed:
+            takes = [tuple(fixed)]
         for i, (sid, steps, speed) in enumerate(takes):
             x, rate = self.take(text.capitalize() + "!" if i > 5 else read, sid, steps, speed)  # "!" helps short words
             got = self.hear(x, rate)
@@ -196,17 +201,18 @@ def main():
     a.add_argument("--voice2", help="second speaker in conversations (cloud voices)")
     a = a.parse_args()
     table = {k.lower(): v for k, v in json.loads((ROOT / "tools/pronounce.json").read_text(encoding="utf-8")).items()}
+    chosen = json.loads((ROOT / "tools/takes.json").read_text(encoding="utf-8"))
     local = None
 
     def get(voice, text, others, who):
         """(mp3, heard, share wrong), from the cache when this voice already said exactly this."""
         nonlocal local
         read = respell(text, table)
-        f = CACHE / "clips" / (hashlib.sha256(f"{voice}|{who if voice == LOCAL else ''}|{read}".encode()).hexdigest()[:32] + ".json")
+        f = CACHE / "clips" / (hashlib.sha256(f"{voice}|{who if voice == LOCAL else ''}|{read}{chosen.get(text, '') if voice == LOCAL else ''}".encode()).hexdigest()[:32] + ".json")
         if not f.exists():
             if voice == LOCAL:
                 local = local or Local()
-                mp3, heard, bad = local.record(read, others, who)
+                mp3, heard, bad = local.record(read, others, who, chosen.get(text))
             else:
                 mp3, heard, bad = cloud_retry(voice, read), "", 0
             f.parent.mkdir(parents=True, exist_ok=True)
