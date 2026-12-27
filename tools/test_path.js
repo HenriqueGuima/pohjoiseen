@@ -133,6 +133,13 @@ globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.lengt
   T.act.review(); right();
   assert.equal(st.cards[w0].b, 1, 'typed from memory a day later');
   T.study(words.id); assert.equal(steps('vmeet'), words.ids.length - 5, 'then the rest of the set');
+  // Older items that are due join a new set, labelled in the round, when repeated and in the list at the end.
+  st.cards[w0].due = now - 1; T.study(nums.id);
+  const old = T.ui.q.findIndex(q => q[4]); assert.equal(T.ui.q[old][0], w0); assert.equal(T.ui.q.filter(q => q[4]).length, 1);
+  T.ui.i = old; assert(T.V.practise().includes('From before'));
+  T.ui.res = { r: 0, o: [] }; T.settle(0); assert.equal(T.ui.q.at(-1)[4], 1);
+  T.ui.i = 0; assert(!T.V.practise().includes('From before'));
+  T.ui.i = T.ui.q.length; assert.equal(T.V.practise().split('From before').length, 2);
   T.study(nums.id); assert.deepEqual(['vmeet', 'vpick', 'nsay', 'nhear'].map(steps), [5, 5, 5, 5]);
   st.cards[n0] = { b: 2, t: now, due: now - 1 }; T.ui.q = [[n0, 'nhear']]; T.ui.i = 0; T.ui.res = { r: 0, o: [] }; T.settle(0);
   assert.equal(st.cards[n0].b, 1); assert.deepEqual(T.ui.q[1], [n0, 'nhear', null, 1], 'a miss comes back once');
