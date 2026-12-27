@@ -1,5 +1,11 @@
 [
   {
+    "version": "0.11.0",
+    "notes": [
+      "Pictures beside sentences and words, wherever one fits."
+    ]
+  },
+  {
     "version": "0.10.0",
     "notes": [
       "Tap any word in a sentence to see what it means. Verbs are blue and show their base form, what this form means and how they change.",

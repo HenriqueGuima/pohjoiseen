@@ -17,7 +17,7 @@ let now = new Date(2026, 0, 5, 20, 0).getTime();
 const RealDate = Date;
 globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.length ? a : [now])); } static now() { return now; } };
 
-(0, eval)(code + ';globalThis.T={session,rate,settle,merge,answer,check,act,here,L,V,achievements,fresh,monthGain,analyse,formText,formTable,uses,allSaved,practiseSaved,get VB(){return VB},get GL(){return GL},study,grammar,dueNow,get GT(){return GT},lessons,sameNumber,goal,get SETS(){return SETS},get C(){return C},byId,get ui(){return ui},get st(){return st},get D(){return D}}}');
+(0, eval)(code + ';globalThis.T={session,rate,settle,merge,answer,check,act,here,L,V,achievements,fresh,monthGain,analyse,formText,formTable,uses,allSaved,practiseSaved,pic,get PIC(){return PIC},get VB(){return VB},get GL(){return GL},study,grammar,dueNow,get GT(){return GT},lessons,sameNumber,goal,get SETS(){return SETS},get C(){return C},byId,get ui(){return ui},get st(){return st},get D(){return D}}}');
 
 (async () => {
   await new Promise(r => setTimeout(r, 50));
@@ -191,6 +191,10 @@ globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.lengt
   const key = w => w.toLowerCase().replace(/[^\p{L}\p{N}-]/gu, ''), forms = new Set(T.D.w.flatMap(w => [w.w, ...(w.x ? [w.x.sp, w.x.wr].map(t => t.match(/\*(.+)\*/)[1]) : [])]).map(key)), none = new Set();
   text.forEach(t => t.split(' ').forEach((w, i) => { const a = T.analyse(t, i); if (a) { const x = T.formText(a) + T.formTable(a.v); assert(!/undefined|NaN/.test(x) && T.formText(a).length > 6, t + ' ' + w + ' ' + T.formText(a)); } else if (key(w) && !T.GL[key(w)] && !T.VB.gl[key(w)] && !forms.has(key(w))) none.add(key(w)); }));
   assert.deepEqual([...none], []);
+  // Every picture belongs to a sentence or word that exists, and every drawing is used.
+  Object.entries(T.PIC.of).forEach(([id, n]) => { assert(T.byId[id], id); n.split(' ').forEach(x => assert(T.PIC.art[x], x)); });
+  assert.deepEqual(Object.keys(T.PIC.art).filter(n => !Object.values(T.PIC.of).some(v => v.split(' ').includes(n))), []);
+  assert(!Object.values(T.PIC.art).some(b => /<script|\son\w+=|href="(?!#)/i.test(b)));
   st.cards = {}; delete st.gone; st.cards['sv-' + w0] = { b: 1, t: now, due: now + 9e9 }; st.cards['sv-' + a.id] = { b: 1, t: now + 1, due: now + 9e9 };
   assert.deepEqual(T.allSaved(), [a.id, w0]); assert.equal(T.dueNow().length, 0); T.practiseSaved(); assert.equal(T.ui.q.length, 4);
   T.merge({ cards: { ['sv-' + w0]: { b: 0, t: now + 5, due: 0 } } }); assert.deepEqual(T.allSaved(), [a.id], 'removed on another phone');
