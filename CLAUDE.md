@@ -16,7 +16,7 @@ A Finnish course app made for Henrique. Private use, never published; other peop
 
 ## Layout
 
-- `www/`: the whole app. `index.html` (plain JS, no build step), `data.json` (sentences and words), `audio-1..6.json` and `audio-w.json` (base64 MP3 by clip name), `library.json` (8,000 Tatoeba examples, English only), `course.json` (12 chapters), `learn.json` (word and number sets). Audio packs `d`, `g` and `p` hold the conversations, drills and sound pairs, `e` the words' example sentences and `n` the numbers.
+- `www/`: the whole app. `index.html` (plain JS, no build step), `data.json` (sentences and words), `audio-1..6.json` and `audio-w.json` (base64 MP3 by clip name), `library.json` (8,000 Tatoeba examples, English only), `course.json` (12 chapters), `learn.json` (word and number sets), `verbs.json` (verbs and their forms). Audio packs `d`, `g` and `p` hold the conversations, drills and sound pairs, `e` the words' example sentences and `n` the numbers.
 - `app/`: a small Android WebView shell. `MainActivity.java` serves `www/` from the APK; `Native.java` (`window.Native`) does the API calls and updates and keeps the login token away from the page. `Speech.java` is the phone's own Finnish voice and speech recognition.
 - `api/`: PHP 8.1+ and MySQL on cPanel, modelled on gm-tracker. `api/migrations/NNN_name.sql` apply themselves after a deploy.
 - `tools/make_audio.py`: records the audio with a free local voice (Supertonic 3), listens back with a recogniser and retries clips that come out wrong. It can use Azure or Google instead. Run it after adding or changing any Finnish text. Its cache (`audio-cache/`) isn't in git: without it everything is recorded again.
@@ -55,6 +55,8 @@ Progress lives in localStorage and works offline. When signed in, `sync()` sends
 - `st.days` counts answers per day and skill (`SKILL`) and `k`, how much was learned. It syncs; the larger count wins.
 - `achievements` works badges out from the cards and `st.days`; `fresh` gives the ones to celebrate at the end of a round. What was celebrated, the goal and the off switch are in `localStorage.pohjoiseenAch` and aren't synced.
 - `www/vendor.js` holds confetti and rolling numbers (see `tools/vendor.md`). Everything must work without it.
+- `lines` draws Finnish with every word tappable; a tap opens `openWord`'s sheet. `analyse` finds a verb form in `verbs.json` (`v` verbs: `w`, `en`, `po`, `p` main written forms, `s` spoken ones, `i` its place among the words; `f` form to verb and codes, read by `formText`; `gl` meanings of other words) and uses the words before it to choose between codes. New Finnish text needs its new verb forms and meanings there: `test_path.js` lists what's missing. Verb positions are progress ids (`verb-<n>`) and clip names (`b<n>`), so add at the end.
+- Saved cards are records `sv-<id>`, so they sync and can be removed like any other.
 - `sfx` plays the short sounds and `play` waits for them; `move` animates cards and results and respects reduced motion. `plan` hands the reminder (`Reminder.java`) what is due on the next 30 days.
 - Tricky ones are records that were missed and are due. They are offered, never pushed.
 

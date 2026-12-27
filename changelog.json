@@ -1,5 +1,13 @@
 [
   {
+    "version": "0.10.0",
+    "notes": [
+      "Tap any word in a sentence to see what it means. Verbs are blue and show their base form, what this form means and how they change.",
+      "Save any word, number, sentence or verb with the bookmark. They’re all in Learn, Saved, and you can practise them together.",
+      "When an older word or number comes back in a new set, it now says “From before”."
+    ]
+  },
+  {
     "version": "0.9.1",
     "notes": [
       "When an older word or number comes back in a new set, it now says “From before”."

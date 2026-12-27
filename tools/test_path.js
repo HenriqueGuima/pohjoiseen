@@ -17,7 +17,7 @@ let now = new Date(2026, 0, 5, 20, 0).getTime();
 const RealDate = Date;
 globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.length ? a : [now])); } static now() { return now; } };
 
-(0, eval)(code + ';globalThis.T={session,rate,settle,merge,answer,check,act,here,L,V,achievements,fresh,monthGain,study,grammar,dueNow,get GT(){return GT},lessons,sameNumber,goal,get SETS(){return SETS},get C(){return C},byId,get ui(){return ui},get st(){return st},get D(){return D}}}');
+(0, eval)(code + ';globalThis.T={session,rate,settle,merge,answer,check,act,here,L,V,achievements,fresh,monthGain,analyse,formText,formTable,uses,allSaved,practiseSaved,get VB(){return VB},get GL(){return GL},study,grammar,dueNow,get GT(){return GT},lessons,sameNumber,goal,get SETS(){return SETS},get C(){return C},byId,get ui(){return ui},get st(){return st},get D(){return D}}}');
 
 (async () => {
   await new Promise(r => setTimeout(r, 50));
@@ -179,12 +179,29 @@ globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.lengt
   assert(!/undefined|NaN/.test(T.V.stats()), 'charts with data');
   st.cards = {}; st.days = {};
 
+  // Verbs: the words around a form decide what it is.
+  const an = (line, i) => { const a = T.analyse(line, i); return a && T.VB.v[a.v].w + ' ' + a.c; };
+  assert.equal(an('En voi puhua nyt.', 1), 'voida n'); assert.equal(an('Voi on jääkaapissa.', 0), null); assert.equal(an('Voi ei! Unohdin lompakkoni!', 0), null);
+  assert.equal(an('Miten nyt voi yhtäkkii sataa?', 4), 'sataa f'); assert.equal(an('Syksyllä sataa paljon.', 1), 'sataa p3');
+  assert.equal(an('Avaa suu, kiitos.', 0), 'avata k2'); assert.equal(an('Voitsä kertoo mulle, mitä tapahtu?', 1), 'kertoa F'); assert.equal(an('Mä en nukkunu hyvin.', 2), 'nukkua pt');
+  assert.equal(an('Se riippuu säästä.', 2), null); assert.equal(an('Kuuluuko sähkö vuokraan?', 2), null);
+  assert.equal(an('Ota kengät pois.', 0), 'ottaa k2'); assert.equal(an('Se ei vastaa puhelimeen.', 2), 'vastata n');
+  // Every tappable word has a meaning, every verb an explanation and a table, and saving works like a card that syncs.
+  const text = [...T.D.s.map(s => s.sp), ...T.D.w.filter(w => w.x).map(w => w.x.sp), ...T.C.flatMap(c => c.lines.map(l => l.sp))].map(t => t.replace(/\*/g, ''));
+  const key = w => w.toLowerCase().replace(/[^\p{L}\p{N}-]/gu, ''), forms = new Set(T.D.w.flatMap(w => [w.w, ...(w.x ? [w.x.sp, w.x.wr].map(t => t.match(/\*(.+)\*/)[1]) : [])]).map(key)), none = new Set();
+  text.forEach(t => t.split(' ').forEach((w, i) => { const a = T.analyse(t, i); if (a) { const x = T.formText(a) + T.formTable(a.v); assert(!/undefined|NaN/.test(x) && T.formText(a).length > 6, t + ' ' + w + ' ' + T.formText(a)); } else if (key(w) && !T.GL[key(w)] && !T.VB.gl[key(w)] && !forms.has(key(w))) none.add(key(w)); }));
+  assert.deepEqual([...none], []);
+  st.cards = {}; delete st.gone; st.cards['sv-' + w0] = { b: 1, t: now, due: now + 9e9 }; st.cards['sv-' + a.id] = { b: 1, t: now + 1, due: now + 9e9 };
+  assert.deepEqual(T.allSaved(), [a.id, w0]); assert.equal(T.dueNow().length, 0); T.practiseSaved(); assert.equal(T.ui.q.length, 4);
+  T.merge({ cards: { ['sv-' + w0]: { b: 0, t: now + 5, due: 0 } } }); assert.deepEqual(T.allSaved(), [a.id], 'removed on another phone');
+  st.cards = {}; delete st.gone; st.days = {};
+
   // Level check: one slip in a level is forgiven, two are not.
   const ans = ok => { const [id, o] = T.ui.q[T.ui.i]; T.answer(o ? (ok ? o.indexOf(T.D.s.find(s => s.id === id).en) : 'no') : ok ? 'yes' : 'no'); };
   T.check(); ans(false); ans(true); ans(true); assert(!T.ui.done);
   ans(true); ans(false); ans(false); assert.equal(T.ui.done, 2);
   T.check(); for (let i = 0; i < 18; i++) ans(i % 3 !== 0); assert.equal(T.ui.done, 6);
 
-  for (const v of ['route', 'stats', 'words', 'practise', 'learn', 'ach']) { T.ui.q = null; assert(!/undefined|NaN/.test(T.V[v]()), v); }
+  for (const v of ['route', 'stats', 'words', 'practise', 'learn', 'ach', 'saved']) { T.ui.q = null; assert(!/undefined|NaN/.test(T.V[v]()), v); }
   console.log('ok');
 })().catch(e => { console.error(e); process.exit(1); });

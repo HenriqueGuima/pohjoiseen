@@ -45,6 +45,7 @@ def clips():
     p["w"] = [(f"w{i}", w["w"], w["w"], 1) for i, w in enumerate(d["w"])]
     plain = lambda t: t.replace("*", "")
     p["e"] = [(f"e{i}", plain(w["x"]["sp"]), plain(w["x"]["wr"]), 1) for i, w in enumerate(d["w"]) if "x" in w]
+    p["b"] = [(f"b{i}", v["w"], v["w"], 1) for i, v in enumerate(json.loads((WWW / "verbs.json").read_text(encoding="utf-8"))["v"]) if "i" not in v]
     p["n"] = []
     for s in json.loads((WWW / "learn.json").read_text(encoding="utf-8"))["n"]:
         for i, x in enumerate(s["i"]):
