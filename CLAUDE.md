@@ -77,6 +77,7 @@ The triangle at the top of an exercise reports a mistake (`report`, `api/private
 
 ## Building and testing
 
+- Henrique wants finished, tested updates released without being asked first (2026-12-27): push to `main`, run `build-apk` with the next version and check what `/health` offers. Still ask before anything that deletes data, changes accounts or costs money.
 - `node tools/test_path.js` checks the learning path rules and the word and number data. Run it after changing `session`, `rate` or `answer`.
 - The APK is built by the `build-apk` workflow. `app/build.sh` runs on Ubuntu only (24.04 packages, listed at its top), not on Windows. It compiles against API 23, so newer Android APIs aren't available at compile time; moving to Gradle is fine if one is needed. Don't use lambdas in the Java code.
 - API tests: `api/tests/smoke.sh` with `DB_DSN`, `DB_USER` and `DB_PASS` for an empty database. The `check` workflow runs them.
