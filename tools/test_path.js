@@ -17,7 +17,7 @@ let now = new Date(2026, 0, 5, 20, 0).getTime();
 const RealDate = Date;
 globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.length ? a : [now])); } static now() { return now; } };
 
-(0, eval)(code + ';globalThis.T={session,rate,settle,merge,answer,check,act,here,L,V,achievements,fresh,monthGain,analyse,formText,formTable,uses,allSaved,practiseSaved,pic,get PIC(){return PIC},get VB(){return VB},get GL(){return GL},study,grammar,dueNow,get GT(){return GT},lessons,sameNumber,goal,get SETS(){return SETS},get C(){return C},byId,get ui(){return ui},get st(){return st},get D(){return D}}}');
+(0, eval)(code + ';globalThis.T={session,rate,settle,merge,answer,check,act,here,L,V,achievements,fresh,monthGain,analyse,formText,formTable,uses,allSaved,practiseSaved,pic,get PIC(){return PIC},get VB(){return VB},get GL(){return GL},lesson,study,grammar,dueNow,get GT(){return GT},lessons,sameNumber,goal,get SETS(){return SETS},get C(){return C},byId,get ui(){return ui},get st(){return st},get D(){return D}}}');
 
 (async () => {
   await new Promise(r => setTimeout(r, 50));
@@ -199,6 +199,15 @@ globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.lengt
   assert.deepEqual(T.allSaved(), [a.id, w0]); assert.equal(T.dueNow().length, 0); T.practiseSaved(); assert.equal(T.ui.q.length, 4);
   T.merge({ cards: { ['sv-' + w0]: { b: 0, t: now + 5, due: 0 } } }); assert.deepEqual(T.allSaved(), [a.id], 'removed on another phone');
   st.cards = {}; delete st.gone; st.days = {};
+
+  // A finished chapter is celebrated once, with its numbers, and its postcard opens again from Progress.
+  const c1 = T.C[0]; T.lessons(c1).forEach(l => l.ids ? l.ids.forEach(id => st.cards[id] = { b: 0, t: now, due: now + 9e9 }) : ['mix', 'turn'].includes(l.k) || l.set || l.gr || (st.cards['les-1-' + l.k] = { b: 1, t: now, due: now + 9e9 }));
+  const last = () => { T.lesson(c1, T.lessons(c1).find(l => l.k === 'turn')); T.ui.i = T.ui.q.length; return T.V.practise(); };
+  const party = last(); assert(party.includes('Chapter 1 finished') && party.includes('Terveisiä Helsingistä!') && !/undefined|NaN/.test(party));
+  assert(party.includes(`data-up="${c1.s.length}"`) && st.cards['les-1-done']);
+  T.act.onward(); assert(!T.V.practise().includes('Chapter 1 finished')); assert(!last().includes('Chapter 1 finished'), 'only once');
+  T.C.forEach(c => { T.ui.c = c.i; assert(!/undefined|NaN/.test(T.V.fin()), c.t); });
+  st.cards = {}; st.days = {};
 
   // Level check: one slip in a level is forgiven, two are not.
   const ans = ok => { const [id, o] = T.ui.q[T.ui.i]; T.answer(o ? (ok ? o.indexOf(T.D.s.find(s => s.id === id).en) : 'no') : ok ? 'yes' : 'no'); };
