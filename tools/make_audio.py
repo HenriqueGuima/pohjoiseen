@@ -145,7 +145,7 @@ class Local:
         best = None
         first, second = ((0, 8), (9, 0))[who - 1] if len(want[0].split()) > 1 or who == 2 else (0, 9)
         other = second if who == 1 else first
-        takes = [(first, 10, 0.92), (first, 16, 0.86), (first, 10, 0.98), (first, 20, 0.92), (other, 12, 0.9), (other, 20, 0.82)]
+        takes = [(first, 20, 0.84), (first, 24, 0.76), (first, 16, 0.8), (first, 20, 0.92), (other, 24, 0.8), (other, 20, 0.86)]  # faster ones blur the vowels
         if len(want[0].split()) == 1 and len(want[0]) < 16:  # single words are the hardest, and the sound pairs must be exact
             takes += [(s, n, v) for v, n in ((0.9, 12), (0.8, 16), (1.0, 16)) for s in (0, 9, 3, 5, 8, 4)]
         if fixed:

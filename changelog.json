@@ -1,5 +1,11 @@
 [
   {
+    "version": "0.12.4",
+    "notes": [
+      "315 recordings are slower and clearer, after a check of every clip."
+    ]
+  },
+  {
     "version": "0.12.3",
     "notes": [
       "Check my speech understands numbers: when your phone writes “1” for “yks”, it counts as right.",
