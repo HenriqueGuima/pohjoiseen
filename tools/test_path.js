@@ -17,7 +17,7 @@ let now = new Date(2026, 0, 5, 20, 0).getTime();
 const RealDate = Date;
 globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.length ? a : [now])); } static now() { return now; } };
 
-(0, eval)(code + ';globalThis.T={session,rate,settle,merge,answer,check,act,here,L,V,achievements,fresh,monthGain,analyse,formText,formTable,uses,allSaved,practiseSaved,pic,get PIC(){return PIC},get VB(){return VB},get GL(){return GL},lesson,study,grammar,dueNow,get GT(){return GT},lessons,sameNumber,goal,get SETS(){return SETS},get C(){return C},byId,get ui(){return ui},get st(){return st},get D(){return D}}}');
+(0, eval)(code + ';globalThis.T={session,rate,settle,merge,answer,check,act,here,L,V,achievements,fresh,monthGain,analyse,formText,formTable,uses,allSaved,practiseSaved,pic,get PIC(){return PIC},get VB(){return VB},get GL(){return GL},fiNum,inWords,get LRN(){return LRN},lesson,study,grammar,dueNow,get GT(){return GT},lessons,sameNumber,goal,get SETS(){return SETS},get C(){return C},byId,get ui(){return ui},get st(){return st},get D(){return D}}}');
 
 (async () => {
   await new Promise(r => setTimeout(r, 50));
@@ -210,6 +210,19 @@ globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.lengt
   st.cards = {}; st.days = {};
 
   assert(!/<canvas|OffscreenCanvas|createElement\('canvas/.test(html + fs.readFileSync(path.join(www, 'vendor.js'), 'utf8')), 'a canvas turned the screen white on his phone');
+
+  // The phone writes numbers as digits; they count as the words he was meant to say.
+  [[1, 'yks', 'yksi'], [25, 'kakskytviis', 'kaksikymmentäviisi'], [38, 'kolkytkaheksan', 'kolmekymmentäkahdeksan'], [17, 'seittemäntoista', 'seitsemäntoista'], [100, 'sata', 'sata'], [450, 'neljäsataaviiskyt', 'neljäsataaviisikymmentä'], [2000, 'kakstuhatta', 'kaksituhatta']]
+    .forEach(([n, sp, wr]) => assert.deepEqual([T.fiNum(n, 0), T.fiNum(n)], [sp, wr]));
+  T.LRN.n.filter(s => ['ten', 'teens', 'tens', 'between', 'hundreds'].includes(s.id)).forEach(s => s.i.forEach(x => { assert.equal(T.fiNum(+x.d), x.wr); assert.equal(T.fiNum(+x.d, 0), x.sp); }));
+  const hears = (id, kind, ...heard) => { T.ui.q = [[id, kind]]; T.ui.i = 0; T.ui.v = 'practise'; T.ui.lis = true; T.ui.said = null; window.nativeHeard('', heard); return T.ui.said.r; };
+  const sid = t => T.D.s.find(s => s.sp === t).id;
+  assert.equal(hears(sid('Yks kahvi, kiitos.'), 'say', '1 kahvi kiitos'), 2); assert.equal(hears(sid('Yks kahvi, kiitos.'), 'say', '2 kahvia kiitos'), 0);
+  assert.equal(hears(sid('Mulla on kolme kissaa.'), 'say', 'mulla on 3 kissaa'), 2);
+  assert.equal(hears('n-ten-1', 'nsay', '1'), 2); assert.equal(hears('n-ten-1', 'nsay', 'yks'), 2); assert.equal(hears('n-ten-1', 'nsay', 'yksi'), 2); assert.equal(hears('n-ten-1', 'nsay', '2'), 0);
+  assert.equal(hears('n-clock-1', 'nsay', 'puoli 3'), 2); assert.equal(hears('n-clock-1', 'nsay', '2.30'), 2); assert.equal(hears('n-clock-1', 'nsay', 'puoli 2'), 0);
+  assert.equal(hears('n-prices-2', 'nsay', '3,50 €'), 2); assert.equal(hears('n-thousands-1', 'nsay', '1 200'), 2); assert.equal(hears('n-between-1', 'nsay', '25'), 2);
+  T.D.s.concat(T.D.w.filter(w => w.x).map(w => w.x)).forEach(s => { const t = s.sp.replace(/\*/g, ''); if (/(^| )(yks|kaks|kolme|neljä|viis|kuus|kymmenen)( |$)/i.test(t)) { const d = t.replace(/(^| )(yks|kaks|kolme|neljä|viis|kuus|kymmenen)(?= |$)/gi, (_, a, w) => a + { yks: 1, kaks: 2, kolme: 3, neljä: 4, viis: 5, kuus: 6, kymmenen: 10 }[w.toLowerCase()]); assert.equal(T.inWords(d, [t]).toLowerCase().replace(/[.,?!]/g, ''), t.toLowerCase().replace(/[.,?!]/g, ''), t); } });
 
   // Level check: one slip in a level is forgiven, two are not.
   const ans = ok => { const [id, o] = T.ui.q[T.ui.i]; T.answer(o ? (ok ? o.indexOf(T.D.s.find(s => s.id === id).en) : 'no') : ok ? 'yes' : 'no'); };

@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.12.3",
+    "notes": [
+      "Check my speech understands numbers: when your phone writes “1” for “yks”, it counts as right.",
+      "You can check your speech in the number exercises too."
+    ]
+  },
+  {
     "version": "0.12.2",
     "notes": [
       "“Mua janottaa” and “Mua jännittää puhua suomee töissä” have clearer recordings, thanks to your report."
