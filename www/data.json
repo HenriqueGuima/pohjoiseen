@@ -9781,6 +9781,1002 @@
 "en": "I don't mind either way.",
 "po": "Para mim tanto faz."
 }
+},
+{
+"lv": 5,
+"w": "tehtävä",
+"en": "task, exercise",
+"po": "tarefa, exercício",
+"x": {
+"sp": "Lue *tehtävä* huolellisesti.",
+"wr": "Lue *tehtävä* huolellisesti.",
+"en": "Read the task carefully.",
+"po": "Lê a tarefa com atenção."
+}
+},
+{
+"lv": 5,
+"w": "ohje",
+"en": "instruction",
+"po": "instrução",
+"x": {
+"sp": "Seuraa annettuja *ohjeita*.",
+"wr": "Seuraa annettuja *ohjeita*.",
+"en": "Follow the given instructions.",
+"po": "Segue as instruções dadas."
+}
+},
+{
+"lv": 5,
+"w": "valita",
+"en": "to choose",
+"po": "escolher",
+"x": {
+"sp": "*Valitse* oikea vaihtoehto.",
+"wr": "*Valitse* oikea vaihtoehto.",
+"en": "Choose the correct option.",
+"po": "Escolhe a opção correta."
+}
+},
+{
+"lv": 5,
+"w": "vaihtoehto",
+"en": "option, alternative",
+"po": "opção, alternativa",
+"x": {
+"sp": "Vain yksi *vaihtoehto* on oikein.",
+"wr": "Vain yksi *vaihtoehto* on oikein.",
+"en": "Only one option is correct.",
+"po": "Só uma opção está certa."
+}
+},
+{
+"lv": 5,
+"w": "täydentää",
+"en": "to complete, to fill in",
+"po": "completar",
+"x": {
+"sp": "*Täydennä* puuttuvat tiedot.",
+"wr": "*Täydennä* puuttuvat tiedot.",
+"en": "Complete the missing information.",
+"po": "Completa a informação que falta."
+}
+},
+{
+"lv": 5,
+"w": "merkitä",
+"en": "to mark, to mean",
+"po": "assinalar, significar",
+"x": {
+"sp": "*Merkitse* vastauksesi rastilla.",
+"wr": "*Merkitse* vastauksesi rastilla.",
+"en": "Mark your answer with a cross.",
+"po": "Assinala a tua resposta com uma cruz."
+}
+},
+{
+"lv": 5,
+"w": "vastaus",
+"en": "answer",
+"po": "resposta",
+"x": {
+"sp": "Kirjoita *vastaus* omin sanoin.",
+"wr": "Kirjoita *vastaus* omin sanoin.",
+"en": "Write the answer in your own words.",
+"po": "Escreve a resposta por palavras tuas."
+}
+},
+{
+"lv": 5,
+"w": "kysymys",
+"en": "question",
+"po": "pergunta",
+"x": {
+"sp": "Lue ensin kaikki *kysymykset*.",
+"wr": "Lue ensin kaikki *kysymykset*.",
+"en": "Read all the questions first.",
+"po": "Lê primeiro todas as perguntas."
+}
+},
+{
+"lv": 5,
+"w": "oikein",
+"en": "right, correct",
+"po": "certo",
+"x": {
+"sp": "Onko väite *oikein* vai väärin?",
+"wr": "Onko väite *oikein* vai väärin?",
+"en": "Is the statement true or false?",
+"po": "A afirmação é verdadeira ou falsa?"
+}
+},
+{
+"lv": 5,
+"w": "väärin",
+"en": "wrong, false",
+"po": "errado",
+"x": {
+"sp": "Ymmärsin kysymyksen *väärin*.",
+"wr": "Ymmärsin kysymyksen *väärin*.",
+"en": "I misunderstood the question.",
+"po": "Percebi mal a pergunta."
+}
+},
+{
+"lv": 5,
+"w": "kuvailla",
+"en": "to describe",
+"po": "descrever",
+"x": {
+"sp": "*Kuvaile* kotikaupunkiasi.",
+"wr": "*Kuvaile* kotikaupunkiasi.",
+"en": "Describe your home town.",
+"po": "Descreve a tua cidade."
+}
+},
+{
+"lv": 5,
+"w": "perustella",
+"en": "to give reasons",
+"po": "justificar",
+"x": {
+"sp": "*Perustele* mielipiteesi.",
+"wr": "*Perustele* mielipiteesi.",
+"en": "Give reasons for your opinion.",
+"po": "Justifica a tua opinião."
+}
+},
+{
+"lv": 5,
+"w": "verrata",
+"en": "to compare",
+"po": "comparar",
+"x": {
+"sp": "*Vertaa* näitä kahta asuntoa.",
+"wr": "*Vertaa* näitä kahta asuntoa.",
+"en": "Compare these two flats.",
+"po": "Compara estas duas casas."
+}
+},
+{
+"lv": 5,
+"w": "esitellä",
+"en": "to introduce, to present",
+"po": "apresentar",
+"x": {
+"sp": "*Esittele* itsesi lyhyesti.",
+"wr": "*Esittele* itsesi lyhyesti.",
+"en": "Introduce yourself briefly.",
+"po": "Apresenta-te em poucas palavras."
+}
+},
+{
+"lv": 5,
+"w": "mainita",
+"en": "to mention",
+"po": "mencionar",
+"x": {
+"sp": "*Mainitse* kaksi esimerkkiä.",
+"wr": "*Mainitse* kaksi esimerkkiä.",
+"en": "Mention two examples.",
+"po": "Menciona dois exemplos."
+}
+},
+{
+"lv": 5,
+"w": "esimerkki",
+"en": "example",
+"po": "exemplo",
+"x": {
+"sp": "Anna jokin *esimerkki*.",
+"wr": "Anna jokin *esimerkki*.",
+"en": "Give an example.",
+"po": "Dá um exemplo."
+}
+},
+{
+"lv": 5,
+"w": "syy",
+"en": "reason, cause",
+"po": "motivo, causa",
+"x": {
+"sp": "Mikä on *syy* muuttoon?",
+"wr": "Mikä on *syy* muuttoon?",
+"en": "What's the reason for moving?",
+"po": "Qual é o motivo da mudança?"
+}
+},
+{
+"lv": 5,
+"w": "toivoa",
+"en": "to hope, to wish",
+"po": "esperar, desejar",
+"x": {
+"sp": "*Toivon*, että vastaat pian.",
+"wr": "*Toivon*, että vastaat pian.",
+"en": "I hope you'll answer soon.",
+"po": "Espero que respondas em breve."
+}
+},
+{
+"lv": 5,
+"w": "suositella",
+"en": "to recommend",
+"po": "recomendar",
+"x": {
+"sp": "Mitä ravintolaa *suosittelet*?",
+"wr": "Mitä ravintolaa *suosittelet*?",
+"en": "Which restaurant do you recommend?",
+"po": "Que restaurante recomendas?"
+}
+},
+{
+"lv": 5,
+"w": "teksti",
+"en": "text",
+"po": "texto",
+"x": {
+"sp": "Lue *teksti* ja vastaa kysymyksiin.",
+"wr": "Lue *teksti* ja vastaa kysymyksiin.",
+"en": "Read the text and answer the questions.",
+"po": "Lê o texto e responde às perguntas."
+}
+},
+{
+"lv": 5,
+"w": "otsikko",
+"en": "title, headline",
+"po": "título",
+"x": {
+"sp": "*Otsikko* kertoo tekstin aiheen.",
+"wr": "*Otsikko* kertoo tekstin aiheen.",
+"en": "The title tells you the topic of the text.",
+"po": "O título diz o tema do texto."
+}
+},
+{
+"lv": 5,
+"w": "kappale",
+"en": "paragraph, piece",
+"po": "parágrafo, peça",
+"x": {
+"sp": "Toinen *kappale* kertoo hinnoista.",
+"wr": "Toinen *kappale* kertoo hinnoista.",
+"en": "The second paragraph is about prices.",
+"po": "O segundo parágrafo fala dos preços."
+}
+},
+{
+"lv": 5,
+"w": "ilmoitus",
+"en": "notice, announcement",
+"po": "aviso, anúncio",
+"x": {
+"sp": "Rapussa on *ilmoitus* vesikatkosta.",
+"wr": "Rapussa on *ilmoitus* vesikatkosta.",
+"en": "There's a notice about a water cut in the stairwell.",
+"po": "Há um aviso de corte de água na escada."
+}
+},
+{
+"lv": 5,
+"w": "mainos",
+"en": "advertisement",
+"po": "anúncio publicitário",
+"x": {
+"sp": "Näin *mainoksen* lehdessä.",
+"wr": "Näin *mainoksen* lehdessä.",
+"en": "I saw an advert in the paper.",
+"po": "Vi um anúncio no jornal."
+}
+},
+{
+"lv": 5,
+"w": "kutsu",
+"en": "invitation",
+"po": "convite",
+"x": {
+"sp": "Sain *kutsun* häihin.",
+"wr": "Sain *kutsun* häihin.",
+"en": "I got an invitation to a wedding.",
+"po": "Recebi um convite para um casamento."
+}
+},
+{
+"lv": 5,
+"w": "kirje",
+"en": "letter",
+"po": "carta",
+"x": {
+"sp": "Verottaja lähetti *kirjeen*.",
+"wr": "Verottaja lähetti *kirjeen*.",
+"en": "The tax office sent a letter.",
+"po": "As Finanças mandaram uma carta."
+}
+},
+{
+"lv": 5,
+"w": "palaute",
+"en": "feedback",
+"po": "opinião, comentário",
+"x": {
+"sp": "Anna *palautetta* palvelusta.",
+"wr": "Anna *palautetta* palvelusta.",
+"en": "Give feedback on the service.",
+"po": "Dá a tua opinião sobre o serviço."
+}
+},
+{
+"lv": 5,
+"w": "arvostelu",
+"en": "review",
+"po": "crítica, avaliação",
+"x": {
+"sp": "Luin *arvostelun* elokuvasta.",
+"wr": "Luin *arvostelun* elokuvasta.",
+"en": "I read a review of the film.",
+"po": "Li uma crítica do filme."
+}
+},
+{
+"lv": 5,
+"w": "mielipidekirjoitus",
+"en": "opinion piece",
+"po": "artigo de opinião",
+"x": {
+"sp": "*Mielipidekirjoitus* julkaistiin eilen.",
+"wr": "*Mielipidekirjoitus* julkaistiin eilen.",
+"en": "The opinion piece was published yesterday.",
+"po": "O artigo de opinião foi publicado ontem."
+}
+},
+{
+"lv": 5,
+"w": "kuuntelu",
+"en": "listening",
+"po": "audição",
+"x": {
+"sp": "*Kuuntelu* kestää puoli tuntia.",
+"wr": "*Kuuntelu* kestää puoli tuntia.",
+"en": "The listening part lasts half an hour.",
+"po": "A audição dura meia hora."
+}
+},
+{
+"lv": 5,
+"w": "nauhoite",
+"en": "recording",
+"po": "gravação",
+"x": {
+"sp": "*Nauhoite* alkaa pian.",
+"wr": "*Nauhoite* alkaa pian.",
+"en": "The recording will start soon.",
+"po": "A gravação começa em breve."
+}
+},
+{
+"lv": 5,
+"w": "kerran",
+"en": "once",
+"po": "uma vez",
+"x": {
+"sp": "Kuulet tekstin vain *kerran*.",
+"wr": "Kuulet tekstin vain *kerran*.",
+"en": "You'll hear the text only once.",
+"po": "Só vais ouvir o texto uma vez."
+}
+},
+{
+"lv": 5,
+"w": "kahdesti",
+"en": "twice",
+"po": "duas vezes",
+"x": {
+"sp": "Kuulet jokaisen viestin *kahdesti*.",
+"wr": "Kuulet jokaisen viestin *kahdesti*.",
+"en": "You'll hear each message twice.",
+"po": "Vais ouvir cada mensagem duas vezes."
+}
+},
+{
+"lv": 5,
+"w": "seuraava",
+"en": "next, following",
+"po": "seguinte",
+"x": {
+"sp": "Siirry *seuraavaan* tehtävään.",
+"wr": "Siirry *seuraavaan* tehtävään.",
+"en": "Move on to the next task.",
+"po": "Passa à tarefa seguinte."
+}
+},
+{
+"lv": 5,
+"w": "ensin",
+"en": "first",
+"po": "primeiro",
+"x": {
+"sp": "Kuuntele *ensin* koko viesti.",
+"wr": "Kuuntele *ensin* koko viesti.",
+"en": "First listen to the whole message.",
+"po": "Ouve primeiro a mensagem toda."
+}
+},
+{
+"lv": 5,
+"w": "lopuksi",
+"en": "finally, at the end",
+"po": "por fim",
+"x": {
+"sp": "*Lopuksi* tarkista vastauksesi.",
+"wr": "*Lopuksi* tarkista vastauksesi.",
+"en": "Finally, check your answers.",
+"po": "Por fim, revê as tuas respostas."
+}
+},
+{
+"lv": 5,
+"w": "minuutti",
+"en": "minute",
+"po": "minuto",
+"x": {
+"sp": "Sinulla on kaksi *minuuttia* aikaa.",
+"wr": "Sinulla on kaksi *minuuttia* aikaa.",
+"en": "You have two minutes.",
+"po": "Tens dois minutos."
+}
+},
+{
+"lv": 5,
+"w": "valmistautua",
+"en": "to prepare oneself",
+"po": "preparar-se",
+"x": {
+"sp": "*Valmistaudu* ensin yksi minuutti.",
+"wr": "*Valmistaudu* ensin yksi minuutti.",
+"en": "First prepare for one minute.",
+"po": "Prepara-te primeiro durante um minuto."
+}
+},
+{
+"lv": 5,
+"w": "ammatti",
+"en": "occupation",
+"po": "profissão",
+"x": {
+"sp": "Mikä sinun *ammattisi* on?",
+"wr": "Mikä sinun *ammattisi* on?",
+"en": "What's your occupation?",
+"po": "Qual é a tua profissão?"
+}
+},
+{
+"lv": 5,
+"w": "kotimaa",
+"en": "home country",
+"po": "país de origem",
+"x": {
+"sp": "Käyn *kotimaassani* kerran vuodessa.",
+"wr": "Käyn *kotimaassani* kerran vuodessa.",
+"en": "I visit my home country once a year.",
+"po": "Vou ao meu país uma vez por ano."
+}
+},
+{
+"lv": 5,
+"w": "syntyä",
+"en": "to be born",
+"po": "nascer",
+"x": {
+"sp": "Olen *syntynyt* Portugalissa.",
+"wr": "Olen *syntynyt* Portugalissa.",
+"en": "I was born in Portugal.",
+"po": "Nasci em Portugal."
+}
+},
+{
+"lv": 5,
+"w": "naimisissa",
+"en": "married",
+"po": "casado",
+"x": {
+"sp": "Olen ollut *naimisissa* viisi vuotta.",
+"wr": "Olen ollut *naimisissa* viisi vuotta.",
+"en": "I've been married for five years.",
+"po": "Sou casado há cinco anos."
+}
+},
+{
+"lv": 5,
+"w": "sukulainen",
+"en": "relative",
+"po": "parente",
+"x": {
+"sp": "Minulla on *sukulaisia* Ruotsissa.",
+"wr": "Minulla on *sukulaisia* Ruotsissa.",
+"en": "I have relatives in Sweden.",
+"po": "Tenho parentes na Suécia."
+}
+},
+{
+"lv": 5,
+"w": "lapsuus",
+"en": "childhood",
+"po": "infância",
+"x": {
+"sp": "Vietin *lapsuuteni* maalla.",
+"wr": "Vietin *lapsuuteni* maalla.",
+"en": "I spent my childhood in the countryside.",
+"po": "Passei a infância no campo."
+}
+},
+{
+"lv": 5,
+"w": "tulevaisuus",
+"en": "future",
+"po": "futuro",
+"x": {
+"sp": "*Tulevaisuudessa* haluan opiskella lisää.",
+"wr": "*Tulevaisuudessa* haluan opiskella lisää.",
+"en": "In the future I want to study more.",
+"po": "No futuro quero estudar mais."
+}
+},
+{
+"lv": 5,
+"w": "luonne",
+"en": "character, personality",
+"po": "feitio, personalidade",
+"x": {
+"sp": "Hänellä on rauhallinen *luonne*.",
+"wr": "Hänellä on rauhallinen *luonne*.",
+"en": "She has a calm personality.",
+"po": "Ela tem um feitio calmo."
+}
+},
+{
+"lv": 5,
+"w": "kiinnostunut",
+"en": "interested",
+"po": "interessado",
+"x": {
+"sp": "Olen *kiinnostunut* historiasta.",
+"wr": "Olen *kiinnostunut* historiasta.",
+"en": "I'm interested in history.",
+"po": "Interesso-me por história."
+}
+},
+{
+"lv": 5,
+"w": "valitus",
+"en": "complaint",
+"po": "reclamação",
+"x": {
+"sp": "Haluan tehdä *valituksen*.",
+"wr": "Haluan tehdä *valituksen*.",
+"en": "I want to make a complaint.",
+"po": "Quero fazer uma reclamação."
+}
+},
+{
+"lv": 5,
+"w": "tyytymätön",
+"en": "dissatisfied",
+"po": "insatisfeito",
+"x": {
+"sp": "Olen *tyytymätön* palveluun.",
+"wr": "Olen *tyytymätön* palveluun.",
+"en": "I'm dissatisfied with the service.",
+"po": "Estou insatisfeito com o serviço."
+}
+},
+{
+"lv": 5,
+"w": "korvaus",
+"en": "compensation",
+"po": "indemnização",
+"x": {
+"sp": "Pyydän *korvausta* vahingosta.",
+"wr": "Pyydän *korvausta* vahingosta.",
+"en": "I'm asking for compensation for the damage.",
+"po": "Peço uma indemnização pelo dano."
+}
+},
+{
+"lv": 5,
+"w": "pyyntö",
+"en": "request",
+"po": "pedido",
+"x": {
+"sp": "Kiitos, että vastasitte *pyyntööni*.",
+"wr": "Kiitos, että vastasitte *pyyntööni*.",
+"en": "Thank you for answering my request.",
+"po": "Obrigado por responderem ao meu pedido."
+}
+},
+{
+"lv": 5,
+"w": "ehdotus",
+"en": "suggestion",
+"po": "sugestão, proposta",
+"x": {
+"sp": "Minulla on *ehdotus*.",
+"wr": "Minulla on *ehdotus*.",
+"en": "I have a suggestion.",
+"po": "Tenho uma sugestão."
+}
+},
+{
+"lv": 5,
+"w": "ilmoittautua",
+"en": "to sign up",
+"po": "inscrever-se",
+"x": {
+"sp": "*Ilmoittaudu* kurssille verkossa.",
+"wr": "*Ilmoittaudu* kurssille verkossa.",
+"en": "Sign up for the course online.",
+"po": "Inscreve-te no curso pela internet."
+}
+},
+{
+"lv": 5,
+"w": "tiedustella",
+"en": "to enquire",
+"po": "pedir informações",
+"x": {
+"sp": "*Tiedustelen* vapaita paikkoja.",
+"wr": "*Tiedustelen* vapaita paikkoja.",
+"en": "I'm enquiring about free places.",
+"po": "Queria saber se há vagas."
+}
+},
+{
+"lv": 5,
+"w": "hinta",
+"en": "price",
+"po": "preço",
+"x": {
+"sp": "Mitä kurssin *hintaan* kuuluu?",
+"wr": "Mitä kurssin *hintaan* kuuluu?",
+"en": "What's included in the price of the course?",
+"po": "O que está incluído no preço do curso?"
+}
+},
+{
+"lv": 5,
+"w": "terveisin",
+"en": "regards",
+"po": "com os melhores cumprimentos",
+"x": {
+"sp": "Ystävällisin *terveisin* Tiago Silva",
+"wr": "Ystävällisin *terveisin* Tiago Silva",
+"en": "Kind regards, Tiago Silva",
+"po": "Com os melhores cumprimentos, Tiago Silva"
+}
+},
+{
+"lv": 5,
+"w": "eri mieltä",
+"en": "of a different opinion",
+"po": "em desacordo",
+"x": {
+"sp": "Olen asiasta *eri mieltä*.",
+"wr": "Olen asiasta *eri mieltä*.",
+"en": "I disagree about it.",
+"po": "Não estou de acordo."
+}
+},
+{
+"lv": 5,
+"w": "mielestäni",
+"en": "in my opinion",
+"po": "na minha opinião",
+"x": {
+"sp": "*Mielestäni* se on hyvä idea.",
+"wr": "*Mielestäni* se on hyvä idea.",
+"en": "In my opinion it's a good idea.",
+"po": "Na minha opinião é uma boa ideia."
+}
+},
+{
+"lv": 5,
+"w": "etu",
+"en": "advantage",
+"po": "vantagem",
+"x": {
+"sp": "Etätyön suurin *etu* on vapaus.",
+"wr": "Etätyön suurin *etu* on vapaus.",
+"en": "The biggest advantage of remote work is freedom.",
+"po": "A maior vantagem do teletrabalho é a liberdade."
+}
+},
+{
+"lv": 5,
+"w": "haitta",
+"en": "disadvantage, harm",
+"po": "desvantagem, prejuízo",
+"x": {
+"sp": "Siitä on enemmän *haittaa* kuin hyötyä.",
+"wr": "Siitä on enemmän *haittaa* kuin hyötyä.",
+"en": "It does more harm than good.",
+"po": "Traz mais prejuízo do que benefício."
+}
+},
+{
+"lv": 5,
+"w": "hyöty",
+"en": "benefit, use",
+"po": "benefício, utilidade",
+"x": {
+"sp": "Kielitaidosta on paljon *hyötyä*.",
+"wr": "Kielitaidosta on paljon *hyötyä*.",
+"en": "Language skills are very useful.",
+"po": "Saber línguas é muito útil."
+}
+},
+{
+"lv": 5,
+"w": "ongelma",
+"en": "problem",
+"po": "problema",
+"x": {
+"sp": "Suurin *ongelma* on melu.",
+"wr": "Suurin *ongelma* on melu.",
+"en": "The biggest problem is the noise.",
+"po": "O maior problema é o barulho."
+}
+},
+{
+"lv": 5,
+"w": "ratkaisu",
+"en": "solution",
+"po": "solução",
+"x": {
+"sp": "Löysimme hyvän *ratkaisun*.",
+"wr": "Löysimme hyvän *ratkaisun*.",
+"en": "We found a good solution.",
+"po": "Encontrámos uma boa solução."
+}
+},
+{
+"lv": 5,
+"w": "vaikutus",
+"en": "effect, influence",
+"po": "efeito, influência",
+"x": {
+"sp": "Liikunnalla on hyvä *vaikutus* uneen.",
+"wr": "Liikunnalla on hyvä *vaikutus* uneen.",
+"en": "Exercise has a good effect on sleep.",
+"po": "O exercício tem um bom efeito no sono."
+}
+},
+{
+"lv": 5,
+"w": "väite",
+"en": "claim, statement",
+"po": "afirmação",
+"x": {
+"sp": "En usko tätä *väitettä*.",
+"wr": "En usko tätä *väitettä*.",
+"en": "I don't believe this claim.",
+"po": "Não acredito nesta afirmação."
+}
+},
+{
+"lv": 5,
+"w": "kuitenkin",
+"en": "however",
+"po": "no entanto, contudo",
+"x": {
+"sp": "Se on *kuitenkin* mahdollista.",
+"wr": "Se on *kuitenkin* mahdollista.",
+"en": "It is, however, possible.",
+"po": "No entanto, é possível."
+}
+},
+{
+"lv": 5,
+"w": "lisäksi",
+"en": "in addition",
+"po": "além disso",
+"x": {
+"sp": "*Lisäksi* asunnossa on sauna.",
+"wr": "*Lisäksi* asunnossa on sauna.",
+"en": "In addition, the flat has a sauna.",
+"po": "Além disso, a casa tem sauna."
+}
+},
+{
+"lv": 5,
+"w": "esimerkiksi",
+"en": "for example",
+"po": "por exemplo",
+"x": {
+"sp": "Harrastan liikuntaa, *esimerkiksi* uintia.",
+"wr": "Harrastan liikuntaa, *esimerkiksi* uintia.",
+"en": "I do sports, for example swimming.",
+"po": "Faço desporto, por exemplo natação."
+}
+},
+{
+"lv": 5,
+"w": "ensinnäkin",
+"en": "firstly",
+"po": "em primeiro lugar",
+"x": {
+"sp": "*Ensinnäkin* se on halvempaa.",
+"wr": "*Ensinnäkin* se on halvempaa.",
+"en": "Firstly, it's cheaper.",
+"po": "Em primeiro lugar, é mais barato."
+}
+},
+{
+"lv": 5,
+"w": "toiseksi",
+"en": "secondly",
+"po": "em segundo lugar",
+"x": {
+"sp": "*Toiseksi* se säästää aikaa.",
+"wr": "*Toiseksi* se säästää aikaa.",
+"en": "Secondly, it saves time.",
+"po": "Em segundo lugar, poupa tempo."
+}
+},
+{
+"lv": 5,
+"w": "eli",
+"en": "in other words, or",
+"po": "ou seja",
+"x": {
+"sp": "YKI *eli* yleinen kielitutkinto on kielikoe.",
+"wr": "YKI *eli* yleinen kielitutkinto on kielikoe.",
+"en": "YKI, that is the National Certificate, is a language test.",
+"po": "O YKI, ou seja, o certificado nacional, é um exame de língua."
+}
+},
+{
+"lv": 5,
+"w": "siis",
+"en": "so, therefore",
+"po": "portanto",
+"x": {
+"sp": "Hän *siis* muuttaa Turkuun.",
+"wr": "Hän *siis* muuttaa Turkuun.",
+"en": "So she's moving to Turku.",
+"po": "Portanto, ela muda-se para Turku."
+}
+},
+{
+"lv": 5,
+"w": "sen sijaan",
+"en": "instead",
+"po": "em vez disso",
+"x": {
+"sp": "Menin *sen sijaan* junalla.",
+"wr": "Menin *sen sijaan* junalla.",
+"en": "I went by train instead.",
+"po": "Em vez disso fui de comboio."
+}
+},
+{
+"lv": 5,
+"w": "koska tahansa",
+"en": "any time",
+"po": "a qualquer hora",
+"x": {
+"sp": "Voit soittaa *koska tahansa*.",
+"wr": "Voit soittaa *koska tahansa*.",
+"en": "You can call any time.",
+"po": "Podes ligar a qualquer hora."
+}
+},
+{
+"lv": 5,
+"w": "palvelu",
+"en": "service",
+"po": "serviço",
+"x": {
+"sp": "*Palvelu* on maksuton.",
+"wr": "*Palvelu* on maksuton.",
+"en": "The service is free of charge.",
+"po": "O serviço é gratuito."
+}
+},
+{
+"lv": 5,
+"w": "kunta",
+"en": "municipality",
+"po": "município",
+"x": {
+"sp": "*Kunta* järjestää kielikursseja.",
+"wr": "*Kunta* järjestää kielikursseja.",
+"en": "The municipality organises language courses.",
+"po": "O município organiza cursos de línguas."
+}
+},
+{
+"lv": 5,
+"w": "järjestää",
+"en": "to organise, to arrange",
+"po": "organizar",
+"x": {
+"sp": "Kirjasto *järjestää* tapahtuman.",
+"wr": "Kirjasto *järjestää* tapahtuman.",
+"en": "The library is organising an event.",
+"po": "A biblioteca organiza um evento."
+}
+},
+{
+"lv": 5,
+"w": "tapahtuma",
+"en": "event",
+"po": "evento",
+"x": {
+"sp": "*Tapahtumaan* on vapaa pääsy.",
+"wr": "*Tapahtumaan* on vapaa pääsy.",
+"en": "Entry to the event is free.",
+"po": "A entrada no evento é livre."
+}
+},
+{
+"lv": 5,
+"w": "kierrättää",
+"en": "to recycle",
+"po": "reciclar",
+"x": {
+"sp": "Me *kierrätämme* muovin ja lasin.",
+"wr": "Me *kierrätämme* muovin ja lasin.",
+"en": "We recycle plastic and glass.",
+"po": "Nós reciclamos o plástico e o vidro."
+}
+},
+{
+"lv": 5,
+"w": "terveyskeskus",
+"en": "health centre",
+"po": "centro de saúde",
+"x": {
+"sp": "Varaa aika *terveyskeskuksesta*.",
+"wr": "Varaa aika *terveyskeskuksesta*.",
+"en": "Book an appointment at the health centre.",
+"po": "Marca consulta no centro de saúde."
+}
+},
+{
+"lv": 5,
+"w": "liikunta",
+"en": "exercise, sport",
+"po": "exercício físico",
+"x": {
+"sp": "*Liikunta* on hyväksi terveydelle.",
+"wr": "*Liikunta* on hyväksi terveydelle.",
+"en": "Exercise is good for your health.",
+"po": "O exercício físico faz bem à saúde."
+}
+},
+{
+"lv": 5,
+"w": "vapaaehtoinen",
+"en": "voluntary, volunteer",
+"po": "voluntário",
+"x": {
+"sp": "Olen *vapaaehtoinen* Punaisessa Ristissä.",
+"wr": "Olen *vapaaehtoinen* Punaisessa Ristissä.",
+"en": "I'm a volunteer with the Red Cross.",
+"po": "Sou voluntário na Cruz Vermelha."
+}
+},
+{
+"lv": 5,
+"w": "kulttuuri",
+"en": "culture",
+"po": "cultura",
+"x": {
+"sp": "Suomalainen *kulttuuri* kiinnostaa minua.",
+"wr": "Suomalainen *kulttuuri* kiinnostaa minua.",
+"en": "Finnish culture interests me.",
+"po": "A cultura finlandesa interessa-me."
+}
 }
 ]
 }

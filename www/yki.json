@@ -1,0 +1,1194 @@
+{
+"t": [
+{
+"id": "r1",
+"k": "r",
+"tp": "Home",
+"t": "Ilmoitus asukkaille",
+"en": "A notice to residents",
+"x": "Hyvät asukkaat!\n\nTaloyhtiössämme tehdään putkitöitä ensi viikolla. Vesi on poikki tiistaina 14. maaliskuuta kello 9–15 kaikissa A-rapun asunnoissa. B-rapussa vesi on poikki vasta torstaina samaan aikaan.\n\nOttakaa juomavettä talteen etukäteen ja pitäkää hanat kiinni, kun vesi on poikki. Kun vesi tulee takaisin, se voi olla hetken ruskeaa. Se ei ole vaarallista, mutta antakaa veden valua muutama minuutti ennen kuin juotte sitä.\n\nTyöntekijöiden täytyy päästä myös asuntojen kylpyhuoneisiin. Jos ette ole kotona, huoltoyhtiö avaa oven yleisavaimella. Jos teillä on lemmikki, ilmoittakaa siitä huoltoyhtiöön viimeistään maanantaina.\n\nTerveisin\nTaloyhtiön hallitus",
+"q": [
+[
+"Milloin B-rapussa ei tule vettä?",
+[
+"Torstaina",
+"Tiistaina",
+"Maanantaina"
+],
+"B-rapussa vesi on poikki vasta torstaina."
+],
+[
+"Mitä asukkaiden pitää tehdä ennen vesikatkoa?",
+[
+"Ottaa vettä talteen",
+"Avata hanat",
+"Soittaa hallitukselle"
+],
+"Ottakaa juomavettä talteen etukäteen."
+],
+[
+"Ruskea vesi on vaarallista.",
+[
+"Väärin",
+"Oikein"
+],
+"Se ei ole vaarallista."
+],
+[
+"Miten työntekijät pääsevät asuntoon, jos asukas on poissa?",
+[
+"Huoltoyhtiö avaa oven",
+"Naapuri avaa oven",
+"He tulevat toisena päivänä"
+],
+"Huoltoyhtiö avaa oven yleisavaimella."
+],
+[
+"Kenen täytyy ilmoittaa huoltoyhtiöön?",
+[
+"Asukkaan, jolla on lemmikki",
+"Kaikkien asukkaiden",
+"B-rapun asukkaiden"
+],
+"Jos teillä on lemmikki, ilmoittakaa siitä."
+]
+]
+},
+{
+"id": "r2",
+"k": "r",
+"tp": "Shops and services",
+"t": "Vastaus kurssikyselyyn",
+"en": "A reply to a course enquiry",
+"x": "Hei Tiago,\n\nkiitos viestistäsi! Suomen kielen jatkokurssi alkaa 9. tammikuuta ja kestää kymmenen viikkoa. Opetusta on kaksi kertaa viikossa, maanantaisin ja keskiviikkoisin kello 17.30–19.45. Kurssilla on nyt kolme vapaata paikkaa.\n\nKurssi maksaa 120 euroa. Työttömät ja opiskelijat saavat 30 euron alennuksen, kun he näyttävät todistuksen ensimmäisellä tunnilla. Hintaan kuuluu opetus, mutta oppikirja täytyy ostaa itse.\n\nKysyit, sopiiko kurssi sinulle. Kerroit, että olet opiskellut suomea kaksi vuotta, joten taso on luultavasti oikea. Voit kuitenkin tehdä kotisivuillamme lyhyen testin. Jos kurssi tuntuu liian vaikealta, voit vaihtaa ryhmää kahden ensimmäisen viikon aikana.\n\nIlmoittaudu viimeistään 20. joulukuuta. Jos perut paikkasi sen jälkeen, emme valitettavasti palauta rahaa.\n\nYstävällisin terveisin\nSanna Laine\nkurssisihteeri",
+"q": [
+[
+"Kuinka usein kurssilla on opetusta?",
+[
+"Kaksi kertaa viikossa",
+"Kerran viikossa",
+"Joka arkipäivä"
+],
+"Opetusta on kaksi kertaa viikossa."
+],
+[
+"Paljonko opiskelija maksaa kurssista?",
+[
+"90 euroa",
+"120 euroa",
+"30 euroa"
+],
+"Opiskelijat saavat 30 euron alennuksen: 120 − 30 = 90."
+],
+[
+"Oppikirja kuuluu hintaan.",
+[
+"Väärin",
+"Oikein"
+],
+"Oppikirja täytyy ostaa itse."
+],
+[
+"Mitä Tiago voi tehdä, jos kurssi on liian vaikea?",
+[
+"Vaihtaa ryhmää kurssin alussa",
+"Saada rahat takaisin",
+"Tehdä kurssin uudestaan"
+],
+"Voit vaihtaa ryhmää kahden ensimmäisen viikon aikana."
+],
+[
+"Mitä tapahtuu, jos hän peruu paikan tammikuussa?",
+[
+"Hän ei saa rahaa takaisin",
+"Hän saa puolet takaisin",
+"Hän saa uuden paikan"
+],
+"Jos perut paikkasi sen jälkeen, emme palauta rahaa."
+]
+]
+},
+{
+"id": "r3",
+"k": "r",
+"tp": "Work",
+"t": "Etätyö jakaa mielipiteitä",
+"en": "Opinions differ on remote work",
+"x": "Yhä useampi suomalainen tekee töitä kotona ainakin osan viikosta. Kysyimme kahdelta työntekijältä, mitä he ajattelevat etätyöstä.\n\nOhjelmoija Mikko Salo, 34, on tyytyväinen. ”Säästän joka päivä puolitoista tuntia, kun en matkusta toimistolle. Voin viedä lapset kouluun ja aloittaa työt rauhassa. Pystyn myös keskittymään paremmin, koska kukaan ei keskeytä minua.”\n\nAsiakaspalvelussa työskentelevä Leena Aho, 52, on eri mieltä. ”Kokeilin etätyötä puoli vuotta, mutta palasin toimistolle. Kaipasin työkavereita ja yhteisiä kahvitaukoja. Kotona työpäivä venyi helposti iltaan, enkä osannut lopettaa ajoissa.”\n\nMolemmat ovat samaa mieltä yhdestä asiasta: työntekijän pitäisi saada valita itse. Salo käy toimistolla kerran viikossa, yleensä tiistaisin, koska silloin koko tiimi on paikalla. Aho taas tekee kotona vain ne työt, jotka vaativat hiljaisuutta.",
+"q": [
+[
+"Miksi Mikko Salo pitää etätyöstä?",
+[
+"Hän säästää aikaa",
+"Hän saa enemmän palkkaa",
+"Hän tapaa enemmän ihmisiä"
+],
+"Säästän joka päivä puolitoista tuntia."
+],
+[
+"Miksi Leena Aho palasi toimistolle?",
+[
+"Hän kaipasi työkavereita",
+"Hänen pomonsa pyysi sitä",
+"Hänen tietokoneensa meni rikki"
+],
+"Kaipasin työkavereita ja yhteisiä kahvitaukoja."
+],
+[
+"Leena osasi lopettaa työt ajoissa kotona.",
+[
+"Väärin",
+"Oikein"
+],
+"Työpäivä venyi helposti iltaan."
+],
+[
+"Mistä molemmat ovat samaa mieltä?",
+[
+"Työntekijän pitäisi saada valita",
+"Etätyö on aina parempi",
+"Toimistolla pitää käydä joka päivä"
+],
+"Työntekijän pitäisi saada valita itse."
+],
+[
+"Milloin Mikko käy yleensä toimistolla?",
+[
+"Tiistaisin",
+"Kerran kuukaudessa",
+"Kun työ vaatii hiljaisuutta"
+],
+"Kerran viikossa, yleensä tiistaisin."
+]
+]
+},
+{
+"id": "r4",
+"k": "r",
+"tp": "Health and wellbeing",
+"t": "Nuku paremmin",
+"en": "Sleep better",
+"x": "Joka kolmas aikuinen nukkuu huonosti ainakin silloin tällöin. Useimmiten syynä on stressi, mutta myös tavat vaikuttavat uneen. Unihoitaja Anu Virta kertoo, mitä itse voi tehdä.\n\n”Tärkeintä on säännöllinen rytmi. Herää joka aamu samaan aikaan, myös viikonloppuna, vaikka olisit nukkunut huonosti”, Virta neuvoo.\n\nKahvia kannattaa juoda viimeistään iltapäivällä, sillä kofeiini vaikuttaa kehossa monta tuntia. Liikunta auttaa, mutta rankka harjoitus myöhään illalla voi pitää hereillä. Rauhallinen kävely ennen nukkumaanmenoa on sen sijaan hyvä ajatus.\n\nEntä jos uni ei tule? Virran mukaan sängyssä ei kannata odottaa kovin kauan. ”Nouse ylös, lue hetki kirjaa himmeässä valossa ja mene takaisin sänkyyn vasta, kun väsyttää. Puhelinta ei kannata katsoa.”\n\nJos univaikeudet jatkuvat yli kuukauden, on hyvä varata aika terveyskeskuksesta.",
+"q": [
+[
+"Mikä on yleisin syy huonoon uneen?",
+[
+"Stressi",
+"Kahvi",
+"Liikunta"
+],
+"Useimmiten syynä on stressi."
+],
+[
+"Viikonloppuna kannattaa nukkua pidempään.",
+[
+"Väärin",
+"Oikein"
+],
+"Herää joka aamu samaan aikaan, myös viikonloppuna."
+],
+[
+"Mitä Virta sanoo liikunnasta?",
+[
+"Rauhallinen kävely illalla on hyväksi",
+"Illalla ei saa liikkua ollenkaan",
+"Rankka harjoitus illalla auttaa"
+],
+"Rauhallinen kävely ennen nukkumaanmenoa on hyvä ajatus."
+],
+[
+"Mitä kannattaa tehdä, jos ei saa unta?",
+[
+"Nousta ja lukea hetki",
+"Katsoa puhelinta",
+"Odottaa sängyssä"
+],
+"Nouse ylös, lue hetki kirjaa himmeässä valossa."
+],
+[
+"Milloin kannattaa ottaa yhteyttä terveyskeskukseen?",
+[
+"Kun ongelma on kestänyt yli kuukauden",
+"Yhden huonon yön jälkeen",
+"Vuoden kuluttua"
+],
+"Jos univaikeudet jatkuvat yli kuukauden."
+]
+]
+},
+{
+"id": "r5",
+"k": "r",
+"tp": "Environment",
+"t": "Vaatteet kiertoon",
+"en": "Giving clothes a second life",
+"x": "Suomalaiset ostavat keskimäärin yli kymmenen kiloa vaatteita vuodessa, ja suuri osa niistä jää kaappiin käyttämättä. Turkulainen Emilia Koski, 29, päätti kokeilla, pystyisikö hän elämään vuoden ilman uusia vaatteita.\n\n”Aluksi se oli vaikeaa, koska olin tottunut ostamaan jotain joka kuukausi”, hän kertoo. ”Kolmen kuukauden jälkeen en enää edes ajatellut asiaa.”\n\nKoski lainasi juhlamekon ystävältään, korjasi vanhat farkkunsa ja kävi kirpputorilla kaksi kertaa. Käytetyt vaatteet olivat sallittuja. Vuoden aikana hän säästi noin 800 euroa, ja rahoilla hän matkusti junalla Lappiin.\n\nNyt vuosi on ohi, mutta Koski ei aio palata vanhoihin tapoihinsa. ”Ostan uuden vaatteen vain, jos tarvitsen sitä oikeasti. Ennen ostamista odotan aina viikon. Useimmiten huomaan, etten tarvitse sitä.”\n\nHän kehottaa muitakin kokeilemaan, mutta lyhyemmän ajan. ”Kuukausikin riittää. Siinä ajassa oppii jo paljon omista tavoistaan.”",
+"q": [
+[
+"Mitä Emilia Koski päätti tehdä?",
+[
+"Olla ostamatta uusia vaatteita",
+"Myydä kaikki vaatteensa",
+"Avata kirpputorin"
+],
+"Hän kokeili elää vuoden ilman uusia vaatteita."
+],
+[
+"Emilia sai ostaa käytettyjä vaatteita.",
+[
+"Oikein",
+"Väärin"
+],
+"Käytetyt vaatteet olivat sallittuja."
+],
+[
+"Mihin hän käytti säästämänsä rahat?",
+[
+"Matkaan",
+"Juhlamekkoon",
+"Uusiin farkkuihin"
+],
+"Rahoilla hän matkusti junalla Lappiin."
+],
+[
+"Mitä Emilia tekee nyt ennen kuin ostaa vaatteen?",
+[
+"Hän odottaa viikon",
+"Hän kysyy ystävältä",
+"Hän vertaa hintoja"
+],
+"Ennen ostamista odotan aina viikon."
+],
+[
+"Mitä hän suosittelee muille?",
+[
+"Lyhyempää kokeilua",
+"Samanlaista vuotta",
+"Kirpputorimyyntiä"
+],
+"Kuukausikin riittää."
+]
+]
+},
+{
+"id": "r6",
+"k": "r",
+"tp": "Society",
+"t": "Kirjasto on enemmän kuin kirjoja",
+"en": "An opinion piece about libraries",
+"x": "Kaupunki aikoo sulkea Mäkelän kirjaston, koska se haluaa säästää rahaa. Mielestäni päätös on väärä.\n\nEnsinnäkin kirjasto ei ole vain paikka, josta lainataan kirjoja. Siellä voi käyttää tietokonetta, tehdä läksyjä ja osallistua kielikahvilaan. Monelle vanhukselle se on ainoa paikka, jossa tapaa muita ihmisiä.\n\nToiseksi lähin toinen kirjasto on kuuden kilometrin päässä. Lapset eivät voi mennä sinne yksin, eikä kaikilla ole autoa. Kaupunki sanoo, että verkosta voi lainata e-kirjoja, mutta se ei auta niitä, joilla ei ole tietokonetta.\n\nYmmärrän, että rahaa on vähän. Kirjaston voisi kuitenkin pitää auki lyhyemmän ajan, esimerkiksi neljänä päivänä viikossa. Myös vapaaehtoiset voisivat auttaa.\n\nToivon, että päättäjät käyvät Mäkelän kirjastossa ennen kuin he äänestävät asiasta. Silloin he näkisivät, kuinka tärkeä se on koko alueelle.\n\nNimimerkki Lukija",
+"q": [
+[
+"Mitä mieltä kirjoittaja on kirjaston sulkemisesta?",
+[
+"Hän vastustaa sitä",
+"Hän kannattaa sitä",
+"Hän ei osaa sanoa"
+],
+"Mielestäni päätös on väärä."
+],
+[
+"Miksi kaupunki haluaa sulkea kirjaston?",
+[
+"Säästääkseen rahaa",
+"Koska siellä ei käy ketään",
+"Koska rakennus on huono"
+],
+"Se haluaa säästää rahaa."
+],
+[
+"Toinen kirjasto on lähellä.",
+[
+"Väärin",
+"Oikein"
+],
+"Se on kuuden kilometrin päässä."
+],
+[
+"Mitä kirjoittaja ehdottaa?",
+[
+"Lyhyempiä aukioloaikoja",
+"Uutta rakennusta",
+"Enemmän e-kirjoja"
+],
+"Kirjaston voisi pitää auki lyhyemmän ajan."
+],
+[
+"Mitä hän toivoo päättäjiltä?",
+[
+"Että he käyvät kirjastossa",
+"Että he lainaavat kirjoja",
+"Että he äänestävät heti"
+],
+"Toivon, että päättäjät käyvät Mäkelän kirjastossa."
+]
+]
+},
+{
+"id": "l1",
+"k": "l",
+"tp": "Health and wellbeing",
+"t": "Viesti hammashoitolasta",
+"en": "A message from the dentist",
+"ln": [
+[
+1,
+"Hei, täällä on Maria Lehto Kallion hammashoitolasta."
+],
+[
+1,
+"Teillä on aika hammaslääkärille ensi maanantaina kello kymmenen."
+],
+[
+1,
+"Valitettavasti lääkäri on sairaana, joten meidän täytyy siirtää aikaa."
+],
+[
+1,
+"Voin tarjota uutta aikaa keskiviikkona kello puoli kaksi tai perjantaina kello yhdeksän."
+],
+[
+1,
+"Voitteko soittaa meille tänään ennen neljää ja kertoa, kumpi sopii?"
+],
+[
+1,
+"Numeromme on nolla yhdeksän, viisi viisi viisi, yksi kaksi kolme."
+],
+[
+1,
+"Kiitos ja kuulemiin!"
+]
+],
+"q": [
+[
+"Miksi Maria soittaa?",
+[
+"Aika täytyy siirtää",
+"Lasku on maksamatta",
+"Hammas pitää poistaa"
+],
+"Meidän täytyy siirtää aikaa."
+],
+[
+"Miksi maanantain aika ei onnistu?",
+[
+"Lääkäri on sairaana",
+"Hoitola on kiinni",
+"Aika on varattu toiselle"
+],
+"Lääkäri on sairaana."
+],
+[
+"Mihin aikaan keskiviikon aika on?",
+[
+"13.30",
+"14.30",
+"9.00"
+],
+"Keskiviikkona kello puoli kaksi."
+],
+[
+"Milloin pitää soittaa?",
+[
+"Tänään ennen kello neljää",
+"Huomenna aamulla",
+"Keskiviikkona"
+],
+"Voitteko soittaa meille tänään ennen neljää."
+]
+]
+},
+{
+"id": "l2",
+"k": "l",
+"tp": "Travelling",
+"t": "Kuulutus asemalla",
+"en": "An announcement at the station",
+"ln": [
+[
+2,
+"Hyvät matkustajat."
+],
+[
+2,
+"Juna Turkuun on noin kaksikymmentä minuuttia myöhässä teknisen vian takia."
+],
+[
+2,
+"Juna lähtee poikkeuksellisesti raiteelta kahdeksan, ei raiteelta viisi."
+],
+[
+2,
+"Ravintolavaunu on tällä matkalla suljettu."
+],
+[
+2,
+"Matkustajat, joilla on jatkoyhteys Turun satamaan, voivat käyttää bussia, joka odottaa aseman edessä."
+],
+[
+2,
+"Bussiin pääsee samalla lipulla."
+],
+[
+2,
+"Pahoittelemme myöhästymistä."
+]
+],
+"q": [
+[
+"Miksi juna on myöhässä?",
+[
+"Teknisen vian takia",
+"Lumen takia",
+"Onnettomuuden takia"
+],
+"Teknisen vian takia."
+],
+[
+"Miltä raiteelta juna lähtee?",
+[
+"Kahdeksan",
+"Viisi",
+"Kaksikymmentä"
+],
+"Raiteelta kahdeksan, ei raiteelta viisi."
+],
+[
+"Junassa voi ostaa ruokaa ravintolavaunusta.",
+[
+"Väärin",
+"Oikein"
+],
+"Ravintolavaunu on suljettu."
+],
+[
+"Mitä bussista sanotaan?",
+[
+"Siihen käy sama lippu",
+"Se maksaa erikseen",
+"Se lähtee satamasta"
+],
+"Bussiin pääsee samalla lipulla."
+]
+]
+},
+{
+"id": "l3",
+"k": "l",
+"tp": "Yourself and friends",
+"t": "Ystävän ääniviesti",
+"en": "A voice message from a friend (spoken Finnish)",
+"ln": [
+[
+1,
+"Moi, Veera tässä!"
+],
+[
+1,
+"Mä soitan siitä lauantaista."
+],
+[
+1,
+"Mun sisko tuleeki käymään jo perjantaina, joten mä en pääse sinne konserttiin."
+],
+[
+1,
+"Mulla ois kuitenki kaks lippua, ja ne on jo maksettu."
+],
+[
+1,
+"Haluisitsä ottaa ne ja mennä vaikka jonkun kaverin kanssa?"
+],
+[
+1,
+"Sun ei tarvii maksaa mitään."
+],
+[
+1,
+"Mä oon töissä kuuteen asti, mut voin tuoda liput sulle illalla."
+],
+[
+1,
+"Laita viesti, jos sä oot kotona. Moikka!"
+]
+],
+"q": [
+[
+"Miksi Veera ei pääse konserttiin?",
+[
+"Hänen siskonsa tulee käymään",
+"Hän on töissä",
+"Hän on kipeä"
+],
+"Mun sisko tulee käymään jo perjantaina."
+],
+[
+"Mitä Veera tarjoaa?",
+[
+"Kaksi ilmaista lippua",
+"Kyytiä konserttiin",
+"Rahaa lippuihin"
+],
+"Haluisitsä ottaa ne? Sun ei tarvii maksaa mitään."
+],
+[
+"Milloin hän voi tuoda liput?",
+[
+"Tänään illalla",
+"Perjantaina",
+"Lauantaina"
+],
+"Voin tuoda liput sulle illalla."
+],
+[
+"Mitä hän pyytää tekemään?",
+[
+"Lähettämään viestin",
+"Soittamaan siskolle",
+"Tulemaan töihin"
+],
+"Laita viesti, jos sä oot kotona."
+]
+]
+},
+{
+"id": "l4",
+"k": "l",
+"tp": "Environment",
+"t": "Radion sää ja uutinen",
+"en": "Weather and news on the radio",
+"ln": [
+[
+2,
+"Kello on seitsemän."
+],
+[
+2,
+"Myrsky kaatoi viime yönä puita Etelä-Suomessa, ja noin kolmetuhatta taloutta on ilman sähköä."
+],
+[
+2,
+"Sähköt saadaan takaisin luultavasti iltapäivään mennessä."
+],
+[
+2,
+"Poliisi kehottaa autoilijoita ajamaan varovasti, koska teillä voi olla oksia."
+],
+[
+2,
+"Ja sitten sää."
+],
+[
+2,
+"Tuuli heikkenee aamupäivän aikana, mutta sade jatkuu iltaan asti."
+],
+[
+2,
+"Lämpötila on viidestä kahdeksaan astetta."
+],
+[
+2,
+"Huomenna on kylmempää, ja illalla voi sataa jo lunta."
+]
+],
+"q": [
+[
+"Mitä yöllä tapahtui?",
+[
+"Myrsky kaatoi puita",
+"Satoi paljon lunta",
+"Talossa oli tulipalo"
+],
+"Myrsky kaatoi viime yönä puita."
+],
+[
+"Milloin sähköt palaavat luultavasti?",
+[
+"Iltapäivään mennessä",
+"Heti aamulla",
+"Huomenna"
+],
+"Luultavasti iltapäivään mennessä."
+],
+[
+"Mitä poliisi pyytää?",
+[
+"Ajamaan varovasti",
+"Pysymään kotona",
+"Soittamaan poliisille"
+],
+"Poliisi kehottaa ajamaan varovasti."
+],
+[
+"Millainen sää on huomenna?",
+[
+"Kylmempi",
+"Lämpimämpi",
+"Samanlainen kuin tänään"
+],
+"Huomenna on kylmempää."
+]
+]
+},
+{
+"id": "l5",
+"k": "l",
+"tp": "Culture",
+"t": "Haastattelu: kuoroharrastus",
+"en": "An interview about a hobby",
+"ln": [
+[
+1,
+"Sinä olet laulanut kuorossa jo kymmenen vuotta. Miten kaikki alkoi?"
+],
+[
+2,
+"Muutin uuteen kaupunkiin enkä tuntenut täällä ketään."
+],
+[
+2,
+"Näin kirjastossa ilmoituksen kuorosta ja ajattelin, että siellä voisi tutustua ihmisiin."
+],
+[
+1,
+"Osasitko laulaa ennestään?"
+],
+[
+2,
+"En oikeastaan. Olin laulanut vain suihkussa."
+],
+[
+2,
+"Kuoroon sai onneksi tulla ilman koetta."
+],
+[
+1,
+"Mikä kuorossa on parasta?"
+],
+[
+2,
+"Se, että unohdan työasiat kahdeksi tunniksi. Esiintymisistä en pidä niin paljon, koska ne jännittävät minua yhä."
+]
+],
+"q": [
+[
+"Miksi mies meni kuoroon?",
+[
+"Hän halusi tutustua ihmisiin",
+"Hän oli hyvä laulaja",
+"Hänen ystävänsä lauloi siellä"
+],
+"Siellä voisi tutustua ihmisiin."
+],
+[
+"Mistä hän kuuli kuorosta?",
+[
+"Ilmoituksesta kirjastossa",
+"Työkaverilta",
+"Radiosta"
+],
+"Näin kirjastossa ilmoituksen."
+],
+[
+"Kuoroon täytyi tehdä laulukoe.",
+[
+"Väärin",
+"Oikein"
+],
+"Kuoroon sai tulla ilman koetta."
+],
+[
+"Mitä hän sanoo esiintymisistä?",
+[
+"Ne jännittävät häntä",
+"Ne ovat parasta kuorossa",
+"Niitä on liian vähän"
+],
+"Ne jännittävät minua yhä."
+]
+]
+},
+{
+"id": "l6",
+"k": "l",
+"tp": "Work",
+"t": "Uusi työntekijä",
+"en": "The first day at a new job",
+"ln": [
+[
+1,
+"Tervetuloa taloon! Kerron ensin muutaman käytännön asian."
+],
+[
+1,
+"Työaika on joustava, mutta kaikkien pitää olla paikalla kello kymmenestä kahteen."
+],
+[
+1,
+"Avainkortin saat vastaanotosta, kun näytät henkilökortin."
+],
+[
+1,
+"Lounas maksaa sinulle viisi euroa, ja työnantaja maksaa loput."
+],
+[
+1,
+"Jos sairastut, soita esimiehelle heti aamulla. Pelkkä sähköposti ei riitä."
+],
+[
+1,
+"Torstaina kello yhdeksän on turvallisuuskoulutus, ja se on pakollinen kaikille uusille."
+],
+[
+2,
+"Selvä. Voinko tehdä joskus etätöitä?"
+],
+[
+1,
+"Voit, mutta vasta koeajan jälkeen, eli neljän kuukauden kuluttua."
+]
+],
+"q": [
+[
+"Milloin kaikkien täytyy olla töissä?",
+[
+"Kello 10–14",
+"Kello 9–17",
+"Kello 8–16"
+],
+"Kello kymmenestä kahteen."
+],
+[
+"Mitä pitää tehdä, jos sairastuu?",
+[
+"Soittaa esimiehelle",
+"Lähettää sähköpostia",
+"Käydä vastaanotossa"
+],
+"Soita esimiehelle. Pelkkä sähköposti ei riitä."
+],
+[
+"Torstain koulutus on vapaaehtoinen.",
+[
+"Väärin",
+"Oikein"
+],
+"Se on pakollinen kaikille uusille."
+],
+[
+"Milloin uusi työntekijä voi tehdä etätöitä?",
+[
+"Neljän kuukauden kuluttua",
+"Heti",
+"Ei koskaan"
+],
+"Vasta koeajan jälkeen, eli neljän kuukauden kuluttua."
+]
+]
+},
+{
+"id": "w1",
+"k": "w",
+"tp": "Yourself and friends",
+"t": "Viesti ystävälle",
+"en": "A message to a friend",
+"min": 15,
+"task": "Olet muuttanut uuteen asuntoon. Kirjoita viesti ystävällesi. Kerro asunnosta, pyydä hänet käymään ja ehdota aikaa. Kerro myös, miten asunnolle pääsee.",
+"ten": "You’ve moved to a new flat. Write a message to a friend. Describe the flat, invite them over and suggest a time. Also explain how to get there.",
+"model": "Moi Veera!\n\nMitä kuuluu? Mulle kuuluu hyvää. Mä muutin viime viikolla uuteen asuntoon Kallioon! Se on aika pieni, mutta valoisa, ja siinä on iso parveke. Oon tosi tyytyväinen, koska nyt työmatka kestää vaan kymmenen minuuttia.\n\nHaluaisitko tulla käymään? Sopisko sulle lauantai kello kolme? Mä voin tehdä jotain portugalilaista ruokaa.\n\nTänne on helppo tulla. Mene metrolla Sörnäisiin ja kävele siitä viisi minuuttia. Mun osoite on Vaasankatu 12 B 24. Soita, kun oot ovella.\n\nNähdään toivottavasti pian!\nTiago",
+"ck": [
+"I covered every point in the task",
+"The greeting and ending fit the reader",
+"The style fits: spoken for a friend, written for an office",
+"I linked my ideas with words like *koska*, *mutta* or *lisäksi*",
+"I checked endings, double letters and dots"
+]
+},
+{
+"id": "w2",
+"k": "w",
+"tp": "Shops and services",
+"t": "Valitus verkkokauppaan",
+"en": "A complaint to an online shop",
+"min": 20,
+"task": "Tilasit verkkokaupasta takin, mutta sait väärän koon. Asiakaspalvelu ei ole vastannut puhelimeen. Kirjoita sähköposti. Kerro, mitä tilasit ja mikä on ongelma, ja kerro, mitä haluat kaupan tekevän.",
+"ten": "You ordered a coat online but got the wrong size. Customer service hasn’t answered the phone. Write an email. Say what you ordered and what the problem is, and what you want the shop to do.",
+"model": "Hei,\n\ntilasin verkkokaupastanne sinisen talvitakin 3. marraskuuta (tilausnumero 45871). Paketti tuli eilen, mutta takki on väärää kokoa. Tilasin koon M, mutta sain koon XL.\n\nOlen yrittänyt soittaa asiakaspalveluunne kolme kertaa, mutta kukaan ei ole vastannut. Olen tyytymätön palveluun, koska tarvitsen takin pian.\n\nPyydän, että lähetätte minulle oikean koon mahdollisimman nopeasti. Jos kokoa M ei enää ole, haluan rahat takaisin. Voitteko myös kertoa, miten palautan väärän takin? Mielestäni teidän pitäisi maksaa palautus, koska virhe ei ollut minun.\n\nOdotan vastaustanne tämän viikon aikana.\n\nYstävällisin terveisin\nTiago Silva\npuh. 040 123 4567",
+"ck": [
+"I covered every point in the task",
+"The greeting and ending fit the reader",
+"The style fits: spoken for a friend, written for an office",
+"I linked my ideas with words like *koska*, *mutta* or *lisäksi*",
+"I checked endings, double letters and dots"
+]
+},
+{
+"id": "w3",
+"k": "w",
+"tp": "Work",
+"t": "Hakemus kesätöihin",
+"en": "An application for a summer job",
+"min": 20,
+"task": "Näit ilmoituksen kesätyöstä kahvilassa. Kirjoita lyhyt hakemus. Esittele itsesi, kerro kokemuksestasi, perustele, miksi haluat työn, ja kerro, milloin voit aloittaa.",
+"ten": "You saw an advert for a summer job in a café. Write a short application. Introduce yourself, describe your experience, say why you want the job and when you can start.",
+"model": "Hei,\n\nnäin ilmoituksenne kesätyöstä ja kiinnostuin siitä heti. Olen Tiago Silva, 31-vuotias, ja olen kotoisin Portugalista. Olen asunut Helsingissä kaksi vuotta.\n\nOlen työskennellyt aikaisemmin ravintolassa Lissabonissa neljä vuotta. Olen tottunut kiireeseen ja pidän asiakkaiden palvelemisesta. Puhun portugalia ja englantia sujuvasti, ja suomen kieleni paranee koko ajan.\n\nHaluaisin työskennellä juuri teillä, koska kahvilanne on viihtyisä ja käyn siellä usein itsekin. Lisäksi haluan käyttää suomea työssä joka päivä.\n\nVoin aloittaa kesäkuun alussa ja työskennellä myös viikonloppuisin. Tulen mielelläni haastatteluun.\n\nYstävällisin terveisin\nTiago Silva",
+"ck": [
+"I covered every point in the task",
+"The greeting and ending fit the reader",
+"The style fits: spoken for a friend, written for an office",
+"I linked my ideas with words like *koska*, *mutta* or *lisäksi*",
+"I checked endings, double letters and dots"
+]
+},
+{
+"id": "w4",
+"k": "w",
+"tp": "Home",
+"t": "Viesti isännöitsijälle",
+"en": "A message to the building manager",
+"min": 15,
+"task": "Naapurisi remontoi asuntoaan myöhään illalla, etkä voi nukkua. Olet jo puhunut naapurille. Kirjoita isännöitsijälle. Kuvaile ongelma, kerro, mitä olet tehnyt, ja pyydä apua.",
+"ten": "Your neighbour is renovating late in the evening and you can’t sleep. You’ve already spoken to them. Write to the building manager. Describe the problem, say what you’ve done and ask for help.",
+"model": "Hyvä isännöitsijä,\n\nasun Koivukuja 5:ssä, asunnossa B 12. Kirjoitan teille, koska yläkerran asunnossa B 16 tehdään remonttia myöhään illalla. Melu alkaa yleensä kello yhdeksän ja jatkuu joskus puoleenyöhön asti. Tämä on kestänyt jo kaksi viikkoa.\n\nKävin puhumassa naapurille viime maanantaina. Hän lupasi lopettaa aikaisemmin, mutta melu on kuitenkin jatkunut. Minun täytyy herätä töihin kello viisi, joten en saa nukuttua tarpeeksi.\n\nVoisitteko muistuttaa naapuria talon säännöistä? Olisi hyvä, jos remonttia tehtäisiin vain päivällä.\n\nKiitos avusta jo etukäteen.\n\nYstävällisin terveisin\nTiago Silva",
+"ck": [
+"I covered every point in the task",
+"The greeting and ending fit the reader",
+"The style fits: spoken for a friend, written for an office",
+"I linked my ideas with words like *koska*, *mutta* or *lisäksi*",
+"I checked endings, double letters and dots"
+]
+},
+{
+"id": "w5",
+"k": "w",
+"tp": "Society",
+"t": "Mielipide: autoton keskusta",
+"en": "Opinion: a city centre without cars",
+"min": 20,
+"task": "Kaupunki suunnittelee autotonta keskustaa. Kirjoita mielipidekirjoitus paikallislehteen. Kerro mielipiteesi, perustele se ja ehdota jotain.",
+"ten": "The city is planning a centre without cars. Write an opinion piece for the local paper. Give your opinion, justify it and suggest something.",
+"model": "Keskusta kuuluu ihmisille\n\nKaupunki haluaa, että keskustassa ei enää ajeta autolla. Kannatan ajatusta, vaikka ymmärrän, että se huolestuttaa monia.\n\nEnsinnäkin ilma olisi puhtaampaa ja kadut olisivat hiljaisempia. Lapset voisivat liikkua turvallisemmin, ja kahviloilla olisi tilaa ulkona. Toiseksi monessa kaupungissa, esimerkiksi Lissabonissa, autottomat kadut ovat tuoneet kauppoihin lisää asiakkaita.\n\nToisaalta kaikki eivät voi kävellä pitkiä matkoja. Siksi vanhusten ja vammaisten pitäisi edelleen päästä keskustaan autolla. Lisäksi bussien täytyy kulkea useammin.\n\nEhdotan, että autotonta keskustaa kokeillaan ensin yhden kesän ajan. Sen jälkeen asukkailta voitaisiin kysyä, mitä mieltä he ovat.",
+"ck": [
+"I said clearly what I think",
+"I gave at least two reasons",
+"I gave an example",
+"I also mentioned another point of view",
+"I finished with a conclusion"
+]
+},
+{
+"id": "w6",
+"k": "w",
+"tp": "Shops and services",
+"t": "Palaute kielikurssista",
+"en": "Feedback on a language course",
+"min": 15,
+"task": "Olet käynyt kielikurssin. Opettaja pyytää palautetta. Kerro, mikä kurssilla oli hyvää, mikä ei toiminut ja miten kurssia voisi parantaa.",
+"ten": "You’ve finished a language course. The teacher asks for feedback. Say what was good, what didn’t work and how the course could be improved.",
+"model": "Hei Sanna,\n\nkiitos kurssista! Opin paljon, ja uskallan nyt puhua suomea myös töissä.\n\nParasta kurssilla olivat keskustelut pienissä ryhmissä. Selitit kieliopin selvästi, ja ilmapiiri oli mukava. Pidin myös siitä, että kuuntelimme aitoja uutisia.\n\nTunnit olivat kuitenkin joskus liian lyhyitä, emmekä ehtineet tehdä kaikkia tehtäviä. Lisäksi ryhmä oli mielestäni liian suuri, koska kaikki eivät saaneet puhua tarpeeksi.\n\nEhdotan, että ryhmässä olisi enintään kaksitoista opiskelijaa. Olisi myös hienoa, jos voisimme tehdä yhdessä retken, esimerkiksi museoon.\n\nSuosittelen kurssia mielelläni ystävilleni.\n\nTerveisin\nTiago",
+"ck": [
+"I said clearly what I think",
+"I gave at least two reasons",
+"I gave an example",
+"I suggested an improvement",
+"I checked endings, double letters and dots"
+]
+},
+{
+"id": "s1",
+"k": "s",
+"tp": "Home",
+"t": "Tilanteita: koti ja palvelut",
+"en": "Situations: home and services",
+"it": [
+[
+"Olet teettänyt keittiöremontin, mutta et ole tyytyväinen. Soita yritykseen. Kerro ongelma ja pyydä korjausta.",
+"You’ve had your kitchen renovated but you’re not happy. Call the company. Explain the problem and ask them to fix it.",
+"Hei, täällä Tiago Silva. Teitte minulle keittiöremontin viime viikolla, mutta hana vuotaa ja yksi kaapin ovi ei mene kiinni. Voisitteko tulla korjaamaan ne tällä viikolla?"
+],
+[
+"Et pääse huomenna lääkäriin. Soita terveyskeskukseen, peru aika ja pyydä uusi.",
+"You can’t make tomorrow’s doctor’s appointment. Call the health centre, cancel it and ask for a new one.",
+"Hei, minulla on huomenna aika lääkärille kello kymmenen, mutta en valitettavasti pääse. Haluaisin perua ajan ja varata uuden. Onko teillä vapaata ensi viikolla?"
+],
+[
+"Naapurin koira haukkuu koko päivän. Puhu naapurille ystävällisesti ja ehdota ratkaisua.",
+"The neighbour’s dog barks all day. Speak to the neighbour in a friendly way and suggest a solution.",
+"Hei! Anteeksi, että häiritsen, mutta koirasi haukkuu paljon silloin, kun olet töissä. Teen töitä kotona, joten se on vähän vaikeaa. Voisiko joku käyttää sitä ulkona päivällä?"
+]
+],
+"ck": [
+"I said everything the situation asked for",
+"It sounded polite, or friendly if it was a friend",
+"I spoke in whole sentences",
+"I kept going without long gaps"
+]
+},
+{
+"id": "s2",
+"k": "s",
+"tp": "Work",
+"t": "Tilanteita: työ",
+"en": "Situations: work",
+"it": [
+[
+"Olet sairas. Soita esimiehellesi, kerro tilanne ja sano, mitä töitä jäi kesken.",
+"You’re ill. Call your manager, explain and say what work is unfinished.",
+"Huomenta, Tiago täällä. Olen valitettavasti sairas, minulla on kuumetta, enkä pääse tänään töihin. Raportti jäi kesken, mutta se on melkein valmis. Lähetän sen heti, kun voin paremmin."
+],
+[
+"Haluat kesäloman heinäkuussa. Puhu esimiehellesi ja perustele.",
+"You want your summer holiday in July. Talk to your manager and give a reason.",
+"Hei, haluaisin puhua kesälomasta. Sopisiko, että olisin lomalla heinäkuun kaksi ensimmäistä viikkoa? Vanhempani tulevat silloin Portugalista käymään, ja he ovat täällä vain sen ajan."
+],
+[
+"Työkaverisi auttoi sinua projektissa. Kiitä häntä ja kutsu hänet lounaalle.",
+"A colleague helped you with a project. Thank them and invite them to lunch.",
+"Hei, kiitos vielä avusta! Ilman sinua en olisi saanut projektia valmiiksi ajoissa. Saanko tarjota sinulle lounaan? Mennään vaikka torstaina, jos se sopii sinulle."
+]
+],
+"ck": [
+"I said everything the situation asked for",
+"It sounded polite, or friendly if it was a friend",
+"I spoke in whole sentences",
+"I kept going without long gaps"
+]
+},
+{
+"id": "s3",
+"k": "s",
+"tp": "Travelling and friends",
+"t": "Tilanteita: matkat ja ystävät",
+"en": "Situations: travel and friends",
+"it": [
+[
+"Laukkusi ei tullut lentokoneesta. Mene palvelutiskille, kerro asia ja kuvaile laukku.",
+"Your suitcase didn’t arrive. Go to the service desk, explain and describe it.",
+"Hei, tulin juuri Lissabonista, mutta matkalaukkuni ei tullut. Se on keskikokoinen ja musta, ja siinä on punainen nauha. Mitä minun pitää tehdä? Tarvitsen sen huomiseksi."
+],
+[
+"Ystäväsi pyytää sinua juhliin, mutta et pääse. Kieltäydy ystävällisesti ja ehdota muuta.",
+"A friend invites you to a party but you can’t go. Decline kindly and suggest something else.",
+"Voi, kiitos kutsusta! Tulisin tosi mielelläni, mutta mulla on silloin jo muuta. Harmi! Voitaisko nähdä vaikka sunnuntaina? Mennään kahville, niin sä voit kertoa, millaiset juhlat oli."
+],
+[
+"Olet eksynyt kaupungissa. Pysäytä joku ja kysy tietä asemalle. Sinulla on kiire.",
+"You’re lost in town. Stop someone and ask the way to the station. You’re in a hurry.",
+"Anteeksi, voisitteko auttaa? Olen eksynyt, ja junani lähtee kahdenkymmenen minuutin päästä. Miten pääsen täältä nopeimmin rautatieasemalle? Ehdinkö kävellen, vai kannattaako mennä bussilla?"
+]
+],
+"ck": [
+"I said everything the situation asked for",
+"It sounded polite, or friendly if it was a friend",
+"I spoke in whole sentences",
+"I kept going without long gaps"
+]
+},
+{
+"id": "t1",
+"k": "t",
+"tp": "Yourself",
+"t": "Tärkeä ihminen",
+"en": "Someone important to you",
+"prep": 60,
+"talk": 90,
+"task": "Kerro ihmisestä, joka on sinulle tärkeä. Kuka hän on? Miten tutustuitte? Millainen hän on? Miksi hän on sinulle tärkeä?",
+"ten": "Talk about someone who matters to you. Who are they? How did you meet? What are they like? Why are they important to you?",
+"model": "Haluan kertoa isoäidistäni. Hän on nyt kahdeksankymmentäkolme vuotta vanha ja asuu pienessä kylässä Portugalissa. Kun olin lapsi, vietin kaikki kesät hänen luonaan. Hän opetti minua laittamaan ruokaa ja hoitamaan puutarhaa. Hän on rauhallinen ja hauska, eikä hän valita koskaan. Hän on minulle tärkeä, koska hän on aina uskonut minuun. Kun kerroin, että muutan Suomeen, muut olivat huolissaan, mutta hän sanoi, että minun pitää kokeilla. Soitan hänelle joka sunnuntai.",
+"ck": [
+"I answered every question in the task",
+"I gave details and an example",
+"I linked my sentences",
+"I used most of the time"
+]
+},
+{
+"id": "t2",
+"k": "t",
+"tp": "Home",
+"t": "Unelmien koti",
+"en": "Your dream home",
+"prep": 60,
+"talk": 90,
+"task": "Kerro, millaisessa kodissa haluaisit asua. Missä se olisi? Millainen se olisi? Mitä siellä voisi tehdä? Miksi haluaisit asua juuri siellä?",
+"ten": "Talk about the home you’d like to have. Where would it be? What would it be like? What could you do there? Why there?",
+"model": "Haluaisin asua pienessä puutalossa meren lähellä, mutta kuitenkin lähellä kaupunkia. Talossa olisi iso keittiö, koska pidän ruoanlaitosta, ja tietysti sauna. Olohuoneessa olisi suuret ikkunat, joista näkisi merelle. Kesällä voisin uida joka aamu ennen töitä, ja talvella istuisin takan edessä ja lukisin. Haluaisin asua siellä, koska rakastan merta. Olen kotoisin rannikolta, ja meri muistuttaa minua kodista. Toisaalta en haluaisi asua liian kaukana ystävistäni, joten hyvä junayhteys olisi tärkeä.",
+"ck": [
+"I answered every question in the task",
+"I used forms like *olisi* and *haluaisin*",
+"I gave reasons",
+"I used most of the time"
+]
+},
+{
+"id": "t3",
+"k": "t",
+"tp": "Travelling",
+"t": "Ikimuistoinen matka",
+"en": "A trip you remember",
+"prep": 60,
+"talk": 90,
+"task": "Kerro matkasta, jonka muistat hyvin. Minne matkustit ja kenen kanssa? Mitä teitte? Mitä yllättävää tapahtui? Miksi muistat matkan?",
+"ten": "Talk about a trip you remember well. Where did you go and with whom? What did you do? What surprising thing happened? Why do you remember it?",
+"model": "Viime talvena matkustin junalla Rovaniemelle kahden ystävän kanssa. Halusimme nähdä revontulet, mutta ensimmäiset kolme päivää oli pilvistä. Hiihdimme, kävimme saunassa ja söimme poronlihaa. Viimeisenä iltana olimme jo menossa nukkumaan, kun ystäväni katsoi ulos ikkunasta ja huusi. Taivas oli aivan vihreä! Juoksimme ulos ilman hanskoja ja seisoimme siellä melkein tunnin. Oli todella kylmä, mutta se ei haitannut. Muistan matkan, koska en ollut koskaan nähnyt mitään niin kaunista.",
+"ck": [
+"I answered every question in the task",
+"I told it in the past tense",
+"I linked the events in order",
+"I used most of the time"
+]
+},
+{
+"id": "o1",
+"k": "o",
+"tp": "Work",
+"t": "Etätyö: hyvä vai huono?",
+"en": "Remote work: good or bad?",
+"prep": 120,
+"talk": 120,
+"task": "Mitä mieltä olet etätyöstä? Voit puhua esimerkiksi ajasta, työkavereista, rahasta ja terveydestä. Perustele mielipiteesi.",
+"ten": "What do you think of remote work? You could talk about time, colleagues, money and health. Give reasons.",
+"model": "Mielestäni etätyö on hyvä asia, mutta ei joka päivä. Ensinnäkin se säästää aikaa. Jos työmatka kestää tunnin, voin käyttää sen ajan perheeseen tai liikuntaan. Toiseksi kotona on usein hiljaisempaa, joten pystyn keskittymään paremmin. Toisaalta etätyössä on myös haittoja. Työkavereita näkee harvemmin, ja uuden työntekijän on vaikea oppia työtä yksin. Itse esimerkiksi opin paljon suomea juuri kahvitauoilla. Lisäksi kotona on helppo tehdä liian pitkiä päiviä. Minusta paras ratkaisu on tehdä kaksi tai kolme päivää kotona ja muut päivät toimistolla. Silloin saa molempien hyvät puolet.",
+"ck": [
+"I said clearly what I think",
+"I gave at least two reasons",
+"I gave an example",
+"I also mentioned another point of view",
+"I finished with a conclusion"
+]
+},
+{
+"id": "o2",
+"k": "o",
+"tp": "Environment",
+"t": "Voiko yksi ihminen vaikuttaa?",
+"en": "Can one person make a difference?",
+"prep": 120,
+"talk": 120,
+"task": "Voiko tavallinen ihminen tehdä jotain ympäristön hyväksi? Voit puhua esimerkiksi kierrätyksestä, liikenteestä, ruoasta ja ostamisesta. Perustele mielipiteesi.",
+"ten": "Can an ordinary person do something for the environment? You could talk about recycling, transport, food and shopping. Give reasons.",
+"model": "Olen sitä mieltä, että tavallinen ihminen voi vaikuttaa, vaikka se ei yksin riitä. Ensinnäkin jokainen voi kierrättää. Suomessa se on helppoa, koska kierrätysastioita on joka talossa. Toiseksi voi miettiä, miten liikkuu. Minä esimerkiksi käyn töissä pyörällä, ja se on hyväksi myös terveydelle. Lisäksi kannattaa ostaa vähemmän ja käyttää tavaroita pidempään. Toisaalta suuret yritykset ja valtiot tekevät tärkeimmät päätökset. Siksi myös äänestäminen on tapa vaikuttaa. Pienistä teoista tulee kuitenkin suuria, kun monta ihmistä tekee niitä.",
+"ck": [
+"I said clearly what I think",
+"I gave at least two reasons",
+"I gave an example",
+"I also mentioned another point of view",
+"I finished with a conclusion"
+]
+},
+{
+"id": "o3",
+"k": "o",
+"tp": "Health",
+"t": "Pitäisikö puhelimet kieltää koulussa?",
+"en": "Should phones be banned at school?",
+"prep": 120,
+"talk": 120,
+"task": "Pitäisikö puhelimet kieltää koulussa? Voit puhua esimerkiksi oppimisesta, ystävistä, turvallisuudesta ja säännöistä. Perustele mielipiteesi.",
+"ten": "Should phones be banned at school? You could talk about learning, friends, safety and rules. Give reasons.",
+"model": "Mielestäni puhelimia ei pitäisi käyttää oppitunneilla, mutta täydellinen kielto ei ole hyvä ratkaisu. Kun puhelin on pöydällä, oppilas ajattelee viestejä eikä kuuntele opettajaa. Lisäksi välitunnilla lapset voisivat leikkiä ja jutella enemmän, jos puhelimet olisivat repussa. Toisaalta puhelimesta on myös hyötyä. Vanhemmat haluavat saada lapsensa kiinni, ja joskus puhelinta voi käyttää oppimiseen, esimerkiksi sanakirjana. Ehdotan, että puhelimet kerätään tunnin alussa laatikkoon ja annetaan takaisin tunnin jälkeen. Näin säännöt ovat selvät, mutta kukaan ei menetä puhelintaan koko päiväksi.",
+"ck": [
+"I said clearly what I think",
+"I gave at least two reasons",
+"I gave an example",
+"I also mentioned another point of view",
+"I finished with a conclusion"
+]
+},
+{
+"id": "d1",
+"k": "d",
+"tp": "Shops and services",
+"t": "Keskustelu: takin palautus",
+"en": "Dialogue: returning a coat",
+"intro": "Olet kaupassa. Ostit takin, mutta vetoketju on rikki. Puhut myyjän kanssa.",
+"ien": "You’re in a shop. You bought a coat but the zip is broken. You’re talking to the shop assistant.",
+"it": [
+[
+"Hei! Miten voin auttaa?",
+"Tervehdi ja kerro ongelma.",
+"Greet them and explain the problem.",
+"Hei! Ostin teiltä tämän takin viime viikolla, mutta vetoketju meni rikki."
+],
+[
+"Ai, onpa ikävää. Onko teillä kuitti mukana?",
+"Vastaa ja kerro, miten maksoit.",
+"Answer and say how you paid.",
+"Kyllä, tässä on kuitti. Maksoin kortilla."
+],
+[
+"Kiitos. Haluatteko uuden takin vai rahat takaisin?",
+"Kerro, kumman haluat, ja perustele.",
+"Say which you want and why.",
+"Haluaisin mieluummin uuden samanlaisen, koska pidän siitä kovasti."
+],
+[
+"Valitettavasti tätä kokoa ei ole nyt. Se tulee vasta ensi viikolla.",
+"Kerro, sopiiko se, ja kysy tarkempaa päivää.",
+"Say whether that’s all right and ask for the exact day.",
+"Se sopii. Minä päivänä se tulee? Voisitteko soittaa minulle?"
+],
+[
+"Totta kai. Soitan teille heti, kun takki on täällä.",
+"Kiitä ja lopeta keskustelu.",
+"Say thank you and end the conversation.",
+"Kiitos paljon avusta! Hyvää päivänjatkoa!"
+]
+],
+"ck": [
+"I said everything the situation asked for",
+"It sounded polite, or friendly if it was a friend",
+"I spoke in whole sentences",
+"I kept going without long gaps"
+]
+},
+{
+"id": "d2",
+"k": "d",
+"tp": "Friends and culture",
+"t": "Keskustelu: viikonlopun suunnitelma",
+"en": "Dialogue: planning the weekend",
+"intro": "Ystäväsi soittaa. Suunnittelette yhdessä viikonloppua.",
+"ien": "A friend calls. You plan the weekend together.",
+"it": [
+[
+"Moi! Mitä sä teet lauantaina?",
+"Vastaa ja kysy, miksi hän kysyy.",
+"Answer and ask why.",
+"Moi! En mitään erityistä. Miten niin?"
+],
+[
+"Kaupungissa on ilmainen musiikkifestivaali. Lähtisitkö mukaan?",
+"Kerro, kiinnostaako se, ja kysy jotain festivaalista.",
+"Say if you’re interested and ask something about it.",
+"Joo, kuulostaa kivalta! Millaista musiikkia siellä on?"
+],
+[
+"Vähän kaikkea, rokkia ja jazzia. Se alkaa jo kahdelta. Sopiiko?",
+"Sano, että aika on liian aikainen, ja ehdota toista.",
+"Say it’s too early and suggest another time.",
+"Kahdelta mulla on vielä tunti salilla. Voitaisko mennä vasta neljältä?"
+],
+[
+"Joo, sopii hyvin. Missä nähdään?",
+"Ehdota paikkaa ja kerro, miten tulet.",
+"Suggest a place and say how you’ll get there.",
+"Nähdään vaikka aseman edessä. Mä tulen metrolla."
+],
+[
+"Hyvä! Pitäiskö meidän syödä jotain ensin?",
+"Vastaa, perustele ja sano hei hei.",
+"Answer, give a reason and say goodbye.",
+"Syödään mieluummin siellä, koska festivaalilla on varmaan ruokakojuja. Nähdään lauantaina!"
+]
+],
+"ck": [
+"I said everything the situation asked for",
+"It sounded polite, or friendly if it was a friend",
+"I spoke in whole sentences",
+"I kept going without long gaps"
+]
+}
+]
+}

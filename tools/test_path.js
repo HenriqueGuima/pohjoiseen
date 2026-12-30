@@ -17,7 +17,7 @@ let now = new Date(2026, 0, 5, 20, 0).getTime();
 const RealDate = Date;
 globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.length ? a : [now])); } static now() { return now; } };
 
-(0, eval)(code + ';globalThis.T={session,rate,settle,merge,answer,check,act,here,L,V,achievements,fresh,monthGain,analyse,formText,formTable,uses,allSaved,practiseSaved,pic,get PIC(){return PIC},get VB(){return VB},get GL(){return GL},fiNum,inWords,get LRN(){return LRN},lesson,study,grammar,dueNow,get GT(){return GT},lessons,sameNumber,goal,get SETS(){return SETS},get C(){return C},byId,get ui(){return ui},get st(){return st},get D(){return D}}}');
+(0, eval)(code + ';globalThis.T={session,rate,settle,merge,answer,check,act,here,L,V,achievements,fresh,monthGain,analyse,formText,formTable,uses,allSaved,practiseSaved,pic,get PIC(){return PIC},get VB(){return VB},get GL(){return GL},fiNum,inWords,get LRN(){return LRN},graph,growth,activeDays,openTask,get YK(){return YK},lesson,study,grammar,dueNow,get GT(){return GT},lessons,sameNumber,goal,get SETS(){return SETS},get C(){return C},byId,get ui(){return ui},get st(){return st},get D(){return D}}}');
 
 (async () => {
   await new Promise(r => setTimeout(r, 50));
@@ -154,8 +154,8 @@ globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.lengt
   assert.deepEqual(st.days['2026-01-01'], { v: [5, 3], n: [1, 1] });
   // The data: every word in a set has an example with one marked word, and every number reads back.
   const seen = new Set();
-  T.SETS.forEach(s => { assert(s.ch >= 1 && s.ch <= 12 && T.C[s.ch - 1].lv === s.lv, s.id); s.ids.forEach(id => { assert(!seen.has(id), id); seen.add(id); const x = T.byId[id];
-    if (s.k === 'v') { assert(x.x && x.po && x.en, id); [x.x.sp, x.x.wr].forEach(t => assert.equal(t.split('*').length, 3, t)); assert(T.goal(id, 'vuse')[0]); }
+  T.SETS.forEach(s => { assert(s.k === 'y' || s.ch >= 1 && s.ch <= 12 && T.C[s.ch - 1].lv === s.lv, s.id); s.ids.forEach(id => { assert(!seen.has(id), id); seen.add(id); const x = T.byId[id];
+    if (s.k !== 'n') { assert(x.x && x.po && x.en, id); [x.x.sp, x.x.wr].forEach(t => assert.equal(t.split('*').length, 3, t)); assert(T.goal(id, 'vuse')[0]); }
     else assert(T.sameNumber(x, x.d), id); }); });
   assert(T.sameNumber({ d: '2:30' }, '14.30') && T.sameNumber({ d: '3,50 €' }, '3.50') && !T.sameNumber({ d: '2:30' }, '3:30'));
   assert(T.C.every(c => T.lessons(c).some(l => l.set)), 'every chapter opens a set');
@@ -195,6 +195,18 @@ globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.lengt
   Object.entries(T.PIC.of).forEach(([id, n]) => { assert(T.byId[id], id); n.split(' ').forEach(x => assert(T.PIC.art[x], x)); });
   assert.deepEqual(Object.keys(T.PIC.art).filter(n => !Object.values(T.PIC.of).some(v => v.split(' ').includes(n))), []);
   assert(!Object.values(T.PIC.art).some(b => /<script|\son\w+=|href="(?!#)/i.test(b)));
+  // YKI tasks: every word can be tapped, answers are marked, drafts and results are kept.
+  const parts = t => [t.t, t.x, t.task, t.model, t.intro, ...(t.ln || []).map(x => x[1]), ...(t.q || []).flatMap(q => [q[0], ...q[1], q[2]]), ...(t.it || []).flatMap(x => t.k === 's' ? [x[0], x[2]] : [x[0], x[1], x[3]])].filter(Boolean).flatMap(x => x.split(/\n+/));
+  T.YK.forEach(t => parts(t).forEach(p => p.split(' ').forEach((w, i) => { const a = T.analyse(p, i), k = key(w); if (a) assert(T.formText(a).length > 6 && !/undefined/.test(T.formText(a)), p + ' / ' + w + ' ' + a.c); else if (k && !/^[\d-]+$/.test(k) && !T.GL[k] && !T.VB.gl[k] && !forms.has(k)) none.add(k); })));
+  assert.deepEqual([...none], []);
+  T.YK.forEach(t => { if (t.q) t.q.forEach(q => assert(q[1].length === new Set(q[1]).size && q[2], q[0])); else assert(t.ck.length >= 4 && t.ck.length <= 5, t.id);
+    T.openTask(t.id); assert(!/undefined|NaN/.test(T.V.yt()), t.id); ['prep', 'line', 'talk', 'rev', 'end'].forEach(p => { if ('sdto'.includes(t.k) && (p !== 'line' || t.k === 'd')) { T.ui.ph = p; T.ui.sec = 60; T.ui.till = Date.now() + 9000; assert(!/undefined|NaN/.test(T.V.yt()), t.id + p); } }); });
+  T.openTask('r1'); T.act.ycheck(); assert(!T.ui.done, 'answer everything first');
+  T.ui.ans = { 0: 0, 1: 0, 2: 1, 3: 0, 4: 2 }; T.act.ycheck(); assert.equal(T.ui.right, 3); assert.equal(st.cards['yk-r1'].b, 3); assert(T.V.yt().includes('3 of 5 right'));
+  assert.deepEqual(st.days[Object.keys(st.days).at(-1)].r, [5, 3]);
+  T.openTask('w1'); T.ui.text = 'Moi Veera, mä muutin uuteen asuntoon.'; T.act.ymodel(); assert(T.ui.done && T.V.yt().includes('A model answer')); T.ui.ticks = [true, false, true]; T.act.yfin(); assert.equal(st.cards['yk-w1'].b, 2);
+  assert.deepEqual([T.ui.v, T.ui.k], ['learn', 'y']); assert(!/undefined|NaN/.test(T.V.learn()));
+  st.days = {};
   st.cards = {}; delete st.gone; st.cards['sv-' + w0] = { b: 1, t: now, due: now + 9e9 }; st.cards['sv-' + a.id] = { b: 1, t: now + 1, due: now + 9e9 };
   assert.deepEqual(T.allSaved(), [a.id, w0]); assert.equal(T.dueNow().length, 0); T.practiseSaved(); assert.equal(T.ui.q.length, 4);
   T.merge({ cards: { ['sv-' + w0]: { b: 0, t: now + 5, due: 0 } } }); assert.deepEqual(T.allSaved(), [a.id], 'removed on another phone');
@@ -223,6 +235,14 @@ globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.lengt
   assert.equal(hears('n-clock-1', 'nsay', 'puoli 3'), 2); assert.equal(hears('n-clock-1', 'nsay', '2.30'), 2); assert.equal(hears('n-clock-1', 'nsay', 'puoli 2'), 0);
   assert.equal(hears('n-prices-2', 'nsay', '3,50 €'), 2); assert.equal(hears('n-thousands-1', 'nsay', '1 200'), 2); assert.equal(hears('n-between-1', 'nsay', '25'), 2);
   T.D.s.concat(T.D.w.filter(w => w.x).map(w => w.x)).forEach(s => { const t = s.sp.replace(/\*/g, ''); if (/(^| )(yks|kaks|kolme|neljä|viis|kuus|kymmenen)( |$)/i.test(t)) { const d = t.replace(/(^| )(yks|kaks|kolme|neljä|viis|kuus|kymmenen)(?= |$)/gi, (_, a, w) => a + { yks: 1, kaks: 2, kolme: 3, neljä: 4, viis: 5, kuus: 6, kymmenen: 10 }[w.toLowerCase()]); assert.equal(T.inWords(d, [t]).toLowerCase().replace(/[.,?!]/g, ''), t.toLowerCase().replace(/[.,?!]/g, ''), t); } });
+
+  // The chart's daily totals: learning and reviews are kept from now on, and don't count as practice.
+  st.cards = { [w0]: { b: 0, t: now, due: now - 1 }, [n0]: { b: 1, t: now, due: now + 9e8 } }; st.days = { '2026-01-01': { k: [3, 0], v: [2, 2] } };
+  T.ui.q = [[w0, 'vtype']]; T.ui.i = 0; T.ui.res = { r: 0, o: [] }; T.settle(0);
+  const today = st.days[Object.keys(st.days).at(-1)]; assert.deepEqual(today.k, [1, 1]); assert.equal(today.d.length, 2);
+  const g = T.graph(); assert.deepEqual(g.rows[0].slice(1), [3, undefined, undefined]); assert.deepEqual(g.rows[1].slice(1, 3), [1, 1]);
+  assert(T.growth().includes('start later')); st.days = { a: { k: [1, 1], d: [2, 0] } }; assert.equal(T.activeDays().length, 0, 'opening the app is not practice');
+  st.cards = {}; st.days = {};
 
   // Level check: one slip in a level is forgiven, two are not.
   const ans = ok => { const [id, o] = T.ui.q[T.ui.i]; T.answer(o ? (ok ? o.indexOf(T.D.s.find(s => s.id === id).en) : 'no') : ok ? 'yes' : 'no'); };

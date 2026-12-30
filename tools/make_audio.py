@@ -49,6 +49,19 @@ def clips():
     plain = lambda t: t.replace("*", "")
     p["e"] = [(f"e{i}", plain(w["x"]["sp"]), plain(w["x"]["wr"]), 1) for i, w in enumerate(d["w"]) if "x" in w]
     p["b"] = [(f"b{i}", v["w"], v["w"], 1) for i, v in enumerate(json.loads((WWW / "verbs.json").read_text(encoding="utf-8"))["v"]) if "i" not in v]
+    # The YKI tasks: long texts are recorded sentence by sentence (<name>~<n>) and joined with short pauses in main().
+    p["y"] = []
+    say = lambda name, text, who: p["y"].extend((f"{name}~{i}", t, t, who) for i, t in enumerate(re.split(r"(?<=[.!?])\s+", text.strip())))
+    for t in json.loads((WWW / "yki.json").read_text(encoding="utf-8"))["t"]:
+        name = "y-" + t["id"]
+        if t["k"] == "l":
+            p["y"] += [(f"{name}~{i}", s, s, who) for i, (who, s) in enumerate(t["ln"])]
+        elif t["k"] in "to":
+            say(name, t["model"], 2)
+        elif t["k"] == "s":
+            [say(f"{name}-{i}", x[2], 2) for i, x in enumerate(t["it"])]
+        elif t["k"] == "d":
+            [(say(f"{name}-{i}-p", x[0], 1), say(f"{name}-{i}-a", x[3], 2)) for i, x in enumerate(t["it"])]
     p["n"] = []
     for s in json.loads((WWW / "learn.json").read_text(encoding="utf-8"))["n"]:
         for i, x in enumerate(s["i"]):
@@ -170,6 +183,17 @@ class Local:
         return bytes(e.encode((x * 32767).astype(np.int16).tobytes()) + e.flush()), got, bad
 
 
+def pause(seconds=0.45):
+    import lameenc
+    e = lameenc.Encoder()
+    e.set_bit_rate(48)
+    e.set_in_sample_rate(24000)
+    e.set_channels(1)
+    e.set_quality(2)
+    e.silence()
+    return bytes(e.encode(bytes(2 * int(24000 * seconds))) + e.flush())
+
+
 def cloud(voice, text):
     if "Chirp" in voice:
         body = {"input": {"text": text}, "voice": {"languageCode": "fi-FI", "name": voice}, "audioConfig": {"audioEncoding": "MP3"}}
@@ -241,6 +265,11 @@ def main():
                 print(f"{n} of {total}", flush=True)
     if a.only:
         return
+    if any("~" in n for n in out.get("y", {})):
+        joined = {}
+        for n, b in out["y"].items():
+            joined.setdefault(n.split("~")[0], []).append(base64.b64decode(b))
+        out["y"] = {n: base64.b64encode(pause().join(b)).decode() for n, b in joined.items()}
     for k, v in out.items():  # written only once everything worked, so the app never mixes voices
         (WWW / f"audio-{k}.json").write_text(json.dumps(v, indent=0), encoding="utf-8", newline="\n")
     CACHE.mkdir(exist_ok=True)

@@ -1,5 +1,13 @@
 [
   {
+    "version": "0.13.0",
+    "notes": [
+      "YKI test, in Learn: 83 exam words in nine sets, and 29 practice tasks for reading, listening, writing and speaking.",
+      "Speaking tasks are timed and recorded like the test, and writing comes with model answers and a checklist.",
+      "The progress chart also shows what you’re learning and what’s ready to review."
+    ]
+  },
+  {
     "version": "0.12.4",
     "notes": [
       "315 recordings are slower and clearer, after a check of every clip."
