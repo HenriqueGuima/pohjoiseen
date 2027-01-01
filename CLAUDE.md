@@ -8,7 +8,7 @@ A Finnish course app made for Henrique. Private use, never published; other peop
 - One optional reminder is allowed (2026-12-26): off by default, silent, at his chosen time and days, and only when something is due.
 - No streaks, other reminders, pressure to practise daily, or ads.
 - Spoken Finnish (puhekieli) comes first, with the written form beside it.
-- English translations and Portuguese grammar notes. Portuguese is **European only** (autocarro, telemóvel, pequeno-almoço, "estou a fazer"), never Brazilian or any other variant.
+- English translations and Portuguese grammar notes. Every title is in English, grammar and sounds included (2027-01-01). Portuguese is **European only** (autocarro, telemóvel, pequeno-almoço, "estou a fazer"), never Brazilian or any other variant.
 - The roadmap shows his level, and sentences get steadily harder from Helsinki (A1) to Inari (B1+).
 - Topics: work (`w`), flats and bureaucracy (`h`), shops and getting around (`s`), friends (`f`).
 - The look follows a reference he supplied on 2026-12-26: near-black background, navy header, mint buttons, illustrated chapters with wavy edges and round lesson buttons, one main button at the bottom of a lesson. The colours are the variables at the top of `www/index.html`; `app/res/values/app.xml` and the `bars` call in `draw` repeat a few. Backgrounds are our own SVG drawings (`SCENE`); the people are Open Peeps by Pablo Stanley (CC0) since 2027-01-01, because Henrique found our own figures weird. Never copy art or characters from other apps.

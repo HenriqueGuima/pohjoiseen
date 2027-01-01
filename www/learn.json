@@ -1678,7 +1678,7 @@
 ]
 },
 "g": {
-"t": "O presente: quem faz?",
+"t": "The present: who does it?",
 "x": "A terminação diz quem faz: *-n* (eu), *-t* (tu), *-mme* (nós, na escrita). Na fala, \"nós\" usa a forma passiva: *me puhutaan*. E \"eles\" usa a forma de \"ele\": *ne puhuu*.",
 "r": [
 [
@@ -1780,7 +1780,7 @@
 ]
 },
 "g": {
-"t": "Quatro famílias de verbos",
+"t": "Four families of verbs",
 "x": "O infinitivo mostra o radical. *Puhua* tira o *-a*: *puhu-n*. *Syödä* tira *-dä*: *syö-n*. *Tulla* tira *-la* e ganha *e*: *tule-n*. *Haluta* tira *-ta* e ganha *a*: *halua-n*.",
 "r": [
 [
@@ -1878,7 +1878,7 @@
 ]
 },
 "g": {
-"t": "Pedir e dar ordens",
+"t": "Asking and giving orders",
 "x": "Tira o *-n* da forma do \"eu\" e tens a ordem para uma pessoa: *mä tuun* → *tuu!* Para negar, *älä*: *älä tuu!* Para várias pessoas ou para ser formal, *-kaa/-kää*: *tulkaa!*",
 "r": [
 [
@@ -1969,7 +1969,7 @@
 ]
 },
 "g": {
-"t": "O passado negativo",
+"t": "The past with “not”",
 "x": "Para negar no passado, usa-se *en*, *et*, *ei* e o particípio: *mä en puhunut*. Na fala, o *-t* final cai: *mä en puhunu*. Não se usa a terminação do passado.",
 "r": [
 [
@@ -2065,7 +2065,7 @@
 ]
 },
 "g": {
-"t": "Poder, saber, ter licença",
+"t": "Can, know how to, may",
 "x": "O finlandês separa o que nós juntamos: *voida* = ser possível, *osata* = saber fazer, *saada* = ter licença. O segundo verbo fica no infinitivo: *mä osaan uida*.",
 "r": [
 [
@@ -2157,7 +2157,7 @@
 ]
 },
 "g": {
-"t": "Estar a fazer e ir fazer",
+"t": "Doing it now, going to do it",
 "x": "Com *olla* e *-massa/-mässä* dizes que estás a fazer: *mä oon syömässä*. Com um verbo de movimento, *-maan/-mään*: *mä meen syömään* = vou comer. A origem é *-masta*: *tulin syömästä*.",
 "r": [
 [
@@ -2242,7 +2242,7 @@
 ]
 },
 "g": {
-"t": "A passiva no passado",
+"t": "The passive in the past",
 "x": "Quando não interessa quem fez, usa-se *-ttiin* ou *-tiin*: *tehtiin* = foi feito, fizeram. Na fala, é também o \"nós\" do passado: *me syötiin* = nós comemos.",
 "r": [
 [
@@ -2335,7 +2335,7 @@
 ]
 },
 "g": {
-"t": "Se tivesse sabido…",
+"t": "If I had known…",
 "x": "O condicional passado é *oisin* (escrito *olisin*) mais o particípio: *mä oisin tullu* = teria vindo. Usa-se nas duas partes da frase com *jos*.",
 "r": [
 [
@@ -2426,7 +2426,7 @@
 ]
 },
 "g": {
-"t": "As consoantes que mudam",
+"t": "Consonants that change",
 "x": "Quando a sílaba fecha, *kk*, *pp* e *tt* ficam simples: *kauppa* → *kaupassa*. As simples enfraquecem: *katu* → *kadulla*, *leipä* → *leivän*, *jalka* → *jalan*.",
 "r": [
 [
@@ -2516,7 +2516,7 @@
 ]
 },
 "g": {
-"t": "O plural",
+"t": "The plural",
 "x": "O plural do sujeito é *-t*, com a mesma mudança de consoantes: *kenkä* → *kengät*. Coisas em par ou conjunto estão sempre no plural: *housut*, *silmälasit*.",
 "r": [
 [
@@ -2606,7 +2606,7 @@
 ]
 },
 "g": {
-"t": "O partitivo no plural",
+"t": "The partitive plural",
 "x": "\"Alguns\", \"muitos\" e a negativa com várias coisas pedem *-ja/-jä*, *-ia/-iä* ou *-ita/-itä*: *paljon ystäviä*. Na fala, *-ia* soa muitas vezes *-ii*: *kavereita*, *kirjoja*, *lapsii*.",
 "r": [
 [
@@ -2697,7 +2697,7 @@
 ]
 },
 "g": {
-"t": "O verbo escolhe a terminação",
+"t": "The verb chooses the ending",
 "x": "Em vez de \"de\", \"com\" ou \"a\", o verbo pede uma terminação: *tykätä* + *-sta*, *puhua* + *-sta*, *rakastaa* + partitivo, *kysyä* + *-lta*, *luottaa* + *-hen/-Vn*.",
 "r": [
 [
@@ -2790,7 +2790,7 @@
 ]
 },
 "g": {
-"t": "Depois de um número",
+"t": "After a number",
 "x": "A partir de dois, o nome fica no partitivo singular, não no plural: *kaks kahvii*, *viis euroo*. O verbo também fica no singular: *täällä on kolme miestä*.",
 "r": [
 [
@@ -2882,7 +2882,7 @@
 ]
 },
 "g": {
-"t": "Meu, teu, dele",
+"t": "My, your, his and her",
 "x": "Na fala, basta pôr *mun*, *sun*, *sen* antes do nome, que não muda: *mun talo*. Na escrita, o nome ganha um sufixo: *taloni*, *talosi*, *hänen talonsa*.",
 "r": [
 [
@@ -2976,7 +2976,7 @@
 ]
 },
 "g": {
-"t": "Em casas, de lojas: o plural com casos",
+"t": "In houses, from shops: cases in the plural",
 "x": "No plural, entra um *-i-* antes da terminação: *talossa* → *taloissa*, *kaupasta* → *kaupoista*. Um *-a* no fim da palavra passa muitas vezes a *-o-*: *kaupoissa*.",
 "r": [
 [
@@ -3067,7 +3067,7 @@
 ]
 },
 "g": {
-"t": "O adjetivo acompanha o nome",
+"t": "The adjective matches the noun",
 "x": "O adjetivo leva a mesma terminação do nome: *isossa talossa*, *isosta talosta*. É como \"casa grande / casas grandes\", mas em todos os casos.",
 "r": [
 [
@@ -3157,7 +3157,7 @@
 ]
 },
 "g": {
-"t": "Mais do que: o comparativo",
+"t": "More than: the comparative",
 "x": "Junta *-mpi*: *iso* → *isompi*. \"Do que\" é *ku* (escrito *kuin*). Um *-a* final em palavras de duas sílabas passa a *-e*: *vanha* → *vanhempi*. Irregular: *hyvä* → *parempi*.",
 "r": [
 [
@@ -3248,7 +3248,7 @@
 ]
 },
 "g": {
-"t": "O mais de todos: o superlativo",
+"t": "The most: the superlative",
 "x": "Junta *-in*: *iso* → *isoin*, *halpa* → *halvin*. Irregular: *hyvä* → *paras*. \"Dos meus\" ou \"de todos\" vem antes, no genitivo: *kaikkien paras*.",
 "r": [
 [
@@ -3339,7 +3339,7 @@
 ]
 },
 "g": {
-"t": "Depressa, bem: advérbios de modo",
+"t": "Quickly, well: how things are done",
 "x": "O nosso \"-mente\" é *-sti*: *nopea* → *nopeasti* (na fala *nopeesti*). Irregular: *hyvä* → *hyvin*. No comparativo, *-mmin*: *nopeammin*, *paremmin*.",
 "r": [
 [
@@ -3430,7 +3430,7 @@
 ]
 },
 "g": {
-"t": "Quando? As terminações do tempo",
+"t": "When? Endings for time",
 "x": "Cada tempo tem a sua terminação: dias com *-na* (*maanantaina*), partes do dia e estações com *-lla* (*aamulla*, *kesällä*), meses com *-ssa* (*toukokuussa*). Sempre à segunda: *maanantaisin*.",
 "r": [
 [
@@ -3525,7 +3525,7 @@
 ]
 },
 "g": {
-"t": "Aqui, aí, ali",
+"t": "Here, there, over there",
 "x": "Três distâncias, e cada uma muda com o movimento. Aqui: *täällä* (estar), *tänne* (para), *täältä* (de). Ali à vista: *tuolla*, *tonne*. Lá, de que se falou: *siellä*, *sinne*, *sieltä*.",
 "r": [
 [
@@ -3620,7 +3620,7 @@
 ]
 },
 "g": {
-"t": "Este, aquele, esse",
+"t": "This, that, it",
 "x": "*Tää* é o que está perto, *toi* o que está à vista, e *se* aquilo de que já se falou. Na fala, *se* serve também para pessoas. No plural: *nää*, *noi*, *ne*.",
 "r": [
 [
@@ -3724,7 +3724,7 @@
 ]
 },
 "g": {
-"t": "Alguém, ninguém, tudo",
+"t": "Someone, no one, everything",
 "x": "Na afirmativa, *joku* (alguém) e *jotain* (alguma coisa). Com negativa, *kukaan* (ninguém) e *mitään* (nada): há sempre um *ei* na frase. *Kaikki* = tudo ou todos.",
 "r": [
 [
@@ -3819,7 +3819,7 @@
 ]
 },
 "g": {
-"t": "O que, a quem: joka e mikä",
+"t": "Who, which, what: joka and mikä",
 "x": "*Joka* liga a uma pessoa ou coisa e muda de caso: *talo, jossa mä asun*. *Mikä* refere-se a *se*, *kaikki* ou à frase inteira: *se, mitä mä sanoin*.",
 "r": [
 [
@@ -3909,7 +3909,7 @@
 ]
 },
 "g": {
-"t": "Ligar frases",
+"t": "Joining sentences",
 "x": "*Koska* dá a razão, *jos* a condição, *ku* (escrito *kun*) o momento, *vaikka* o contraste e *et* (escrito *että*) introduz o que se diz ou pensa. Antes delas há sempre vírgula.",
 "r": [
 [
@@ -4007,7 +4007,7 @@
 ]
 },
 "g": {
-"t": "Também, nem sequer: -kin e -kaan",
+"t": "Also, not even: -kin and -kaan",
 "x": "*-kin* cola-se à palavra e quer dizer \"também\" ou \"até\": *mäkin* = eu também. Na negativa usa-se *-kaan/-kään*: *en mäkään* = nem eu. Muda-se de sítio conforme o que se quer destacar.",
 "r": [
 [
@@ -4100,7 +4100,7 @@
 ]
 },
 "g": {
-"t": "Não sei se…: perguntas dentro da frase",
+"t": "I don't know if…: questions inside a sentence",
 "x": "O nosso \"se\" das perguntas indiretas é *-ko/-kö* no verbo: *en tiiä, tuleeks se* (escrito *tuleeko hän*). Com *missä*, *mitä* ou *kuka*, só se muda a ordem: *tiiätsä, missä se on?*",
 "r": [
 [
@@ -4190,7 +4190,7 @@
 ]
 },
 "g": {
-"t": "Com, depois, ao lado: posposições",
+"t": "With, after, next to: postpositions",
 "x": "As nossas preposições vêm muitas vezes depois do nome, que fica no genitivo: *sun kanssa*, *töiden jälkeen*, *talon vieressä*. Duas que vêm antes: *ennen* e *ilman*, com partitivo.",
 "r": [
 [

@@ -1,5 +1,11 @@
 [
   {
+    "version": "0.14.1",
+    "notes": [
+      "Grammar and pronunciation lessons now have English titles, like all the others. The explanations inside are still in Portuguese."
+    ]
+  },
+  {
     "version": "0.14.0",
     "notes": [
       "New illustrations for all twelve chapters, with Tiago and Veera drawn properly and in a different pose each time.",

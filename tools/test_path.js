@@ -165,6 +165,7 @@ globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.lengt
   T.act.skip(); T.act.skip(); right(); assert.equal(st.cards['g16-0'].b, 0);
   T.grammar(16); assert.equal(T.ui.q.length, 6);
   assert.deepEqual(T.GT.map(c => c.i), T.GT.map((_, i) => i + 1));
+  [...T.GT.map(c => c.g.t), ...T.C.map(c => c.p.t)].forEach(t => assert(!/[áâãàéêíóôõúç]|^(O|Os|As|Um|Uma) /i.test(t), 'titles are in English: ' + t));
   T.GT.forEach(c => { assert(c.cat && c.drills.length === 6 && T.C[(c.ch || c.i) - 1].lv === c.lv, c.g.t); assert(c.g.x.split('*').length % 2, c.g.t);
     c.drills.forEach(d => assert(d.q.split('___').length === 2 && d.a.length && d.en, d.q)); });
   st.cards = {}; st.days = {};
