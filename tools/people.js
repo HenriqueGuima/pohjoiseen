@@ -1,0 +1,9 @@
+// Step 1 of www/people.json, run in an empty folder: npm i react@17 react-dom@17 react-peeps && NODE_PATH=node_modules node <this file>
+// Writes the Open Peeps poses (Pablo Stanley, CC0) to px/, as SVG and as pictures of the ink and the whole shape. Then run people.py there.
+const React=require('react'),{renderToStaticMarkup:r}=require('react-dom/server'),P=require('react-peeps'),fs=require('fs');const Peep=P.default.default||P.default;
+const H='<svg viewBox="-100 -100 1200 1400">',g=(body,hair,face)=>r(React.createElement(Peep,{body,hair,face,facialHair:'None',accessory:'None',strokeColor:'#000001',backgroundColor:'#fffffe',viewBox:{x:'-100',y:'-100',width:'1200',height:'1400'}}));
+const split=s=>{const i=s.indexOf('<g transform="translate(225 0)">');return[H+'<g>'+s.slice(s.indexOf('<g><g transform="translate(0 459)">')+3,i)+'</g></svg>',H+'<g>'+s.slice(i)]};
+fs.mkdirSync('px',{recursive:true});const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1200,height:1400}});
+const go=async(n,s)=>{fs.writeFileSync(`px/${n}.svg`,s);for(const[l,f]of[['ink',x=>x.replace(/fill="#fffffe"/g,'fill="none"')],['all',x=>x.replace(/#fffffe|#000001/g,'#000')]]){await p.setContent(`<body style="margin:0;background:#fff">${f(s).replace('<svg','<svg width="1200" height="1400"')}`);await p.screenshot({path:`px/${n}.${l}.png`})}};
+for(const x of['StripedShirt','Coffee','Explaining','ShirtCoat','Hoodie','Device','BlazerBlackTee','FurJacket','Sweater','Shirt','PocketShirt','Paper'])await go('b_'+x,split(g(x,'GrayBun','Smile'))[0]);
+for(const[h,f]of[['GrayBun','Smile'],['GrayBun','Calm'],['ShortVolumed','Smile'],['ShortVolumed','Calm'],['ShortVolumed','Tired']])await go(`h_${h}_${f}`,split(g('Shirt',h,f))[1]);await b.close()})()
